@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:51:11.393Z",
+  "generatedAt": "2026-11-28T14:45:34.237Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,36 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Etats-Unis: durant une intrusion, le responsable de la cybersécurité du Trésor travaillait sur... - RTBF",
+      "link": "https://www.rtbf.be/article/etats-unis-durant-une-intrusion-le-responsable-de-la-cybersecurite-du-tresor-travaillait-sur-son-jeu-video-amateur-11822263",
+      "url": "https://www.rtbf.be/article/etats-unis-durant-une-intrusion-le-responsable-de-la-cybersecurite-du-tresor-travaillait-sur-son-jeu-video-amateur-11822263",
+      "publishedAt": "2026-11-28T11:32:52.000Z",
+      "date": "2026-11-28T11:32:52.000Z",
+      "description": "It runs entirely on my personal accounts: Claude and ChatGPT subscriptions I pay for myself, plus my own AWS and Cloudflare. No taxpayer money or...",
+      "excerpt": "It runs entirely on my personal accounts: Claude and ChatGPT subscriptions I pay for myself, plus my own AWS and Cloudflare. No taxpayer money or...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT Business ou Claude Team: 20 $, Workspace 14 $ - shattered.io",
+      "link": "https://shattered.io/fr/chatgpt-business-vs-claude-team-vs-google-workspace-gemini-forfaits-equipes-2026/",
+      "url": "https://shattered.io/fr/chatgpt-business-vs-claude-team-vs-google-workspace-gemini-forfaits-equipes-2026/",
+      "publishedAt": "2026-11-28T09:47:30.000Z",
+      "date": "2026-11-28T09:47:30.000Z",
+      "description": "D'abord, les trois éditeurs communiquent sur des terrains différents: Google sur les sciences et la cybersécurité, Anthropic sur la vitesse et le...",
+      "excerpt": "D'abord, les trois éditeurs communiquent sur des terrains différents: Google sur les sciences et la cybersécurité, Anthropic sur la vitesse et le...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Cyberattaques et menaces de bombes révèlent les failles de la cybersécurité européenne",
+      "link": "https://fr.news.yahoo.com/europe-secou%C3%A9e-cyberattaques-cybers%C3%A9curit%C3%A9-au-113014676.html",
+      "url": "https://fr.news.yahoo.com/europe-secou%C3%A9e-cyberattaques-cybers%C3%A9curit%C3%A9-au-113014676.html",
+      "publishedAt": "2026-11-27T23:57:35.000Z",
+      "date": "2026-11-27T23:57:35.000Z",
+      "description": "Selon des experts, les incidents de cybersécurité... Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur ses fournisseurs.",
+      "excerpt": "Selon des experts, les incidents de cybersécurité... Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur ses fournisseurs.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Quand arrive la mise à jour de Noël Tesla 2026 et à quoi s'attendre - Pasquale Pillitteri",
       "link": "https://pasqualepillitteri.it/fr/news/37235/mise-a-jour-noel-tesla-2026-date-sortie",
@@ -28,6 +58,16 @@
       "description": "Cybersécurité et Télésurveillance; Tech et Accessoires. Black Friday. +... Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur...",
       "excerpt": "Cybersécurité et Télésurveillance; Tech et Accessoires. Black Friday. +... Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Fragnesia CVE -2026-46300, Palo Alto confirme que ses pare-feu ont été visés",
+      "link": "https://pasqualepillitteri.it/fr/news/37174/fragnesia-cve-2026-46300-palo-alto-pare-feu-vises",
+      "url": "https://pasqualepillitteri.it/fr/news/37174/fragnesia-cve-2026-46300-palo-alto-pare-feu-vises",
+      "publishedAt": "2026-11-27T21:13:08.000Z",
+      "date": "2026-11-27T21:13:08.000Z",
+      "description": "Fragnesia CVE -2026-46300, Palo Alto confirme que ses pare-feu ont été... ChatGPT · Matériel et PC · Apple...",
+      "excerpt": "Fragnesia CVE -2026-46300, Palo Alto confirme que ses pare-feu ont été... ChatGPT · Matériel et PC · Apple...",
+      "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
     },
     {
       "title": "Windows 11 distribue des pilotes Intel obsolètes et vulnérables via Windows Update",
@@ -87,46 +127,6 @@
       "date": "2026-11-27T07:32:21.000Z",
       "description": "OpenAI commence à réunir les fonctions conversationnelles de ChatGPT et les capacités agentiques de Work dans une même interface... Cybersécurité...",
       "excerpt": "OpenAI commence à réunir les fonctions conversationnelles de ChatGPT et les capacités agentiques de Work dans une même interface... Cybersécurité...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT remplace-t-il le médecin au Luxembourg? Des patients témoignent - Lessentiel.lu",
-      "link": "https://www.lessentiel.lu/fr/story/sante-au-luxembourg-mon-medecin-est-absent-depuis-un-mois-donc-je-demande-a-l-ia-103669723",
-      "url": "https://www.lessentiel.lu/fr/story/sante-au-luxembourg-mon-medecin-est-absent-depuis-un-mois-donc-je-demande-a-l-ia-103669723",
-      "publishedAt": "2026-11-27T06:02:40.000Z",
-      "date": "2026-11-27T06:02:40.000Z",
-      "description": "ChatGPT remplace-t-il le médecin au Luxembourg? Des patients... De nombreux experts en cybersécurité conseillent donc d'anonymiser...",
-      "excerpt": "ChatGPT remplace-t-il le médecin au Luxembourg? Des patients... De nombreux experts en cybersécurité conseillent donc d'anonymiser...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Abondance débarque sur ChatGPT (comme les PagesJaunes)",
-      "link": "https://www.abondance.com/20261127-3104439-abondance-debarque-sur-chatgpt-comme-les-pagesjaunes.html",
-      "url": "https://www.abondance.com/20261127-3104439-abondance-debarque-sur-chatgpt-comme-les-pagesjaunes.html",
-      "publishedAt": "2026-11-27T06:02:11.000Z",
-      "date": "2026-11-27T06:02:11.000Z",
-      "description": "Fichier llms.txt: ChatGPT ne l'a ouvert que 2 fois en 5 mois sur Abondance. Par Victor Lerat. 05 Nov 2026 ·. 9 minutes de lecture · GPT-5 débarque...",
-      "excerpt": "Fichier llms.txt: ChatGPT ne l'a ouvert que 2 fois en 5 mois sur Abondance. Par Victor Lerat. 05 Nov 2026 ·. 9 minutes de lecture · GPT-5 débarque...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "GPT-6.2 Astra a créé une leçon jouable sur la Première Guerre mondiale - OrcaRouter",
-      "link": "https://www.orcarouter.ai/fr/blog/gpt-6-2-astra-wwi-lesson-chatgpt-site",
-      "url": "https://www.orcarouter.ai/fr/blog/gpt-6-2-astra-wwi-lesson-chatgpt-site",
-      "publishedAt": "2026-11-26T22:46:42.000Z",
-      "date": "2026-11-26T22:46:42.000Z",
-      "description": "Il fonctionne comme un ChatGPT Site public à westfront-1916.vraserx. chatgpt... Les notes de version d'OpenAI placent à la fois GPT-6.2 Astra et...",
-      "excerpt": "Il fonctionne comme un ChatGPT Site public à westfront-1916.vraserx. chatgpt... Les notes de version d'OpenAI placent à la fois GPT-6.2 Astra et...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Des chercheurs dévoilent un canal caché entre IA isolées sur vLLM - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/36959/des-chercheurs-devoilent-un-canal-cache-entre-ia-isolees",
-      "url": "https://pasqualepillitteri.it/fr/news/36959/des-chercheurs-devoilent-un-canal-cache-entre-ia-isolees",
-      "publishedAt": "2026-11-26T22:40:49.000Z",
-      "date": "2026-11-26T22:40:49.000Z",
-      "description": "Cloud et DevOps · Outils IA & Avis... ChatGPT · Matériel et PC · Apple...",
-      "excerpt": "Cloud et DevOps · Outils IA & Avis... ChatGPT · Matériel et PC · Apple...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
