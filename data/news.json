@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:45:34.237Z",
+  "generatedAt": "2026-11-28T23:06:55.626Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,56 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Dicter dans ChatGPT et corriger le texte avant de l'envoyer - YouTube",
+      "link": "https://www.youtube.com/shorts/tyRdMsmWue0",
+      "url": "https://www.youtube.com/shorts/tyRdMsmWue0",
+      "publishedAt": "2026-11-28T17:33:11.000Z",
+      "date": "2026-11-28T17:33:11.000Z",
+      "description": "... chatgpt - release-notes.",
+      "excerpt": "... chatgpt - release-notes.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "ChatGPT Mac ne fonctionne pas? Solutions et fin de Classic (2026) - Fello AI",
+      "link": "https://felloai.com/fr/chatgpt-mac/",
+      "url": "https://felloai.com/fr/chatgpt-mac/",
+      "publishedAt": "2026-11-28T17:20:57.000Z",
+      "date": "2026-11-28T17:20:57.000Z",
+      "description": "Des ajouts plus modestes ont continué d'arriver sur l'application de bureau, tous listés dans les notes de version d'OpenAI.... ChatGPT → About...",
+      "excerpt": "Des ajouts plus modestes ont continué d'arriver sur l'application de bureau, tous listés dans les notes de version d'OpenAI.... ChatGPT → About...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Lenovo préinstalle ChatGPT sur les PC sous Windows 11 avec des crédits OpenAI",
+      "link": "https://www.notebookcheck.biz/Lenovo-preinstalle-ChatGPT-sur-les-PC-sous-Windows-11-avec-des-credits-OpenAI.1462381.0.html",
+      "url": "https://www.notebookcheck.biz/Lenovo-preinstalle-ChatGPT-sur-les-PC-sous-Windows-11-avec-des-credits-OpenAI.1462381.0.html",
+      "publishedAt": "2026-11-28T15:16:05.000Z",
+      "date": "2026-11-28T15:16:05.000Z",
+      "description": "OpenAI offre des crédits ChatGPT Business pour certains PC Lenovo sous Windows 11 avec ChatGPT... Darryl Linington, 2026-11-28 ( Update: 2026-11-28). |...",
+      "excerpt": "OpenAI offre des crédits ChatGPT Business pour certains PC Lenovo sous Windows 11 avec ChatGPT... Darryl Linington, 2026-11-28 ( Update: 2026-11-28). |...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Achats avec ChatGPT à Noël: peut-il remplacer Google? - Business Times",
+      "link": "https://business-times.fr/achats-avec-chatgpt-noel-google/",
+      "url": "https://business-times.fr/achats-avec-chatgpt-noel-google/",
+      "publishedAt": "2026-11-28T15:15:59.000Z",
+      "date": "2026-11-28T15:15:59.000Z",
+      "description": "Cybersécurité · Management · Bien-être, santé & sécurité · Formation... ChatGPT va-t-il remplacer Google pour nos achats de Noël? Par Warner...",
+      "excerpt": "Cybersécurité · Management · Bien-être, santé & sécurité · Formation... ChatGPT va-t-il remplacer Google pour nos achats de Noël? Par Warner...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT bientôt capable d'appeler et d'envoyer des SMS pour vous sur Android",
+      "link": "https://www.clubic.com/actualite-641632-chatgpt-bientot-capable-d-appeler-et-d-envoyer-des-sms-pour-vous-sur-android.html",
+      "url": "https://www.clubic.com/actualite-641632-chatgpt-bientot-capable-d-appeler-et-d-envoyer-des-sms-pour-vous-sur-android.html",
+      "publishedAt": "2026-11-28T14:25:29.000Z",
+      "date": "2026-11-28T14:25:29.000Z",
+      "description": "Cybersécurité · Intelligence artificielle · Logiciels & services · PC... ChatGPT bientôt capable d'appeler et d'envoyer des SMS pour vous sur...",
+      "excerpt": "Cybersécurité · Intelligence artificielle · Logiciels & services · PC... ChatGPT bientôt capable d'appeler et d'envoyer des SMS pour vous sur...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Etats-Unis: durant une intrusion, le responsable de la cybersécurité du Trésor travaillait sur... - RTBF",
       "link": "https://www.rtbf.be/article/etats-unis-durant-une-intrusion-le-responsable-de-la-cybersecurite-du-tresor-travaillait-sur-son-jeu-video-amateur-11822263",
@@ -20,13 +70,33 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
+      "title": "ChatGPT, quel modèle choisir selon votre usage - Meteora Web",
+      "link": "https://meteoraweb.com/fr/intelligenza-artificiale/chatgpt-quel-modele-choisir-code-images-textes",
+      "url": "https://meteoraweb.com/fr/intelligenza-artificiale/chatgpt-quel-modele-choisir-code-images-textes",
+      "publishedAt": "2026-11-28T11:21:55.000Z",
+      "date": "2026-11-28T11:21:55.000Z",
+      "description": "ChatGPT, quel modèle choisir pour le code, les images et les textes... Dans les notes de version, OpenAI affirme que GPT-6.2 dans l'onglet...",
+      "excerpt": "ChatGPT, quel modèle choisir pour le code, les images et les textes... Dans les notes de version, OpenAI affirme que GPT-6.2 dans l'onglet...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
       "title": "ChatGPT Business ou Claude Team: 20 $, Workspace 14 $ - shattered.io",
       "link": "https://shattered.io/fr/chatgpt-business-vs-claude-team-vs-google-workspace-gemini-forfaits-equipes-2026/",
       "url": "https://shattered.io/fr/chatgpt-business-vs-claude-team-vs-google-workspace-gemini-forfaits-equipes-2026/",
       "publishedAt": "2026-11-28T09:47:30.000Z",
       "date": "2026-11-28T09:47:30.000Z",
-      "description": "D'abord, les trois éditeurs communiquent sur des terrains différents: Google sur les sciences et la cybersécurité, Anthropic sur la vitesse et le...",
-      "excerpt": "D'abord, les trois éditeurs communiquent sur des terrains différents: Google sur les sciences et la cybersécurité, Anthropic sur la vitesse et le...",
+      "description": "Les notes de version d'OpenAI indiquent par ailleurs que GPT-6.2 se... Chez OpenAI, les sièges Business donnent accès à ChatGPT, à ChatGPT...",
+      "excerpt": "Les notes de version d'OpenAI indiquent par ailleurs que GPT-6.2 se... Chez OpenAI, les sièges Business donnent accès à ChatGPT, à ChatGPT...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Gemini 4 Neon: prix API 3 $, contexte 1 M de tokens - shattered.io",
+      "link": "https://shattered.io/fr/gemini-4-neon-google-prix-api-contexte-abonnes-europe/",
+      "url": "https://shattered.io/fr/gemini-4-neon-google-prix-api-contexte-abonnes-europe/",
+      "publishedAt": "2026-11-28T04:52:10.000Z",
+      "date": "2026-11-28T04:52:10.000Z",
+      "description": "Cybersécurité: 90,5 % sur SEC-bench Pro. Google met en avant la sécurité... ChatGPT...",
+      "excerpt": "Cybersécurité: 90,5 % sur SEC-bench Pro. Google met en avant la sécurité... ChatGPT...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
@@ -40,6 +110,16 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
+      "title": "ChatGPT, 26 novembre 2026: les limites de GPT-6.2 sont atteintes plus vite, et Chat et Work...",
+      "link": "https://www.zenbot.tech/blog/chatgpt-limites-gpt-6-2-compteur-unique-decembre-2026",
+      "url": "https://www.zenbot.tech/blog/chatgpt-limites-gpt-6-2-compteur-unique-decembre-2026",
+      "publishedAt": "2026-11-27T22:25:30.000Z",
+      "date": "2026-11-27T22:25:30.000Z",
+      "description": "OpenAI, notes de version de ChatGPT (17 et 23 novembre 2026): https://help.openai.com/en/articles/6825453- chatgpt - release-notes; TechCrunch, 25...",
+      "excerpt": "OpenAI, notes de version de ChatGPT (17 et 23 novembre 2026): https://help.openai.com/en/articles/6825453- chatgpt - release-notes; TechCrunch, 25...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
       "title": "Quand arrive la mise à jour de Noël Tesla 2026 et à quoi s'attendre - Pasquale Pillitteri",
       "link": "https://pasqualepillitteri.it/fr/news/37235/mise-a-jour-noel-tesla-2026-date-sortie",
       "url": "https://pasqualepillitteri.it/fr/news/37235/mise-a-jour-noel-tesla-2026-date-sortie",
@@ -48,86 +128,6 @@
       "description": "ChatGPT · Matériel et PC · Apple · Finance · Nvidia · Télémédecine...",
       "excerpt": "ChatGPT · Matériel et PC · Apple · Finance · Nvidia · Télémédecine...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur ses fournisseurs",
-      "link": "https://actu.orange.fr/societe/high-tech/le-createur-de-chatgpt-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs-CNT000002u5t3A.html",
-      "url": "https://actu.orange.fr/societe/high-tech/le-createur-de-chatgpt-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs-CNT000002u5t3A.html",
-      "publishedAt": "2026-11-27T21:38:11.000Z",
-      "date": "2026-11-27T21:38:11.000Z",
-      "description": "Cybersécurité et Télésurveillance; Tech et Accessoires. Black Friday. +... Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur...",
-      "excerpt": "Cybersécurité et Télésurveillance; Tech et Accessoires. Black Friday. +... Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Fragnesia CVE -2026-46300, Palo Alto confirme que ses pare-feu ont été visés",
-      "link": "https://pasqualepillitteri.it/fr/news/37174/fragnesia-cve-2026-46300-palo-alto-pare-feu-vises",
-      "url": "https://pasqualepillitteri.it/fr/news/37174/fragnesia-cve-2026-46300-palo-alto-pare-feu-vises",
-      "publishedAt": "2026-11-27T21:13:08.000Z",
-      "date": "2026-11-27T21:13:08.000Z",
-      "description": "Fragnesia CVE -2026-46300, Palo Alto confirme que ses pare-feu ont été... ChatGPT · Matériel et PC · Apple...",
-      "excerpt": "Fragnesia CVE -2026-46300, Palo Alto confirme que ses pare-feu ont été... ChatGPT · Matériel et PC · Apple...",
-      "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
-    },
-    {
-      "title": "Windows 11 distribue des pilotes Intel obsolètes et vulnérables via Windows Update",
-      "link": "https://www.clubic.com/actualite-641263-windows-update-repropose-un-pilote-intel-que-microsoft-defender-juge-vulnerable-meme-apres-sa-suppression.html",
-      "url": "https://www.clubic.com/actualite-641263-windows-update-repropose-un-pilote-intel-que-microsoft-defender-juge-vulnerable-meme-apres-sa-suppression.html",
-      "publishedAt": "2026-11-27T15:52:32.000Z",
-      "date": "2026-11-27T15:52:32.000Z",
-      "description": "Microsoft Defender signale un pilote Intel comme vulnérable, mais Windows Update continue de le distribuer... Voici comment demander à ChatGPT ou...",
-      "excerpt": "Microsoft Defender signale un pilote Intel comme vulnérable, mais Windows Update continue de le distribuer... Voici comment demander à ChatGPT ou...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Abonnements à l'IA pendant le Black Friday: quelles réductions sont réelles",
-      "link": "https://www.notebookcheck.biz/Abonnements-a-l-IA-pendant-le-Black-Friday-quelles-reductions-sont-reelles.1461476.0.html",
-      "url": "https://www.notebookcheck.biz/Abonnements-a-l-IA-pendant-le-Black-Friday-quelles-reductions-sont-reelles.1461476.0.html",
-      "publishedAt": "2026-11-27T15:19:14.000Z",
-      "date": "2026-11-27T15:19:14.000Z",
-      "description": "Les sites de bons plans annoncent des réductions pour le Black Friday sur ChatGPT, Claude et Grok, mais les éditeurs eux-mêmes en proposent...",
-      "excerpt": "Les sites de bons plans annoncent des réductions pour le Black Friday sur ChatGPT, Claude et Grok, mais les éditeurs eux-mêmes en proposent...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Votre cabinet est-il cité par ChatGPT? Ce que le GEO permet à l'avocat et les cinq lignes...",
-      "link": "https://www.village-justice.com/articles/votre-cabinet-est-cite-par-chatgpt-que-geo-permet-avocat-les-cinq-lignes-rouges,60297.html",
-      "url": "https://www.village-justice.com/articles/votre-cabinet-est-cite-par-chatgpt-que-geo-permet-avocat-les-cinq-lignes-rouges,60297.html",
-      "publishedAt": "2026-11-27T15:15:09.000Z",
-      "date": "2026-11-27T15:15:09.000Z",
-      "description": "... CyberSécurité · • Management et méthodes de travail · • Se Former, notre... Ouvrez ChatGPT, ou le Mode IA de Google, et posez la question qu'un...",
-      "excerpt": "... CyberSécurité · • Management et méthodes de travail · • Se Former, notre... Ouvrez ChatGPT, ou le Mode IA de Google, et posez la question qu'un...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Obsidian Skills - Laissez votre agent IA ranger vos notes - Korben",
-      "link": "https://korben.info/obsidian-skills-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
-      "url": "https://korben.info/obsidian-skills-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-complet",
-      "publishedAt": "2026-11-27T13:07:42.000Z",
-      "date": "2026-11-27T13:07:42.000Z",
-      "description": "Les skills de Steph Ango deviennent un plugin officiel d'Obsidian pour Claude, ChatGPT ou Cursor... Les métiers de la Cybersécurité et de l'...",
-      "excerpt": "Les skills de Steph Ango deviennent un plugin officiel d'Obsidian pour Claude, ChatGPT ou Cursor... Les métiers de la Cybersécurité et de l'...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "5 solutions d'IA qui renforcent la cybersécurité en 2026 - Brief IA",
-      "link": "https://www.briefia.fr/blog/5-solutions-ia-cybersecurite-2026",
-      "url": "https://www.briefia.fr/blog/5-solutions-ia-cybersecurite-2026",
-      "publishedAt": "2026-11-27T12:09:38.000Z",
-      "date": "2026-11-27T12:09:38.000Z",
-      "description": "# cybersécurité #intelligence artificielle#sécurité informatique# SOC... Audience professionnelle française · Référencé Google News · Cité par ChatGPT,...",
-      "excerpt": "# cybersécurité #intelligence artificielle#sécurité informatique# SOC... Audience professionnelle française · Référencé Google News · Cité par ChatGPT,...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI fusionne Chat et Work, avec des quotas partagés dès décembre",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-fusionne-chat-et-work-avec-des-quotas-partages-des-decembre",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-fusionne-chat-et-work-avec-des-quotas-partages-des-decembre",
-      "publishedAt": "2026-11-27T07:32:21.000Z",
-      "date": "2026-11-27T07:32:21.000Z",
-      "description": "OpenAI commence à réunir les fonctions conversationnelles de ChatGPT et les capacités agentiques de Work dans une même interface... Cybersécurité...",
-      "excerpt": "OpenAI commence à réunir les fonctions conversationnelles de ChatGPT et les capacités agentiques de Work dans une même interface... Cybersécurité...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
 }
