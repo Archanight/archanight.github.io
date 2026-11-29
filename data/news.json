@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:40:20.191Z",
+  "generatedAt": "2026-11-29T14:45:51.185Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,36 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Lenovo ChatGPT préinstallé sur des PC pro: ce qui change - HardwareCooking",
+      "link": "https://www.hardwarecooking.fr/lenovo-chatgpt-preinstalle-pc-windows-11-pro/",
+      "url": "https://www.hardwarecooking.fr/lenovo-chatgpt-preinstalle-pc-windows-11-pro/",
+      "publishedAt": "2026-11-29T13:37:58.000Z",
+      "date": "2026-11-29T13:37:58.000Z",
+      "description": "... SoC Arm N1 et N1X). Précisons que l'application ChatGPT traite vos requêtes sur les serveurs d'OpenAI. Les TOPS affichés par les NPU des...",
+      "excerpt": "... SoC Arm N1 et N1X). Précisons que l'application ChatGPT traite vos requêtes sur les serveurs d'OpenAI. Les TOPS affichés par les NPU des...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT, Claude ou Gemini: 3 IA testées, 1 gagnante - shattered.io",
+      "link": "https://shattered.io/fr/quelle-ia-choisir-chatgpt-claude-gemini-par-usage-budget-2026/",
+      "url": "https://shattered.io/fr/quelle-ia-choisir-chatgpt-claude-gemini-par-usage-budget-2026/",
+      "publishedAt": "2026-11-29T09:50:36.000Z",
+      "date": "2026-11-29T09:50:36.000Z",
+      "description": "ChatGPT, Claude ou Gemini?... Carbon, annoncé le 28 octobre et disponible le 10 novembre, vise le raisonnement long, la cybersécurité et l'ingénierie.",
+      "excerpt": "ChatGPT, Claude ou Gemini?... Carbon, annoncé le 28 octobre et disponible le 10 novembre, vise le raisonnement long, la cybersécurité et l'ingénierie.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Pubs vintage et IA, ce que les marques font réellement de leurs archives - Pasquale Pillitteri",
+      "link": "https://pasqualepillitteri.it/fr/news/37452/pubs-vintage-ia-archives-marques",
+      "url": "https://pasqualepillitteri.it/fr/news/37452/pubs-vintage-ia-archives-marques",
+      "publishedAt": "2026-11-28T18:52:53.000Z",
+      "date": "2026-11-28T18:52:53.000Z",
+      "description": "Cybersécurité · Actualités IA... ChatGPT · Apple · Finance · Nvidia...",
+      "excerpt": "Cybersécurité · Actualités IA... ChatGPT · Apple · Finance · Nvidia...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Le fonds Aschenbrenner voit un « moment ChatGPT » pour les robots - FourWeekMBA",
       "link": "https://fourweekmba.com/fr/le-fonds-ai-aschenbrenners-voit-un-moment-de-chatgpt-pour-les-robots/",
@@ -38,6 +68,16 @@
       "description": "Des ajouts plus modestes ont continué d'arriver sur l'application de bureau, tous listés dans les notes de version d'OpenAI.... ChatGPT → About...",
       "excerpt": "Des ajouts plus modestes ont continué d'arriver sur l'application de bureau, tous listés dans les notes de version d'OpenAI.... ChatGPT → About...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "OpenAI retire le tier Flex de son API, pas de demi-tarif sur les modèles GPT-6.2",
+      "link": "https://pasqualepillitteri.it/fr/news/37516/openai-retire-tier-flex-api",
+      "url": "https://pasqualepillitteri.it/fr/news/37516/openai-retire-tier-flex-api",
+      "publishedAt": "2026-11-28T16:17:23.000Z",
+      "date": "2026-11-28T16:17:23.000Z",
+      "description": "Cloud et DevOps · Outils IA & Avis · Open Source · xAI · IoT · Microsoft · Anthropic...",
+      "excerpt": "Cloud et DevOps · Outils IA & Avis · Open Source · xAI · IoT · Microsoft · Anthropic...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
       "title": "Lenovo préinstalle ChatGPT sur les PC sous Windows 11 avec des crédits OpenAI",
@@ -87,46 +127,6 @@
       "date": "2026-11-28T11:21:55.000Z",
       "description": "ChatGPT, quel modèle choisir pour le code, les images et les textes... Dans les notes de version, OpenAI affirme que GPT-6.2 dans l'onglet...",
       "excerpt": "ChatGPT, quel modèle choisir pour le code, les images et les textes... Dans les notes de version, OpenAI affirme que GPT-6.2 dans l'onglet...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "ChatGPT Business ou Claude Team: 20 $, Workspace 14 $ - shattered.io",
-      "link": "https://shattered.io/fr/chatgpt-business-vs-claude-team-vs-google-workspace-gemini-forfaits-equipes-2026/",
-      "url": "https://shattered.io/fr/chatgpt-business-vs-claude-team-vs-google-workspace-gemini-forfaits-equipes-2026/",
-      "publishedAt": "2026-11-28T09:47:30.000Z",
-      "date": "2026-11-28T09:47:30.000Z",
-      "description": "Les notes de version d'OpenAI indiquent par ailleurs que GPT-6.2 se... Chez OpenAI, les sièges Business donnent accès à ChatGPT, à ChatGPT...",
-      "excerpt": "Les notes de version d'OpenAI indiquent par ailleurs que GPT-6.2 se... Chez OpenAI, les sièges Business donnent accès à ChatGPT, à ChatGPT...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Gemini 4 Neon: prix API 3 $, contexte 1 M de tokens - shattered.io",
-      "link": "https://shattered.io/fr/gemini-4-neon-google-prix-api-contexte-abonnes-europe/",
-      "url": "https://shattered.io/fr/gemini-4-neon-google-prix-api-contexte-abonnes-europe/",
-      "publishedAt": "2026-11-28T04:52:10.000Z",
-      "date": "2026-11-28T04:52:10.000Z",
-      "description": "Cybersécurité: 90,5 % sur SEC-bench Pro. Google met en avant la sécurité... ChatGPT...",
-      "excerpt": "Cybersécurité: 90,5 % sur SEC-bench Pro. Google met en avant la sécurité... ChatGPT...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Cyberattaques et menaces de bombes révèlent les failles de la cybersécurité européenne",
-      "link": "https://fr.news.yahoo.com/europe-secou%C3%A9e-cyberattaques-cybers%C3%A9curit%C3%A9-au-113014676.html",
-      "url": "https://fr.news.yahoo.com/europe-secou%C3%A9e-cyberattaques-cybers%C3%A9curit%C3%A9-au-113014676.html",
-      "publishedAt": "2026-11-27T23:57:35.000Z",
-      "date": "2026-11-27T23:57:35.000Z",
-      "description": "Selon des experts, les incidents de cybersécurité... Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur ses fournisseurs.",
-      "excerpt": "Selon des experts, les incidents de cybersécurité... Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur ses fournisseurs.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT, 26 novembre 2026: les limites de GPT-6.2 sont atteintes plus vite, et Chat et Work...",
-      "link": "https://www.zenbot.tech/blog/chatgpt-limites-gpt-6-2-compteur-unique-decembre-2026",
-      "url": "https://www.zenbot.tech/blog/chatgpt-limites-gpt-6-2-compteur-unique-decembre-2026",
-      "publishedAt": "2026-11-27T22:25:30.000Z",
-      "date": "2026-11-27T22:25:30.000Z",
-      "description": "OpenAI, notes de version de ChatGPT (17 et 23 novembre 2026): https://help.openai.com/en/articles/6825453- chatgpt - release-notes; TechCrunch, 25...",
-      "excerpt": "OpenAI, notes de version de ChatGPT (17 et 23 novembre 2026): https://help.openai.com/en/articles/6825453- chatgpt - release-notes; TechCrunch, 25...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
