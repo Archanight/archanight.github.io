@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:06:55.626Z",
+  "generatedAt": "2026-11-29T04:40:20.191Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,16 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Le fonds Aschenbrenner voit un « moment ChatGPT » pour les robots - FourWeekMBA",
+      "link": "https://fourweekmba.com/fr/le-fonds-ai-aschenbrenners-voit-un-moment-de-chatgpt-pour-les-robots/",
+      "url": "https://fourweekmba.com/fr/le-fonds-ai-aschenbrenners-voit-un-moment-de-chatgpt-pour-les-robots/",
+      "publishedAt": "2026-11-28T18:11:29.000Z",
+      "date": "2026-11-28T18:11:29.000Z",
+      "description": "L'idée clé: la lettre de Situational Awareness LP prévoit un « moment ChatGPT pour la robotique », peut-être plus tard l'année prochaine, citant...",
+      "excerpt": "L'idée clé: la lettre de Situational Awareness LP prévoit un « moment ChatGPT pour la robotique », peut-être plus tard l'année prochaine, citant...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "Dicter dans ChatGPT et corriger le texte avant de l'envoyer - YouTube",
       "link": "https://www.youtube.com/shorts/tyRdMsmWue0",
@@ -117,16 +127,6 @@
       "date": "2026-11-27T22:25:30.000Z",
       "description": "OpenAI, notes de version de ChatGPT (17 et 23 novembre 2026): https://help.openai.com/en/articles/6825453- chatgpt - release-notes; TechCrunch, 25...",
       "excerpt": "OpenAI, notes de version de ChatGPT (17 et 23 novembre 2026): https://help.openai.com/en/articles/6825453- chatgpt - release-notes; TechCrunch, 25...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Quand arrive la mise à jour de Noël Tesla 2026 et à quoi s'attendre - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/37235/mise-a-jour-noel-tesla-2026-date-sortie",
-      "url": "https://pasqualepillitteri.it/fr/news/37235/mise-a-jour-noel-tesla-2026-date-sortie",
-      "publishedAt": "2026-11-27T22:11:35.000Z",
-      "date": "2026-11-27T22:11:35.000Z",
-      "description": "ChatGPT · Matériel et PC · Apple · Finance · Nvidia · Télémédecine...",
-      "excerpt": "ChatGPT · Matériel et PC · Apple · Finance · Nvidia · Télémédecine...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
