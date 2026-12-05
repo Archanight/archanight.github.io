@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:16:20.689Z",
+  "generatedAt": "2026-12-05T14:54:48.954Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -27,6 +27,16 @@
       "date": "2026-12-05T01:46:01.000Z",
       "description": "Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons... ChatGPT ou Claude. L'Agence nationale de sécurité du médicament et...",
       "excerpt": "Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons... ChatGPT ou Claude. L'Agence nationale de sécurité du médicament et...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "À Singapour, l'infrastructure IA inquiète les responsables IT - Brief IA",
+      "link": "https://www.briefia.fr/article/a-singapour-l-infrastructure-ia-inquiete-les-responsables-it",
+      "url": "https://www.briefia.fr/article/a-singapour-l-infrastructure-ia-inquiete-les-responsables-it",
+      "publishedAt": "2026-12-05T00:22:22.000Z",
+      "date": "2026-12-05T00:22:22.000Z",
+      "description": "... cybersécurité, d'automatisation et de latence du réseau. Ces... Audience professionnelle française · Référencé Google News · Cité par ChatGPT...",
+      "excerpt": "... cybersécurité, d'automatisation et de latence du réseau. Ces... Audience professionnelle française · Référencé Google News · Cité par ChatGPT...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
@@ -118,16 +128,6 @@
       "description": "... ChatGPT Enterprise dans le cadre d'un accord à l'échelle de l'État, sans frais mensuels de plateforme par utilisateur et avec une réduction de 50...",
       "excerpt": "... ChatGPT Enterprise dans le cadre d'un accord à l'échelle de l'État, sans frais mensuels de plateforme par utilisateur et avec une réduction de 50...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Cybersécurité: hausse après l'alerte post-quantique NSA - Admiral Markets",
-      "link": "https://admiralmarkets.com/fr/analyses/actualite-marches/actions-cybersecurite-hausse-post-quantique",
-      "url": "https://admiralmarkets.com/fr/analyses/actualite-marches/actions-cybersecurite-hausse-post-quantique",
-      "publishedAt": "2026-12-04T17:50:58.000Z",
-      "date": "2026-12-04T17:50:58.000Z",
-      "description": "Valeurs de la cybersécurité: Palo Alto, CrowdStrike et Cloudflare s'envolent · ChatGPT · Claude · Perplexity · Google AI Mode · Grok.",
-      "excerpt": "Valeurs de la cybersécurité: Palo Alto, CrowdStrike et Cloudflare s'envolent · ChatGPT · Claude · Perplexity · Google AI Mode · Grok.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
 }
