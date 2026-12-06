@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:37:26.816Z",
+  "generatedAt": "2026-12-06T04:53:57.601Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,26 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "SOAPA: des agents IA pour les enquêtes des SOC en 2026 - Brief IA",
+      "link": "https://www.briefia.fr/article/soapa-des-agents-ia-pour-les-enquetes-des-soc-en-2026",
+      "url": "https://www.briefia.fr/article/soapa-des-agents-ia-pour-les-enquetes-des-soc-en-2026",
+      "publishedAt": "2026-12-06T02:16:03.000Z",
+      "date": "2026-12-06T02:16:03.000Z",
+      "description": "L'automatisation répondait déjà aux difficultés des SOC... Audience professionnelle française · Référencé Google News · Cité par ChatGPT, Claude et...",
+      "excerpt": "L'automatisation répondait déjà aux difficultés des SOC... Audience professionnelle française · Référencé Google News · Cité par ChatGPT, Claude et...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Récap suisse 5.12: Ochsner Sport signale un accès non autorisé - DCOD",
+      "link": "https://dcod.ch/2026/12/05/recap-suisse-5-12-ochsner-sport-signale-un-acces-non-autorise/",
+      "url": "https://dcod.ch/2026/12/05/recap-suisse-5-12-ochsner-sport-signale-un-acces-non-autorise/",
+      "publishedAt": "2026-12-05T23:27:46.000Z",
+      "date": "2026-12-05T23:27:46.000Z",
+      "description": "Disponibles pour les abonnements payants de ChatGPT, les agents... Cybersécurité de 0 à Expert est un guide pas à pas qui vous emmène du...",
+      "excerpt": "Disponibles pour les abonnements payants de ChatGPT, les agents... Cybersécurité de 0 à Expert est un guide pas à pas qui vous emmène du...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "OpenAI manque son objectif, les revenus bloqués à 50 milliards de dollars",
       "link": "https://pasqualepillitteri.it/fr/news/39715/openai-revenus-50-milliards-objectif-manque",
@@ -107,26 +127,6 @@
       "date": "2026-12-05T16:20:29.000Z",
       "description": "... ChatGPT ou la page chatgpt.com/dots. Ces agents personnels avaient été... Les métiers de la Cybersécurité et de l'Intelligence Artificielle.",
       "excerpt": "... ChatGPT ou la page chatgpt.com/dots. Ces agents personnels avaient été... Les métiers de la Cybersécurité et de l'Intelligence Artificielle.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "MiniMax lance M4 à 1,74 $ par tâche sur l'indice AA - Brief IA",
-      "link": "https://www.briefia.fr/article/minimax-lance-m4-a-1-74-par-tache-sur-l-indice-aa",
-      "url": "https://www.briefia.fr/article/minimax-lance-m4-a-1-74-par-tache-sur-l-indice-aa",
-      "publishedAt": "2026-12-05T14:59:04.000Z",
-      "date": "2026-12-05T14:59:04.000Z",
-      "description": "Ces découvertes ont conduit l'entreprise à brider les fonctions de cybersécurité proposées au public. MiniMax prévoit de publier les poids sur...",
-      "excerpt": "Ces découvertes ont conduit l'entreprise à brider les fonctions de cybersécurité proposées au public. MiniMax prévoit de publier les poids sur...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT peut-il citer votre site sans l'utiliser pour s'entraîner? Les réglages à vérifier",
-      "link": "https://www.menow.fr/chatgpt-peut-il-citer-votre-site-sans-lutiliser-pour-sentrainer-les-reglages-a-verifier/",
-      "url": "https://www.menow.fr/chatgpt-peut-il-citer-votre-site-sans-lutiliser-pour-sentrainer-les-reglages-a-verifier/",
-      "publishedAt": "2026-12-05T14:22:42.000Z",
-      "date": "2026-12-05T14:22:42.000Z",
-      "description": "Eric Thomas suit l'actualité de Windows, des logiciels, de la cybersécurité grand public et des outils web. Il s'intéresse aux mises à jour...",
-      "excerpt": "Eric Thomas suit l'actualité de Windows, des logiciels, de la cybersécurité grand public et des outils web. Il s'intéresse aux mises à jour...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
