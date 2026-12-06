@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:53:57.601Z",
+  "generatedAt": "2026-12-06T14:53:47.053Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,36 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "La NSA alerte sur les risques de cybersécurité liés à l'IA - RTL Info",
+      "link": "https://www.rtl.be/actu/magazine/hi-tech/lextinction-de-lhumanite-dici-quelques-annees-le-cofondateur-de-skype-tres/2026-12-05/article/808904",
+      "url": "https://www.rtl.be/actu/magazine/hi-tech/lextinction-de-lhumanite-dici-quelques-annees-le-cofondateur-de-skype-tres/2026-12-05/article/808904",
+      "publishedAt": "2026-12-06T12:02:07.000Z",
+      "date": "2026-12-06T12:02:07.000Z",
+      "description": "... ChatGPT...",
+      "excerpt": "... ChatGPT...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Arrêté préfectoral validant le projet de Méthaniseur TROTOCO METHA - Change.org",
+      "link": "https://www.change.org/p/collectif-sant%C3%A9-et-environnement-des-terres-du-quercy/u/35745864",
+      "url": "https://www.change.org/p/collectif-sant%C3%A9-et-environnement-des-terres-du-quercy/u/35745864",
+      "publishedAt": "2026-12-06T04:53:14.000Z",
+      "date": "2026-12-06T04:53:14.000Z",
+      "description": "Petition update Collectif Santé et Environnement des Terres du Quercy. Arrêté préfectoral validant le projet de Méthaniseur TROTOCO METHA. Citoyens...",
+      "excerpt": "Petition update Collectif Santé et Environnement des Terres du Quercy. Arrêté préfectoral validant le projet de Méthaniseur TROTOCO METHA. Citoyens...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Petition update · Point d'étape - Change.org",
+      "link": "https://www.change.org/p/pour-un-acc%C3%A8s-des-plongeurs-naturalistes-au-ponton-de-la-bordelaise-%C3%A9tang-de-thau/u/35745654",
+      "url": "https://www.change.org/p/pour-un-acc%C3%A8s-des-plongeurs-naturalistes-au-ponton-de-la-bordelaise-%C3%A9tang-de-thau/u/35745654",
+      "publishedAt": "2026-12-06T03:47:46.000Z",
+      "date": "2026-12-06T03:47:46.000Z",
+      "description": "Nous sommes actuellement plus de 1560 à avoir signé la pétition demandant une autorisation d'accès au Ponton de la Bordelaise pour les plongeurs.",
+      "excerpt": "Nous sommes actuellement plus de 1560 à avoir signé la pétition demandant une autorisation d'accès au Ponton de la Bordelaise pour les plongeurs.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "SOAPA: des agents IA pour les enquêtes des SOC en 2026 - Brief IA",
       "link": "https://www.briefia.fr/article/soapa-des-agents-ia-pour-les-enquetes-des-soc-en-2026",
@@ -30,6 +60,16 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
+      "title": "Les IA d'OpenAI infiltrent seules le réseau test Zero Energy - Brief IA",
+      "link": "https://www.briefia.fr/article/les-ia-d-openai-infiltrent-seules-le-reseau-test-zero-energy",
+      "url": "https://www.briefia.fr/article/les-ia-d-openai-infiltrent-seules-le-reseau-test-zero-energy",
+      "publishedAt": "2026-12-05T23:11:10.000Z",
+      "date": "2026-12-05T23:11:10.000Z",
+      "description": "... cybersécurité Les tests montrent des exploits avancés mais des scores... Audience professionnelle française · Référencé Google News · Cité par ChatGPT,...",
+      "excerpt": "... cybersécurité Les tests montrent des exploits avancés mais des scores... Audience professionnelle française · Référencé Google News · Cité par ChatGPT,...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
       "title": "OpenAI manque son objectif, les revenus bloqués à 50 milliards de dollars",
       "link": "https://pasqualepillitteri.it/fr/news/39715/openai-revenus-50-milliards-objectif-manque",
       "url": "https://pasqualepillitteri.it/fr/news/39715/openai-revenus-50-milliards-objectif-manque",
@@ -37,6 +77,16 @@
       "date": "2026-12-05T22:49:17.000Z",
       "description": "OpenAI est l'entreprise américaine qui développe ChatGPT et les modèles GPT. Le chatbot s'utilise gratuitement ou avec un abonnement mensuel, tandis...",
       "excerpt": "OpenAI est l'entreprise américaine qui développe ChatGPT et les modèles GPT. Le chatbot s'utilise gratuitement ou avec un abonnement mensuel, tandis...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Chiffrement d'internet: on connaît les auteurs des découvertes inquiétantes annoncées par la NSA",
+      "link": "https://www.presse-citron.net/anthropic-openai-percee-nsa/",
+      "url": "https://www.presse-citron.net/anthropic-openai-percee-nsa/",
+      "publishedAt": "2026-12-05T22:38:55.000Z",
+      "date": "2026-12-05T22:38:55.000Z",
+      "description": "... ChatGPT... Cybersécurité. Chiffrement d'internet: on connaît les auteurs des découvertes inquiétantes annoncées par la NSA. La NSA a évoqué des...",
+      "excerpt": "... ChatGPT... Cybersécurité. Chiffrement d'internet: on connaît les auteurs des découvertes inquiétantes annoncées par la NSA. La NSA a évoqué des...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
@@ -77,56 +127,6 @@
       "date": "2026-12-05T18:40:54.000Z",
       "description": "X LinkedIn ChatGPT Claude. Résumé IA. +. Face à la multiplication des... cybersécurité, dans le prolongement de la Stratégie nationale de cybersécurité...",
       "excerpt": "X LinkedIn ChatGPT Claude. Résumé IA. +. Face à la multiplication des... cybersécurité, dans le prolongement de la Stratégie nationale de cybersécurité...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Anthropic et OpenAI confirment des failles dans la cryptographie d'Internet",
-      "link": "https://pasqualepillitteri.it/fr/news/39652/anthropic-openai-failles-cryptographie-internet",
-      "url": "https://pasqualepillitteri.it/fr/news/39652/anthropic-openai-failles-cryptographie-internet",
-      "publishedAt": "2026-12-05T18:25:36.000Z",
-      "date": "2026-12-05T18:25:36.000Z",
-      "description": "Cybersécurité · Droit... ChatGPT · Anthropic · Meta · Tesla...",
-      "excerpt": "Cybersécurité · Droit... ChatGPT · Anthropic · Meta · Tesla...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Ce vieux réseau de chaleur est français: Actualités - Orange Actu",
-      "link": "https://actu.orange.fr/videos/high-tech/ce-vieux-reseau-de-chaleur-est-francais-CNT000002udr4l.html",
-      "url": "https://actu.orange.fr/videos/high-tech/ce-vieux-reseau-de-chaleur-est-francais-CNT000002udr4l.html",
-      "publishedAt": "2026-12-05T17:20:17.000Z",
-      "date": "2026-12-05T17:20:17.000Z",
-      "description": "Cybersécurité et Télésurveillance; Tech et Accessoires. Mise en service... ChatGPT résout en quelques minutes un problème vieux de... 45 ans...",
-      "excerpt": "Cybersécurité et Télésurveillance; Tech et Accessoires. Mise en service... ChatGPT résout en quelques minutes un problème vieux de... 45 ans...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI lance ChatGPT Wallet pour permettre aux agents d'effectuer des achats - Unite.AI",
-      "link": "https://www.unite.ai/fr/openai-launches-chatgpt-wallet-for-agent-assisted-purchases/",
-      "url": "https://www.unite.ai/fr/openai-launches-chatgpt-wallet-for-agent-assisted-purchases/",
-      "publishedAt": "2026-12-05T17:08:22.000Z",
-      "date": "2026-12-05T17:08:22.000Z",
-      "description": "Conférences cybersécurité · Conférences robotique · Conférences SEO... Points clés ChatGPT Wallet conserve les détails de carte des marchands en...",
-      "excerpt": "Conférences cybersécurité · Conférences robotique · Conférences SEO... Points clés ChatGPT Wallet conserve les détails de carte des marchands en...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Votre logiciel est dit compatible par ChatGPT, mais il ne l'est plus? Corrigez la source",
-      "link": "https://www.menow.fr/votre-logiciel-est-dit-compatible-par-chatgpt-mais-il-ne-lest-plus-corrigez-la-source/",
-      "url": "https://www.menow.fr/votre-logiciel-est-dit-compatible-par-chatgpt-mais-il-ne-lest-plus-corrigez-la-source/",
-      "publishedAt": "2026-12-05T16:37:30.000Z",
-      "date": "2026-12-05T16:37:30.000Z",
-      "description": "Votre logiciel est dit compatible par ChatGPT, mais il ne l'est plus?... Une page commerciale, les notes de version et l'aide ne doivent pas se...",
-      "excerpt": "Votre logiciel est dit compatible par ChatGPT, mais il ne l'est plus?... Une page commerciale, les notes de version et l'aide ne doivent pas se...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Les dots de ChatGPT sont arrivés en France - Korben",
-      "link": "https://korben.info/les-dots-de-chatgpt-sont-arrives-en-france.html",
-      "url": "https://korben.info/les-dots-de-chatgpt-sont-arrives-en-france.html",
-      "publishedAt": "2026-12-05T16:20:29.000Z",
-      "date": "2026-12-05T16:20:29.000Z",
-      "description": "... ChatGPT ou la page chatgpt.com/dots. Ces agents personnels avaient été... Les métiers de la Cybersécurité et de l'Intelligence Artificielle.",
-      "excerpt": "... ChatGPT ou la page chatgpt.com/dots. Ces agents personnels avaient été... Les métiers de la Cybersécurité et de l'Intelligence Artificielle.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
