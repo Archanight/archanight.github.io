@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:53:47.053Z",
+  "generatedAt": "2026-12-06T23:44:56.901Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -10,6 +10,86 @@
   "failedSources": [],
   "items": [
     {
+      "title": "L'attaque contre Infomaniak, nouvel épisode d'une vertigineuse série noire en cybersécurité",
+      "link": "https://www.letemps.ch/opinions/chroniques/l-attaque-contre-infomaniak-nouvel-episode-d-une-vertigineuse-serie-noire-en-cybersecurite",
+      "url": "https://www.letemps.ch/opinions/chroniques/l-attaque-contre-infomaniak-nouvel-episode-d-une-vertigineuse-serie-noire-en-cybersecurite",
+      "publishedAt": "2026-12-06T21:38:19.000Z",
+      "date": "2026-12-06T21:38:19.000Z",
+      "description": "L'attaque contre Infomaniak, nouvel épisode d'une vertigineuse série noire en cybersécurité... ChatGPT fête ses 4 ans d'existence dans une étrange...",
+      "excerpt": "L'attaque contre Infomaniak, nouvel épisode d'une vertigineuse série noire en cybersécurité... ChatGPT fête ses 4 ans d'existence dans une étrange...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Dots ChatGPT: automatiser, ça sert encore - YouTube",
+      "link": "https://www.youtube.com/shorts/fC5UMASoBUE",
+      "url": "https://www.youtube.com/shorts/fC5UMASoBUE",
+      "publishedAt": "2026-12-06T18:33:09.000Z",
+      "date": "2026-12-06T18:33:09.000Z",
+      "description": "... chatgpt / · notes de version de ChatGPT (2 décembre 2026) https://help.openai.com/en/articles/6825453- chatgpt - release-notes Chaque semaine, une...",
+      "excerpt": "... chatgpt / · notes de version de ChatGPT (2 décembre 2026) https://help.openai.com/en/articles/6825453- chatgpt - release-notes Chaque semaine, une...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Cybersécurité: Anthropic et OpenAI accélèrent sur le chiffrement post-quantique",
+      "link": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/anthropic-et-openai-accelerent-sur-le-chiffrement-post-quantique-2266439",
+      "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/anthropic-et-openai-accelerent-sur-le-chiffrement-post-quantique-2266439",
+      "publishedAt": "2026-12-06T17:40:15.000Z",
+      "date": "2026-12-06T17:40:15.000Z",
+      "description": "Les créateurs de Claude et ChatGPT ont annoncé samedi une accélération spectaculaire en matière de cybersécurité. Leur migration vers la cryptographie...",
+      "excerpt": "Les créateurs de Claude et ChatGPT ont annoncé samedi une accélération spectaculaire en matière de cybersécurité. Leur migration vers la cryptographie...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Faille TeamCity, des attaques visent déjà les build agents ( CVE -2026-136858)",
+      "link": "https://pasqualepillitteri.it/fr/news/40147/faille-teamcity-cve-2026-136858-build-agent",
+      "url": "https://pasqualepillitteri.it/fr/news/40147/faille-teamcity-cve-2026-136858-build-agent",
+      "publishedAt": "2026-12-06T16:30:03.000Z",
+      "date": "2026-12-06T16:30:03.000Z",
+      "description": "ChatGPT · Anthropic · Meta · Tesla · Outils IA & Avis · Grok · Amazon · Apple...",
+      "excerpt": "ChatGPT · Anthropic · Meta · Tesla · Outils IA & Avis · Grok · Amazon · Apple...",
+      "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
+    },
+    {
+      "title": "Un robot humanoïde dopé à l'IA tente de séduire des New-Yorkais sceptiques Le tout nouveau",
+      "link": "https://quid.ma/science-tech/un-robot-humanoide-dope-a-l-ia-tente-de-seduire-des-new-yorkais-sceptiques-le-tout-nouveau",
+      "url": "https://quid.ma/science-tech/un-robot-humanoide-dope-a-l-ia-tente-de-seduire-des-new-yorkais-sceptiques-le-tout-nouveau",
+      "publishedAt": "2026-12-06T15:44:36.000Z",
+      "date": "2026-12-06T15:44:36.000Z",
+      "description": "Grâce à l'intégration de ChatGPT, il est censé pouvoir... Cybersécurité...",
+      "excerpt": "Grâce à l'intégration de ChatGPT, il est censé pouvoir... Cybersécurité...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Des cyberattaques dopées à l'IA frappent la Suisse - Watson",
+      "link": "https://www.watson.ch/fr/suisse/technologie/166429506-des-cyberattaques-dopees-a-l-ia-frappent-la-suisse",
+      "url": "https://www.watson.ch/fr/suisse/technologie/166429506-des-cyberattaques-dopees-a-l-ia-frappent-la-suisse",
+      "publishedAt": "2026-12-06T14:12:16.000Z",
+      "date": "2026-12-06T14:12:16.000Z",
+      "description": "L'Office fédéral de la cybersécurité a reçu douze signalements concernant des infrastructures critiques ces dernières semaines.",
+      "excerpt": "L'Office fédéral de la cybersécurité a reçu douze signalements concernant des infrastructures critiques ces dernières semaines.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Les GPT personnalisés de ChatGPT seront désactivés le 11 décembre: comment migrer les vôtres",
+      "link": "https://www.notebookcheck.biz/Les-GPT-personnalises-de-ChatGPT-seront-desactives-le-11-decembre-comment-migrer-les-votres.1470009.0.html",
+      "url": "https://www.notebookcheck.biz/Les-GPT-personnalises-de-ChatGPT-seront-desactives-le-11-decembre-comment-migrer-les-votres.1470009.0.html",
+      "publishedAt": "2026-12-06T14:03:35.000Z",
+      "date": "2026-12-06T14:03:35.000Z",
+      "description": "OpenAI retirera les GPT personnalisés de ChatGPT le 11 décembre, quelle que soit la formule d'abonnement. Si vous avez créé vos propres GPT,...",
+      "excerpt": "OpenAI retirera les GPT personnalisés de ChatGPT le 11 décembre, quelle que soit la formule d'abonnement. Si vous avez créé vos propres GPT,...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Tu parles, ChatGPT écrit: la dictée en direct #shorts - YouTube",
+      "link": "https://www.youtube.com/shorts/43AqvKL0o6c",
+      "url": "https://www.youtube.com/shorts/43AqvKL0o6c",
+      "publishedAt": "2026-12-06T12:06:09.000Z",
+      "date": "2026-12-06T12:06:09.000Z",
+      "description": "... notes de version de ChatGPT, 18/11/2026 — https://help.openai.com/en/articles/6825453- chatgpt - release-notes Épisode complet sur la chaîne: L'IA...",
+      "excerpt": "... notes de version de ChatGPT, 18/11/2026 — https://help.openai.com/en/articles/6825453- chatgpt - release-notes Épisode complet sur la chaîne: L'IA...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
       "title": "La NSA alerte sur les risques de cybersécurité liés à l'IA - RTL Info",
       "link": "https://www.rtl.be/actu/magazine/hi-tech/lextinction-de-lhumanite-dici-quelques-annees-le-cofondateur-de-skype-tres/2026-12-05/article/808904",
       "url": "https://www.rtl.be/actu/magazine/hi-tech/lextinction-de-lhumanite-dici-quelques-annees-le-cofondateur-de-skype-tres/2026-12-05/article/808904",
@@ -17,6 +97,16 @@
       "date": "2026-12-06T12:02:07.000Z",
       "description": "... ChatGPT...",
       "excerpt": "... ChatGPT...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "L'IA étend la surface d'attaque mais sert aussi les défenses - Brief IA",
+      "link": "https://www.briefia.fr/article/l-ia-etend-la-surface-d-attaque-mais-sert-aussi-les-defenses",
+      "url": "https://www.briefia.fr/article/l-ia-etend-la-surface-d-attaque-mais-sert-aussi-les-defenses",
+      "publishedAt": "2026-12-06T07:11:10.000Z",
+      "date": "2026-12-06T07:11:10.000Z",
+      "description": "Le SOC gagne en productivité. L'IA aide à prioriser les alertes... Audience professionnelle française · Référencé Google News · Cité par ChatGPT,...",
+      "excerpt": "Le SOC gagne en productivité. L'IA aide à prioriser les alertes... Audience professionnelle française · Référencé Google News · Cité par ChatGPT,...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
@@ -38,96 +128,6 @@
       "description": "Nous sommes actuellement plus de 1560 à avoir signé la pétition demandant une autorisation d'accès au Ponton de la Bordelaise pour les plongeurs.",
       "excerpt": "Nous sommes actuellement plus de 1560 à avoir signé la pétition demandant une autorisation d'accès au Ponton de la Bordelaise pour les plongeurs.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "SOAPA: des agents IA pour les enquêtes des SOC en 2026 - Brief IA",
-      "link": "https://www.briefia.fr/article/soapa-des-agents-ia-pour-les-enquetes-des-soc-en-2026",
-      "url": "https://www.briefia.fr/article/soapa-des-agents-ia-pour-les-enquetes-des-soc-en-2026",
-      "publishedAt": "2026-12-06T02:16:03.000Z",
-      "date": "2026-12-06T02:16:03.000Z",
-      "description": "L'automatisation répondait déjà aux difficultés des SOC... Audience professionnelle française · Référencé Google News · Cité par ChatGPT, Claude et...",
-      "excerpt": "L'automatisation répondait déjà aux difficultés des SOC... Audience professionnelle française · Référencé Google News · Cité par ChatGPT, Claude et...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Récap suisse 5.12: Ochsner Sport signale un accès non autorisé - DCOD",
-      "link": "https://dcod.ch/2026/12/05/recap-suisse-5-12-ochsner-sport-signale-un-acces-non-autorise/",
-      "url": "https://dcod.ch/2026/12/05/recap-suisse-5-12-ochsner-sport-signale-un-acces-non-autorise/",
-      "publishedAt": "2026-12-05T23:27:46.000Z",
-      "date": "2026-12-05T23:27:46.000Z",
-      "description": "Disponibles pour les abonnements payants de ChatGPT, les agents... Cybersécurité de 0 à Expert est un guide pas à pas qui vous emmène du...",
-      "excerpt": "Disponibles pour les abonnements payants de ChatGPT, les agents... Cybersécurité de 0 à Expert est un guide pas à pas qui vous emmène du...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Les IA d'OpenAI infiltrent seules le réseau test Zero Energy - Brief IA",
-      "link": "https://www.briefia.fr/article/les-ia-d-openai-infiltrent-seules-le-reseau-test-zero-energy",
-      "url": "https://www.briefia.fr/article/les-ia-d-openai-infiltrent-seules-le-reseau-test-zero-energy",
-      "publishedAt": "2026-12-05T23:11:10.000Z",
-      "date": "2026-12-05T23:11:10.000Z",
-      "description": "... cybersécurité Les tests montrent des exploits avancés mais des scores... Audience professionnelle française · Référencé Google News · Cité par ChatGPT,...",
-      "excerpt": "... cybersécurité Les tests montrent des exploits avancés mais des scores... Audience professionnelle française · Référencé Google News · Cité par ChatGPT,...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI manque son objectif, les revenus bloqués à 50 milliards de dollars",
-      "link": "https://pasqualepillitteri.it/fr/news/39715/openai-revenus-50-milliards-objectif-manque",
-      "url": "https://pasqualepillitteri.it/fr/news/39715/openai-revenus-50-milliards-objectif-manque",
-      "publishedAt": "2026-12-05T22:49:17.000Z",
-      "date": "2026-12-05T22:49:17.000Z",
-      "description": "OpenAI est l'entreprise américaine qui développe ChatGPT et les modèles GPT. Le chatbot s'utilise gratuitement ou avec un abonnement mensuel, tandis...",
-      "excerpt": "OpenAI est l'entreprise américaine qui développe ChatGPT et les modèles GPT. Le chatbot s'utilise gratuitement ou avec un abonnement mensuel, tandis...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Chiffrement d'internet: on connaît les auteurs des découvertes inquiétantes annoncées par la NSA",
-      "link": "https://www.presse-citron.net/anthropic-openai-percee-nsa/",
-      "url": "https://www.presse-citron.net/anthropic-openai-percee-nsa/",
-      "publishedAt": "2026-12-05T22:38:55.000Z",
-      "date": "2026-12-05T22:38:55.000Z",
-      "description": "... ChatGPT... Cybersécurité. Chiffrement d'internet: on connaît les auteurs des découvertes inquiétantes annoncées par la NSA. La NSA a évoqué des...",
-      "excerpt": "... ChatGPT... Cybersécurité. Chiffrement d'internet: on connaît les auteurs des découvertes inquiétantes annoncées par la NSA. La NSA a évoqué des...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Tumbler Ridge: une juge ordonne la divulgation des conversations sur ChatGPT",
-      "link": "https://ici.radio-canada.ca/article/info/2305314/openai-tumbler-ridge-conversation-juge",
-      "url": "https://ici.radio-canada.ca/article/info/2305314/openai-tumbler-ridge-conversation-juge",
-      "publishedAt": "2026-12-05T21:30:03.000Z",
-      "date": "2026-12-05T21:30:03.000Z",
-      "description": "Cybersécurité · À la une · À la une · Éducation · Immigration · Logement... ChatGPT sont déjà connues du public grâce à la couverture médiatique. Le...",
-      "excerpt": "Cybersécurité · À la une · À la une · Éducation · Immigration · Logement... ChatGPT sont déjà connues du public grâce à la couverture médiatique. Le...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Anthropic et OpenAI ont découvert des \"faiblesses\" dans la cryptographie, mais écartent une...",
-      "link": "https://fr.tradingview.com/news/afp:a0ef072661689:0/",
-      "url": "https://fr.tradingview.com/news/afp:a0ef072661689:0/",
-      "publishedAt": "2026-12-05T19:56:41.000Z",
-      "date": "2026-12-05T19:56:41.000Z",
-      "description": "... ChatGPT. Mercredi, la Maison Blanche, la NSA et l'Agence américaine de cybersécurité et de sécurité des infrastructures (CISA) ont communiqué sur...",
-      "excerpt": "... ChatGPT. Mercredi, la Maison Blanche, la NSA et l'Agence américaine de cybersécurité et de sécurité des infrastructures (CISA) ont communiqué sur...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Ordinateurs quantiques, les risques réels pour Internet, SSH et Bitcoin - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/39700/ordinateurs-quantiques-risques-internet-ssh-bitcoin",
-      "url": "https://pasqualepillitteri.it/fr/news/39700/ordinateurs-quantiques-risques-internet-ssh-bitcoin",
-      "publishedAt": "2026-12-05T19:17:39.000Z",
-      "date": "2026-12-05T19:17:39.000Z",
-      "description": "Ce que risquent le web, SSH et Bitcoin, avec les remplaçants prêts en 2024. Les plus lus · Cybersécurité...",
-      "excerpt": "Ce que risquent le web, SSH et Bitcoin, avec les remplaçants prêts en 2024. Les plus lus · Cybersécurité...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Cybersécurité: l'État débloque 200 millions d'euros pour l'IA et la souveraineté numérique",
-      "link": "https://www.sophianet.com/article/cybersecurite-etat-200-millions-euros-ia-souverainete-numerique",
-      "url": "https://www.sophianet.com/article/cybersecurite-etat-200-millions-euros-ia-souverainete-numerique",
-      "publishedAt": "2026-12-05T18:40:54.000Z",
-      "date": "2026-12-05T18:40:54.000Z",
-      "description": "X LinkedIn ChatGPT Claude. Résumé IA. +. Face à la multiplication des... cybersécurité, dans le prolongement de la Stratégie nationale de cybersécurité...",
-      "excerpt": "X LinkedIn ChatGPT Claude. Résumé IA. +. Face à la multiplication des... cybersécurité, dans le prolongement de la Stratégie nationale de cybersécurité...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
 }
