@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:44:56.901Z",
+  "generatedAt": "2026-12-07T05:16:20.932Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -18,6 +18,16 @@
       "description": "L'attaque contre Infomaniak, nouvel épisode d'une vertigineuse série noire en cybersécurité... ChatGPT fête ses 4 ans d'existence dans une étrange...",
       "excerpt": "L'attaque contre Infomaniak, nouvel épisode d'une vertigineuse série noire en cybersécurité... ChatGPT fête ses 4 ans d'existence dans une étrange...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "EA Sports FC 27 The Grounds: mise à jour, niveau max 70 et Pitch Pong - games.gg",
+      "link": "https://games.gg/fr/ea-sports-fc-27/guides/ea-sports-fc-27-the-grounds-mise-%C3%A0-jour-niveau-max-70-et-pitch-pong/",
+      "url": "https://games.gg/fr/ea-sports-fc-27/guides/ea-sports-fc-27-the-grounds-mise-%C3%A0-jour-niveau-max-70-et-pitch-pong/",
+      "publishedAt": "2026-12-06T21:29:20.000Z",
+      "date": "2026-12-06T21:29:20.000Z",
+      "description": "Notes de mise à jour FC 27 Title Update 1.2.0... Nos guides vous répondent dans ChatGPT, avec des tests, des actus et des dates de sortie.",
+      "excerpt": "Notes de mise à jour FC 27 Title Update 1.2.0... Nos guides vous répondent dans ChatGPT, avec des tests, des actus et des dates de sortie.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     },
     {
       "title": "Dots ChatGPT: automatiser, ça sert encore - YouTube",
@@ -117,16 +127,6 @@
       "date": "2026-12-06T04:53:14.000Z",
       "description": "Petition update Collectif Santé et Environnement des Terres du Quercy. Arrêté préfectoral validant le projet de Méthaniseur TROTOCO METHA. Citoyens...",
       "excerpt": "Petition update Collectif Santé et Environnement des Terres du Quercy. Arrêté préfectoral validant le projet de Méthaniseur TROTOCO METHA. Citoyens...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Petition update · Point d'étape - Change.org",
-      "link": "https://www.change.org/p/pour-un-acc%C3%A8s-des-plongeurs-naturalistes-au-ponton-de-la-bordelaise-%C3%A9tang-de-thau/u/35745654",
-      "url": "https://www.change.org/p/pour-un-acc%C3%A8s-des-plongeurs-naturalistes-au-ponton-de-la-bordelaise-%C3%A9tang-de-thau/u/35745654",
-      "publishedAt": "2026-12-06T03:47:46.000Z",
-      "date": "2026-12-06T03:47:46.000Z",
-      "description": "Nous sommes actuellement plus de 1560 à avoir signé la pétition demandant une autorisation d'accès au Ponton de la Bordelaise pour les plongeurs.",
-      "excerpt": "Nous sommes actuellement plus de 1560 à avoir signé la pétition demandant une autorisation d'accès au Ponton de la Bordelaise pour les plongeurs.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
