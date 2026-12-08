@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:54:32.346Z",
+  "generatedAt": "2026-12-08T05:54:37.569Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -10,6 +10,116 @@
   "failedSources": [],
   "items": [
     {
+      "title": "HomeView ChatGPT Claude iOS 27.3: pas en France - onie.fr",
+      "link": "https://onie.fr/maison-connectee/homeview-chatgpt-claude-ios-27-3-france/",
+      "url": "https://onie.fr/maison-connectee/homeview-chatgpt-claude-ios-27-3-france/",
+      "publishedAt": "2026-12-08T02:00:03.000Z",
+      "date": "2026-12-08T02:00:03.000Z",
+      "description": "La release candidate d'iOS 27.3 contient des indices techniques annonçant l'arrivée de chatbots IA comme ChatGPT et Claude sur HomeView,...",
+      "excerpt": "La release candidate d'iOS 27.3 contient des indices techniques annonçant l'arrivée de chatbots IA comme ChatGPT et Claude sur HomeView,...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Apple HomeView - ChatGPT et Claude avec iOS 27.3 - AppSystem",
+      "link": "https://www.appsystem.fr/266101/homeview-chatgpt-claude-ios-27-3/",
+      "url": "https://www.appsystem.fr/266101/homeview-chatgpt-claude-ios-27-3/",
+      "publishedAt": "2026-12-08T01:54:24.000Z",
+      "date": "2026-12-08T01:54:24.000Z",
+      "description": "Apple utilise cette même catégorie pour des applications comme ChatGPT, Claude et Gemini dans CarPlay.... Cybersécurité: naviguer en confiance sur...",
+      "excerpt": "Apple utilise cette même catégorie pour des applications comme ChatGPT, Claude et Gemini dans CarPlay.... Cybersécurité: naviguer en confiance sur...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Compte ChatGPT piraté: faut-il notifier la CNIL? - dpo partage",
+      "link": "https://www.dpo-partage.fr/compte-chatgpt-pirate-notifier-cnil/",
+      "url": "https://www.dpo-partage.fr/compte-chatgpt-pirate-notifier-cnil/",
+      "publishedAt": "2026-12-08T01:40:00.000Z",
+      "date": "2026-12-08T01:40:00.000Z",
+      "description": "Cybersécurité. Compte ChatGPT piraté: faut-il notifier la CNIL sous 72 heures? Rédigé par Sophie LHEMON le 8 décembre 2026 à 2h30 Pour monter en...",
+      "excerpt": "Cybersécurité. Compte ChatGPT piraté: faut-il notifier la CNIL sous 72 heures? Rédigé par Sophie LHEMON le 8 décembre 2026 à 2h30 Pour monter en...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "le patron de ChatGPT ne sait plus ce qui nous attend dans trois ans - Les Numériques",
+      "link": "https://www.lesnumeriques.com/intelligence-artificielle/nous-sommes-a-la-veille-de-la-singularite-le-patron-de-chatgpt-ne-sait-plus-ce-qui-nous-attend-dans-trois-ans-n269347.html",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/nous-sommes-a-la-veille-de-la-singularite-le-patron-de-chatgpt-ne-sait-plus-ce-qui-nous-attend-dans-trois-ans-n269347.html",
+      "publishedAt": "2026-12-07T22:56:11.000Z",
+      "date": "2026-12-07T22:56:11.000Z",
+      "description": "ChatGPT / GPT-4. Nos réseaux: Suivez-nous. Ajoutez-nous à vos favoris Google. Commenter. Aymeric Geoffre-Rouland. Pilote de l'actu et journaliste...",
+      "excerpt": "ChatGPT / GPT-4. Nos réseaux: Suivez-nous. Ajoutez-nous à vos favoris Google. Commenter. Aymeric Geoffre-Rouland. Pilote de l'actu et journaliste...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "AWS, Microsoft et Google renforcent la cybersécurité par l'IA - Brief IA",
+      "link": "https://www.briefia.fr/article/aws-microsoft-et-google-renforcent-la-cybersecurite-par-l-ia",
+      "url": "https://www.briefia.fr/article/aws-microsoft-et-google-renforcent-la-cybersecurite-par-l-ia",
+      "publishedAt": "2026-12-07T21:21:31.000Z",
+      "date": "2026-12-07T21:21:31.000Z",
+      "description": "AWS, Microsoft et Google renforcent la cybersécurité par l'IA... Selon pdfu, la version candidate d'iOS 27.3 active la prise en charge de ChatGPT et...",
+      "excerpt": "AWS, Microsoft et Google renforcent la cybersécurité par l'IA... Selon pdfu, la version candidate d'iOS 27.3 active la prise en charge de ChatGPT et...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "DeepL face à Google Traduction et ChatGPT pour traduire sans erreur - Linformatique.org",
+      "link": "https://www.linformatique.org/deepl-face-google-traduction-chatgpt-comparatif/",
+      "url": "https://www.linformatique.org/deepl-face-google-traduction-chatgpt-comparatif/",
+      "publishedAt": "2026-12-07T20:22:06.000Z",
+      "date": "2026-12-07T20:22:06.000Z",
+      "description": "... SOC 2 Type II, sans aucun réentraînement sur vos documents. Sur ChatGPT, ce même isolement contractuel impose de souscrire aux plans...",
+      "excerpt": "... SOC 2 Type II, sans aucun réentraînement sur vos documents. Sur ChatGPT, ce même isolement contractuel impose de souscrire aux plans...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT, Claude et les autres IA arrivent sur Apple HomeView - iPhoneSoft",
+      "link": "https://iphonesoft.fr/2026/12/07/chatgpt-claude-ia-apple-homeview",
+      "url": "https://iphonesoft.fr/2026/12/07/chatgpt-claude-ia-apple-homeview",
+      "publishedAt": "2026-12-07T20:00:43.000Z",
+      "date": "2026-12-07T20:00:43.000Z",
+      "description": "ChatGPT, Claude et les autres IA arrivent sur Apple HomeView... L'information, repérée par l'expert en code pdfu, se trouve dans la version Release...",
+      "excerpt": "ChatGPT, Claude et les autres IA arrivent sur Apple HomeView... L'information, repérée par l'expert en code pdfu, se trouve dans la version Release...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "L'Apple HomeView va avoir ChatGPT, Claude et d'autres IA - iPhoneAddict.fr",
+      "link": "https://iphoneaddict.fr/post/news-440806-lapple-homeview-chatgpt-claude-dautres-ia",
+      "url": "https://iphoneaddict.fr/post/news-440806-lapple-homeview-chatgpt-claude-dautres-ia",
+      "publishedAt": "2026-12-07T19:52:37.000Z",
+      "date": "2026-12-07T19:52:37.000Z",
+      "description": "Apple prépare l'arrivée de ChatGPT, Claude et d'autres chatbots IA sur son écran connecté HomeView. La release candidate d'iOS 27.3, disponible.",
+      "excerpt": "Apple prépare l'arrivée de ChatGPT, Claude et d'autres chatbots IA sur son écran connecté HomeView. La release candidate d'iOS 27.3, disponible.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Meta dévoile Mini-Frontier-Lab, Fable 5.2 atteint l'objectif dans 3,4 % des essais",
+      "link": "https://pasqualepillitteri.it/fr/news/40386/mini-frontier-lab-meta-agents-ia",
+      "url": "https://pasqualepillitteri.it/fr/news/40386/mini-frontier-lab-meta-agents-ia",
+      "publishedAt": "2026-12-07T18:41:29.000Z",
+      "date": "2026-12-07T18:41:29.000Z",
+      "description": "Cybersécurité · Matériel et PC · Gemini... ChatGPT · Anthropic · Meta · Tesla...",
+      "excerpt": "Cybersécurité · Matériel et PC · Gemini... ChatGPT · Anthropic · Meta · Tesla...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT: bientôt votre nouveau « Hey Google »? | Android MT",
+      "link": "https://android-mt.ouest-france.fr/news/decryptage/chatgpt-bientot-votre-nouveau-hey-google/233148/",
+      "url": "https://android-mt.ouest-france.fr/news/decryptage/chatgpt-bientot-votre-nouveau-hey-google/233148/",
+      "publishedAt": "2026-12-07T18:40:34.000Z",
+      "date": "2026-12-07T18:40:34.000Z",
+      "description": "ChatGPT pourrait prochainement bénéficier de plus de possibilités d'interactions sur les smartphones Android.",
+      "excerpt": "ChatGPT pourrait prochainement bénéficier de plus de possibilités d'interactions sur les smartphones Android.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "iOS 27.3, macOS 27.3 et les autres en Release Candidate - iGeneration",
+      "link": "https://www.igen.fr/ios/2026/12/ios-273-macos-273-et-les-autres-en-release-candidate-159709",
+      "url": "https://www.igen.fr/ios/2026/12/ios-273-macos-273-et-les-autres-en-release-candidate-159709",
+      "publishedAt": "2026-12-07T18:32:35.000Z",
+      "date": "2026-12-07T18:32:35.000Z",
+      "description": "Apple livre aujourd'hui les versions Release Candidate d'iOS 27.3 et d'iPadOS 27.3 aux développeurs... ChatGPT. Recevez nos actualités par mail!",
+      "excerpt": "Apple livre aujourd'hui les versions Release Candidate d'iOS 27.3 et d'iPadOS 27.3 aux développeurs... ChatGPT. Recevez nos actualités par mail!",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
       "title": "Rapport d'IBM: cinq tendances pour 2027 mettent en lumière les coûts de l'IA, la...",
       "link": "https://www.lelezard.com/communique-rapport-d-ibm-cinq-tendances-pour-2027-mettent-en-lumiere-les-couts-de-l-ia-22463300.html",
       "url": "https://www.lelezard.com/communique-rapport-d-ibm-cinq-tendances-pour-2027-mettent-en-lumiere-les-couts-de-l-ia-22463300.html",
@@ -18,116 +128,6 @@
       "description": "La hausse des coûts de l'intelligence artificielle, les risques de cybersécurité et l'informatique quantique figurent parmi les cinq tendances qui...",
       "excerpt": "La hausse des coûts de l'intelligence artificielle, les risques de cybersécurité et l'informatique quantique figurent parmi les cinq tendances qui...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPTforce donne la voix à l'action - L'INFORMATICIEN & L'INFO CYBER-RISQUES",
-      "link": "https://www.linformaticien.com/magazine/tendances/941-ia/65576-chatgptforce-donne-la-voix-a-l-action.html",
-      "url": "https://www.linformaticien.com/magazine/tendances/941-ia/65576-chatgptforce-donne-la-voix-a-l-action.html",
-      "publishedAt": "2026-12-07T16:56:21.000Z",
-      "date": "2026-12-07T16:56:21.000Z",
-      "description": "Cybersécurité · Devops · Débats · Technologie · Solutions · Logiciel · Info... Avec Salesforce dans ChatGPT, les équipes n'ont qu'à dire à voix haute...",
-      "excerpt": "Cybersécurité · Devops · Débats · Technologie · Solutions · Logiciel · Info... Avec Salesforce dans ChatGPT, les équipes n'ont qu'à dire à voix haute...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "TeamViewer corrige une chaîne de failles CVSS 10, passez à la 15.84.7 - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/40291/teamviewer-corrige-chaine-failles-cvss-10-15-84-7",
-      "url": "https://pasqualepillitteri.it/fr/news/40291/teamviewer-corrige-chaine-failles-cvss-10-15-84-7",
-      "publishedAt": "2026-12-07T15:44:30.000Z",
-      "date": "2026-12-07T15:44:30.000Z",
-      "description": "Cybersécurité · Actualités IA... ChatGPT · Anthropic · Meta · Tesla...",
-      "excerpt": "Cybersécurité · Actualités IA... ChatGPT · Anthropic · Meta · Tesla...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Après les Dots de ChatGPT, Meta dégaine son assistant IA gratuit en France - Clubic.com",
-      "link": "https://www.clubic.com/actualite-643051-apres-les-dots-de-chatgpt-meta-degaine-son-assistant-ia-gratuit-en-france.html",
-      "url": "https://www.clubic.com/actualite-643051-apres-les-dots-de-chatgpt-meta-degaine-son-assistant-ia-gratuit-en-france.html",
-      "publishedAt": "2026-12-07T15:20:17.000Z",
-      "date": "2026-12-07T15:20:17.000Z",
-      "description": "Cinq jours après l'arrivée des Dots de ChatGPT en France, Muse apparaît à son tour sur l'App Store français... Cybersécurité · Intelligence...",
-      "excerpt": "Cinq jours après l'arrivée des Dots de ChatGPT en France, Muse apparaît à son tour sur l'App Store français... Cybersécurité · Intelligence...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT, Claude signalent des perturbations de service: que se passe-t-il - TradingView",
-      "link": "https://fr.tradingview.com/news/invezz:1aee43cf6b858:0/",
-      "url": "https://fr.tradingview.com/news/invezz:1aee43cf6b858:0/",
-      "publishedAt": "2026-12-07T14:39:30.000Z",
-      "date": "2026-12-07T14:39:30.000Z",
-      "description": "Ces perturbations interviennent également dans un contexte de retour de l'attention sur les implications de l'IA pour la cybersécurité. Dans une...",
-      "excerpt": "Ces perturbations interviennent également dans un contexte de retour de l'attention sur les implications de l'IA pour la cybersécurité. Dans une...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Sprinto lance un protocole de contexte de modèle (MCP) pour exécuter les flux de travail de...",
-      "link": "https://www.prnewswire.com/news-releases/sprinto-lance-un-protocole-de-contexte-de-modele-mcp-pour-executer-les-flux-de-travail-de-gouvernance-de-gestion-des-risques-et-de-conformite-grc-au-sein-de-claude-chatgpt-et-dautres-assistants-ia-302957954.html",
-      "url": "https://www.prnewswire.com/news-releases/sprinto-lance-un-protocole-de-contexte-de-modele-mcp-pour-executer-les-flux-de-travail-de-gouvernance-de-gestion-des-risques-et-de-conformite-grc-au-sein-de-claude-chatgpt-et-dautres-assistants-ia-302957954.html",
-      "publishedAt": "2026-12-07T14:33:49.000Z",
-      "date": "2026-12-07T14:33:49.000Z",
-      "description": "Send a Release · Return to PR Newswire homepage · News · Products... ChatGPT, Cursor, Microsoft Copilot Studio ou encore Gemini. Les équipes...",
-      "excerpt": "Send a Release · Return to PR Newswire homepage · News · Products... ChatGPT, Cursor, Microsoft Copilot Studio ou encore Gemini. Les équipes...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Ce casque audio permet de parler à ChatGPT sans faire le moindre bruit - Journal du Geek",
-      "link": "https://www.journaldugeek.com/2026/12/06/ce-casque-audio-permet-de-parler-a-chatgpt-sans-faire-le-moindre-bruit/",
-      "url": "https://www.journaldugeek.com/2026/12/06/ce-casque-audio-permet-de-parler-a-chatgpt-sans-faire-le-moindre-bruit/",
-      "publishedAt": "2026-12-07T13:50:45.000Z",
-      "date": "2026-12-07T13:50:45.000Z",
-      "description": "Dicter un e-mail ou discuter avec ChatGPT à voix haute dans un open space n'est pas forcément le meilleur moyen de se faire des amis au bureau.",
-      "excerpt": "Dicter un e-mail ou discuter avec ChatGPT à voix haute dans un open space n'est pas forcément le meilleur moyen de se faire des amis au bureau.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "ChatGPT, Claude signalent des perturbations de service: que se passe-t-il? - Invezz",
-      "link": "https://invezz.com/fr/actualites/2026/12/07/chatgpt-claude-signalent-des-perturbations-de-service-que-se-passe-t-il/",
-      "url": "https://invezz.com/fr/actualites/2026/12/07/chatgpt-claude-signalent-des-perturbations-de-service-que-se-passe-t-il/",
-      "publishedAt": "2026-12-07T11:43:32.000Z",
-      "date": "2026-12-07T11:43:32.000Z",
-      "description": "ChatGPT, Claude signalent des perturbations de service: que se... cybersécurité existant ont déclenché une alarme mondiale. Divulgation...",
-      "excerpt": "ChatGPT, Claude signalent des perturbations de service: que se... cybersécurité existant ont déclenché une alarme mondiale. Divulgation...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ANSSI et IA: attaque à plus de 2¹⁰⁰⁰ opérations - shattered.io",
-      "link": "https://shattered.io/fr/anssi-cryptanalyse-ia-aes-256-rsa-tls-1-3-menace-immediate/",
-      "url": "https://shattered.io/fr/anssi-cryptanalyse-ia-aes-256-rsa-tls-1-3-menace-immediate/",
-      "publishedAt": "2026-12-07T10:56:15.000Z",
-      "date": "2026-12-07T10:56:15.000Z",
-      "description": "... cybersécurité ont appelé le 7 décembre les institutions et les... ChatGPT Go...",
-      "excerpt": "... cybersécurité ont appelé le 7 décembre les institutions et les... ChatGPT Go...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI et Anthropic accélèrent pour prévenir les attaques liées à la cryptographie",
-      "link": "https://bourse.fortuneo.fr/actualites/openai-et-anthropic-accelerent-pour-prevenir-les-attaques-liees-a-la-cryptographie-1007660",
-      "url": "https://bourse.fortuneo.fr/actualites/openai-et-anthropic-accelerent-pour-prevenir-les-attaques-liees-a-la-cryptographie-1007660",
-      "publishedAt": "2026-12-07T10:44:20.000Z",
-      "date": "2026-12-07T10:44:20.000Z",
-      "description": "OpenAI et Anthropic, les deux laboratoires phares de l'IA, aux modèles ChatGPT... La cybersécurité reste au centre des préoccupations après qu...",
-      "excerpt": "OpenAI et Anthropic, les deux laboratoires phares de l'IA, aux modèles ChatGPT... La cybersécurité reste au centre des préoccupations après qu...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT recommande 40 artisans par ville, et presque jamais le même - Journaldunet.com",
-      "link": "https://www.journaldunet.com/seo/1559877-chatgpt-recommande-40-artisans-par-ville-et-presque-jamais-le-meme/",
-      "url": "https://www.journaldunet.com/seo/1559877-chatgpt-recommande-40-artisans-par-ville-et-presque-jamais-le-meme/",
-      "publishedAt": "2026-12-07T09:53:01.000Z",
-      "date": "2026-12-07T09:53:01.000Z",
-      "description": "ChatGPT, Gemini, Claude et Perplexity recommandent des dizaines d... Cybersécurité · Start-up · SEO/GEO · Cloud · Robotique · IA News · Média...",
-      "excerpt": "ChatGPT, Gemini, Claude et Perplexity recommandent des dizaines d... Cybersécurité · Start-up · SEO/GEO · Cloud · Robotique · IA News · Média...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT Dots: un assistant personnel vraiment utile? - Tinynews",
-      "link": "https://www.tinynews.be/chatgpt-dots-assistant-personnel-ia/",
-      "url": "https://www.tinynews.be/chatgpt-dots-assistant-personnel-ia/",
-      "publishedAt": "2026-12-07T09:42:02.000Z",
-      "date": "2026-12-07T09:42:02.000Z",
-      "description": "Découvrez ChatGPT Dots, l'assistant IA autonome disponible en Belgique... ChatGPT release notes (2 décembre 2026 · EN); OpenAI Developer Community...",
-      "excerpt": "Découvrez ChatGPT Dots, l'assistant IA autonome disponible en Belgique... ChatGPT release notes (2 décembre 2026 · EN); OpenAI Developer Community...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
 }
