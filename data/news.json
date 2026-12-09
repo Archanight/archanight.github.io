@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:27:25.818Z",
+  "generatedAt": "2026-12-09T03:03:05.363Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -10,14 +10,74 @@
   "failedSources": [],
   "items": [
     {
+      "title": "OpenAI offre des crédits gratuits à des testeurs en cybersécurité, jusqu'à 50 000 dollars...",
+      "link": "https://www.lefilia.fr/article/6590072-openai-offre-des-credits-gratuits-a-des-testeurs-en-cybersecurite-jusqu-a-50-000-dollars-selon-une-source",
+      "url": "https://www.lefilia.fr/article/6590072-openai-offre-des-credits-gratuits-a-des-testeurs-en-cybersecurite-jusqu-a-50-000-dollars-selon-une-source",
+      "publishedAt": "2026-12-08T22:52:40.000Z",
+      "date": "2026-12-08T22:52:40.000Z",
+      "description": "OpenAI propose jusqu'à 50 000 dollars de crédits gratuits, et dans de rares cas des millions, à des clients testant ses modèles en cybersécurité,...",
+      "excerpt": "OpenAI propose jusqu'à 50 000 dollars de crédits gratuits, et dans de rares cas des millions, à des clients testant ses modèles en cybersécurité,...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Handl Health annonce l'intégration de sa plateforme à Microsoft Copilot, ChatGPT, Claude...",
+      "link": "https://www.zonebourse.com/actualite-bourse/handl-health-annonce-la-integration-de-sa-plateforme-a-microsoft-copilot-chatgpt-claude-et-da-au-ce7850dadd81f52d",
+      "url": "https://www.zonebourse.com/actualite-bourse/handl-health-annonce-la-integration-de-sa-plateforme-a-microsoft-copilot-chatgpt-claude-et-da-au-ce7850dadd81f52d",
+      "publishedAt": "2026-12-08T19:28:41.000Z",
+      "date": "2026-12-08T19:28:41.000Z",
+      "description": "Handl Health a annoncé avoir connecté sa plateforme à Microsoft Copilot, ChatGPT, Claude et d'autres assistants d'intelligence artificielle.",
+      "excerpt": "Handl Health a annoncé avoir connecté sa plateforme à Microsoft Copilot, ChatGPT, Claude et d'autres assistants d'intelligence artificielle.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Stop ChatGPT from just agreeing with you # chatgpt #prompt - YouTube",
+      "link": "https://www.youtube.com/watch?v=JxqamcV8gPE",
+      "url": "https://www.youtube.com/watch?v=JxqamcV8gPE",
+      "publishedAt": "2026-12-08T18:59:58.000Z",
+      "date": "2026-12-08T18:59:58.000Z",
+      "description": "ChatGPT te donne raison 57 % du temps, même quand tu as tort (étude de Stanford). Voici comment le rendre honnête 1.",
+      "excerpt": "ChatGPT te donne raison 57 % du temps, même quand tu as tort (étude de Stanford). Voici comment le rendre honnête 1.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Les acheteurs d'Amazon ont utilisé les bots ChatGPT et Gemini plutôt qu'Alexa AI, selon un...",
+      "link": "https://www.zonebourse.com/actualite-bourse/les-acheteurs-da-amazon-ont-utilise-les-bots-chatgpt-et-gemini-plutot-qua-alexa-ai-selon-un-rappo-ce7850dadd8ff025",
+      "url": "https://www.zonebourse.com/actualite-bourse/les-acheteurs-da-amazon-ont-utilise-les-bots-chatgpt-et-gemini-plutot-qua-alexa-ai-selon-un-rappo-ce7850dadd8ff025",
+      "publishedAt": "2026-12-08T18:26:23.000Z",
+      "date": "2026-12-08T18:26:23.000Z",
+      "description": "Environ deux fois plus d'acheteurs d'Amazon utilisant un outil d'intelligence artificielle ont choisi ChatGPT d'OpenAI plutôt qu'Alexa for...",
+      "excerpt": "Environ deux fois plus d'acheteurs d'Amazon utilisant un outil d'intelligence artificielle ont choisi ChatGPT d'OpenAI plutôt qu'Alexa for...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Les agents dot de ChatGPT commencent à recevoir leur propre adresse e-mail - MACCUS",
+      "link": "https://maccus.fr/dot-chatgpt-adresse-email/",
+      "url": "https://maccus.fr/dot-chatgpt-adresse-email/",
+      "publishedAt": "2026-12-08T18:15:49.000Z",
+      "date": "2026-12-08T18:15:49.000Z",
+      "description": "Une adresse unique par agent. OpenAI a publié la nouveauté le 8 décembre dans les notes de version de ChatGPT, sous le titre « Email your dot », avec...",
+      "excerpt": "Une adresse unique par agent. OpenAI a publié la nouveauté le 8 décembre dans les notes de version de ChatGPT, sous le titre « Email your dot », avec...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
       "title": "Apple HomeView: ChatGPT, Claude et Gemini arriveraient sur l'écran connecté",
       "link": "https://www.clubic.com/actualite-643408-apple-homeview-chatgpt-claude-et-gemini-arriveraient-sur-l-ecran-connecte.html",
       "url": "https://www.clubic.com/actualite-643408-apple-homeview-chatgpt-claude-et-gemini-arriveraient-sur-l-ecran-connecte.html",
-      "publishedAt": "2026-12-08T16:10:29.000Z",
-      "date": "2026-12-08T16:10:29.000Z",
-      "description": "Les applications d'intelligence artificielle conversationnelle, telles que Claude, Google Gemini ou ChatGPT... SoC /CPU classiques (le GB10 par exemple,...",
-      "excerpt": "Les applications d'intelligence artificielle conversationnelle, telles que Claude, Google Gemini ou ChatGPT... SoC /CPU classiques (le GB10 par exemple,...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+      "publishedAt": "2026-12-08T17:40:29.000Z",
+      "date": "2026-12-08T17:40:29.000Z",
+      "description": "Les applications d'intelligence artificielle conversationnelle, telles que Claude, Google Gemini ou ChatGPT... La version « release candidate » d'iOS...",
+      "excerpt": "Les applications d'intelligence artificielle conversationnelle, telles que Claude, Google Gemini ou ChatGPT... La version « release candidate » d'iOS...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Are consoles finished? #ps5 #ai # chatgpt #claude - YouTube",
+      "link": "https://www.youtube.com/watch?v=ea29BrZjzP4",
+      "url": "https://www.youtube.com/watch?v=ea29BrZjzP4",
+      "publishedAt": "2026-12-08T15:25:44.000Z",
+      "date": "2026-12-08T15:25:44.000Z",
+      "description": "#ps5 #ai # chatgpt #claude. @Monsieur_Futur 8 likes 442 views 4h ago... Xbox Can Get MORE Ray Tracing With This Update (PC has it right now).",
+      "excerpt": "#ps5 #ai # chatgpt #claude. @Monsieur_Futur 8 likes 442 views 4h ago... Xbox Can Get MORE Ray Tracing With This Update (PC has it right now).",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     },
     {
       "title": "Salesloft présente les données en temps réel des opportunités aux côtés de l'analyse de ChatGPT",
@@ -60,73 +120,13 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     },
     {
-      "title": "ChatGPT vient de repenser son application mobile: voici 5 astuces pour en profiter pleinement",
-      "link": "https://global.techradar.com/fr-fr/ai-platforms-assistants/chatgpt-vient-de-repenser-son-application-mobile-voici-5-astuces-pour-en-profiter-pleinement",
-      "url": "https://global.techradar.com/fr-fr/ai-platforms-assistants/chatgpt-vient-de-repenser-son-application-mobile-voici-5-astuces-pour-en-profiter-pleinement",
-      "publishedAt": "2026-12-08T11:47:35.000Z",
-      "date": "2026-12-08T11:47:35.000Z",
-      "description": "Une navigation personnalisable et des agents IA plus accessibles.... OpenAI a considérablement remanié l'application mobile de ChatGPT. Cette nouvelle...",
-      "excerpt": "Une navigation personnalisable et des agents IA plus accessibles.... OpenAI a considérablement remanié l'application mobile de ChatGPT. Cette nouvelle...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "\"Il récite mot pour mot\" le contenu du journal et \"imite son style d'écriture\": le chatbot Grok d...",
-      "link": "https://www.lindependant.fr/2026/12/08/il-recite-mot-pour-mot-le-contenu-du-journal-et-imite-son-style-decriture-le-chatbot-grok-delon-musk-poursuivi-en-justice-par-le-new-york-times-13692239.php",
-      "url": "https://www.lindependant.fr/2026/12/08/il-recite-mot-pour-mot-le-contenu-du-journal-et-imite-son-style-decriture-le-chatbot-grok-delon-musk-poursuivi-en-justice-par-le-new-york-times-13692239.php",
-      "publishedAt": "2026-12-08T11:36:34.000Z",
-      "date": "2026-12-08T11:36:34.000Z",
-      "description": "Cybersécurité: ChatGPT, Mistral, Claude, Grok, Perplexity, Gemini… Gare aux données personnelles et industrielles livrées aux agents IA. Créer des...",
-      "excerpt": "Cybersécurité: ChatGPT, Mistral, Claude, Grok, Perplexity, Gemini… Gare aux données personnelles et industrielles livrées aux agents IA. Créer des...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Google Spam Update de décembre 2026: la dernière de l'année? - Abondance",
-      "link": "https://www.abondance.com/20261208-3153505-google-spam-update-de-decembre-2026-la-derniere-de-lannee.html",
-      "url": "https://www.abondance.com/20261208-3153505-google-spam-update-de-decembre-2026-la-derniere-de-lannee.html",
-      "publishedAt": "2026-12-08T09:59:22.000Z",
-      "date": "2026-12-08T09:59:22.000Z",
-      "description": "Résumer cet article avec: ChatGPT · Mistral · Claude · Perplexity · Grok. Résumer cet article avec: Résumer l'article sur ChatGPT ChatGPT · Résumer...",
-      "excerpt": "Résumer cet article avec: ChatGPT · Mistral · Claude · Perplexity · Grok. Résumer cet article avec: Résumer l'article sur ChatGPT ChatGPT · Résumer...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Apple travaille sur le problème de scintillement des MacBook Pro OLED et contacte des...",
-      "link": "https://www.macg.co/mac/2026/12/apple-travaille-sur-le-probleme-de-scintillement-des-macbook-pro-oled-et-contacte-des-clients-touches-312931",
-      "url": "https://www.macg.co/mac/2026/12/apple-travaille-sur-le-probleme-de-scintillement-des-macbook-pro-oled-et-contacte-des-clients-touches-312931",
-      "publishedAt": "2026-12-08T09:46:37.000Z",
-      "date": "2026-12-08T09:46:37.000Z",
-      "description": "... IA: Claude parle français pour mieux concurrencer ChatGPT. Fermer menu principal. MacGeneration... Release Candidate. 07/12/2026 à 19:29.",
-      "excerpt": "... IA: Claude parle français pour mieux concurrencer ChatGPT. Fermer menu principal. MacGeneration... Release Candidate. 07/12/2026 à 19:29.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Kingsland révoque un règlement préparé avec ChatGPT - Brief IA",
-      "link": "https://www.briefia.fr/article/kingsland-revoque-un-reglement-prepare-avec-chatgpt",
-      "url": "https://www.briefia.fr/article/kingsland-revoque-un-reglement-prepare-avec-chatgpt",
-      "publishedAt": "2026-12-08T08:16:34.000Z",
-      "date": "2026-12-08T08:16:34.000Z",
-      "description": "Kingsland a révoqué un règlement de zonage préparé avec ChatGPT après la découverte d'irrégularités, notamment la mention d'un district industriel...",
-      "excerpt": "Kingsland a révoqué un règlement de zonage préparé avec ChatGPT après la découverte d'irrégularités, notamment la mention d'un district industriel...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT: le scientifique en chef d'OpenAI veut freiner l'IA avant qu'elle nous échappe",
-      "link": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-le-scientifique-en-chef-d-openai-veut-freiner-l-ia-avant-qu-elle-nous-echappe-n269364.html",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-le-scientifique-en-chef-d-openai-veut-freiner-l-ia-avant-qu-elle-nous-echappe-n269364.html",
-      "publishedAt": "2026-12-08T07:50:17.000Z",
-      "date": "2026-12-08T07:50:17.000Z",
-      "description": "ChatGPT / GPT-4. Nos réseaux: Suivez-nous. Ajoutez-nous à vos favoris... Les Nums, l' Update. sponsorisé. #04 avec Bastien Lion: « Plus que...",
-      "excerpt": "ChatGPT / GPT-4. Nos réseaux: Suivez-nous. Ajoutez-nous à vos favoris... Les Nums, l' Update. sponsorisé. #04 avec Bastien Lion: « Plus que...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Reid Hoffman appelle les labos d'IA à renforcer la cybersécurité - Brief IA",
-      "link": "https://www.briefia.fr/article/reid-hoffman-appelle-les-labos-d-ia-a-renforcer-la-cybersecurite",
-      "url": "https://www.briefia.fr/article/reid-hoffman-appelle-les-labos-d-ia-a-renforcer-la-cybersecurite",
-      "publishedAt": "2026-12-08T07:11:28.000Z",
-      "date": "2026-12-08T07:11:28.000Z",
-      "description": "Reid Hoffman appelle les labos d'IA à renforcer la cybersécurité... Kingsland a révoqué un règlement de zonage préparé avec ChatGPT concernant les...",
-      "excerpt": "Reid Hoffman appelle les labos d'IA à renforcer la cybersécurité... Kingsland a révoqué un règlement de zonage préparé avec ChatGPT concernant les...",
+      "title": "Culture IA: Meta lance son agent IA Muse en France - 08/12: Actualités - Orange Actu",
+      "link": "https://actu.orange.fr/videos/economie/culture-ia-meta-lance-son-agent-ia-muse-en-france-08-12-CNT000002ufcMk.html",
+      "url": "https://actu.orange.fr/videos/economie/culture-ia-meta-lance-son-agent-ia-muse-en-france-08-12-CNT000002ufcMk.html",
+      "publishedAt": "2026-12-08T12:23:21.000Z",
+      "date": "2026-12-08T12:23:21.000Z",
+      "description": "Cybersécurité et Télésurveillance; Tech et Accessoires. Mise en service... Culture IA: \"Dots\", les agents de ChatGPT arrivent en France, par Anthony...",
+      "excerpt": "Cybersécurité et Télésurveillance; Tech et Accessoires. Mise en service... Culture IA: \"Dots\", les agents de ChatGPT arrivent en France, par Anthony...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
