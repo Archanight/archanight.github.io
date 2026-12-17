@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:36:10.795Z",
+  "generatedAt": "2026-12-17T03:56:16.880Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,46 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "ChatGPT Skydive: ce que le DPO vérifie avant activation - dpo partage",
+      "link": "https://www.dpo-partage.fr/chatgpt-skydive-rgpd/",
+      "url": "https://www.dpo-partage.fr/chatgpt-skydive-rgpd/",
+      "publishedAt": "2026-12-17T00:38:59.000Z",
+      "date": "2026-12-17T00:38:59.000Z",
+      "description": "ChatGPT Skydive voit tout l'écran du Mac en continu et s... Cybersécurité IA et nouvelles réglementationsCNIL et sanctionsTous les thèmes →.",
+      "excerpt": "ChatGPT Skydive voit tout l'écran du Mac en continu et s... Cybersécurité IA et nouvelles réglementationsCNIL et sanctionsTous les thèmes →.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT Desktop Turns Activity into Local Codex Memories - Amazon Music",
+      "link": "https://music.amazon.fr/podcasts/30c44904-68e1-4f34-bbd1-1a09c9524ddd/episodes/bd303932-08cb-4889-a5ca-a3a6b80c049f/the-codex-changelog-chatgpt-desktop-turns-activity-into-local-codex-memories",
+      "url": "https://music.amazon.fr/podcasts/30c44904-68e1-4f34-bbd1-1a09c9524ddd/episodes/bd303932-08cb-4889-a5ca-a3a6b80c049f/the-codex-changelog-chatgpt-desktop-turns-activity-into-local-codex-memories",
+      "publishedAt": "2026-12-16T22:34:09.000Z",
+      "date": "2026-12-16T22:34:09.000Z",
+      "description": "This episode breaks down how the latest macOS ChatGPT app update turns desktop activity into local Markdown memories using accessibility event...",
+      "excerpt": "This episode breaks down how the latest macOS ChatGPT app update turns desktop activity into local Markdown memories using accessibility event...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "ChatGPT: quand une suspension de 24 heures est possible - Branchez-Vous",
+      "link": "https://branchez-vous.com/actualites/chatgpt-suspension-compte/",
+      "url": "https://branchez-vous.com/actualites/chatgpt-suspension-compte/",
+      "publishedAt": "2026-12-16T22:06:07.000Z",
+      "date": "2026-12-16T22:06:07.000Z",
+      "description": "Intelligence artificielleMobilité et télécomsInformatiqueGadgets et objets connectés Cybersécurité Société numériqueTests et guides... ChatGPT peut...",
+      "excerpt": "Intelligence artificielleMobilité et télécomsInformatiqueGadgets et objets connectés Cybersécurité Société numériqueTests et guides... ChatGPT peut...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Ce Charentais avait agressé sexuellement sa belle-fille de 12 ans et en avait parlé à ChatGPT",
+      "link": "https://www.lanouvellerepublique.fr/charente/ce-charentais-avait-agresse-sexuellement-sa-belle-fille-de-12-ans-et-en-avait-parle-a-chatgpt-1797431449",
+      "url": "https://www.lanouvellerepublique.fr/charente/ce-charentais-avait-agresse-sexuellement-sa-belle-fille-de-12-ans-et-en-avait-parle-a-chatgpt-1797431449",
+      "publishedAt": "2026-12-16T20:35:04.000Z",
+      "date": "2026-12-16T20:35:04.000Z",
+      "description": "Ce Charentais avait agressé sexuellement sa belle-fille de 12 ans et en avait parlé à ChatGPT... Cybersécurité: la nouvelle loi « ne va pas améliorer...",
+      "excerpt": "Ce Charentais avait agressé sexuellement sa belle-fille de 12 ans et en avait parlé à ChatGPT... Cybersécurité: la nouvelle loi « ne va pas améliorer...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "L'IA utilisée pour recruter des étrangers dans l'armée russe - KarloBag.eu",
       "link": "https://karlobag.eu/fr/technologie/fausses-offres-d-emploi-generees-par-l-ia-un-reseau-de-moscou-recrutait-des-etra-ycs6p/",
@@ -40,6 +80,26 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
+      "title": "ChatGPT planterait sur Android: les gestes à tester pour résoudre le problème - onie.fr",
+      "link": "https://onie.fr/applis-reseaux-sociaux/chatgpt-plante-android-gestes-correctif/",
+      "url": "https://onie.fr/applis-reseaux-sociaux/chatgpt-plante-android-gestes-correctif/",
+      "publishedAt": "2026-12-16T19:04:41.000Z",
+      "date": "2026-12-16T19:04:41.000Z",
+      "description": "... ChatGPT sur Android au 16 décembre 2026. OpenAI, ChatGPT release notes. Notes de version officielles d'OpenAI ne mentionnant aucun correctif de...",
+      "excerpt": "... ChatGPT sur Android au 16 décembre 2026. OpenAI, ChatGPT release notes. Notes de version officielles d'OpenAI ne mentionnant aucun correctif de...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Compte désactivé le 19 novembre 2026 après fausse localisation en Bretagne. - Reddit",
+      "link": "https://www.reddit.com/r/ChatGPT/comments/1ymh1h9/compte_d%C3%A9sactiv%C3%A9_le_19_novembre_2026_apr%C3%A8s_fausse/",
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1ymh1h9/compte_d%C3%A9sactiv%C3%A9_le_19_novembre_2026_apr%C3%A8s_fausse/",
+      "publishedAt": "2026-12-16T18:55:44.000Z",
+      "date": "2026-12-16T18:55:44.000Z",
+      "description": "Consider joining our public discord server! We have free bots with GPT-4 (with vision), image generators, and more!. Note: For any ChatGPT -related...",
+      "excerpt": "Consider joining our public discord server! We have free bots with GPT-4 (with vision), image generators, and more!. Note: For any ChatGPT -related...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
       "title": "Fuites, caméras, SMS, ChatGPT: vos données personnelles en 10 questions clés - TelQuel",
       "link": "https://telquel.ma/sponsors/fuites-cameras-sms-chatgpt-vos-donnees-personnelles-en-10-questions-cles_2023214",
       "url": "https://telquel.ma/sponsors/fuites-cameras-sms-chatgpt-vos-donnees-personnelles-en-10-questions-cles_2023214",
@@ -50,83 +110,23 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
-      "title": "Fuite de la liste d'attente pour l'aperçu du modèle OpenAI Codex: ce que nous savons",
-      "link": "https://www.orcarouter.ai/fr/blog/openai-codex-preview-waitlist-leak",
-      "url": "https://www.orcarouter.ai/fr/blog/openai-codex-preview-waitlist-leak",
-      "publishedAt": "2026-12-16T17:24:13.000Z",
-      "date": "2026-12-16T17:24:13.000Z",
-      "description": "Les notes de version des modèles d'OpenAI s'arrêtent elles aussi au 11 décembre 2026. Screenshot of OpenAI's learn. chatgpt.com Models documentation...",
-      "excerpt": "Les notes de version des modèles d'OpenAI s'arrêtent elles aussi au 11 décembre 2026. Screenshot of OpenAI's learn. chatgpt.com Models documentation...",
+      "title": "Battre des records du monde avec ChatGPT | OpenAI",
+      "link": "https://openai.com/fr-FR/index/transforming-athlete-training/",
+      "url": "https://openai.com/fr-FR/index/transforming-athlete-training/",
+      "publishedAt": "2026-12-16T18:39:02.000Z",
+      "date": "2026-12-16T18:39:02.000Z",
+      "description": "Après l'échec de sa première tentative, Joshua s'est tourné vers ChatGPT pour l'aider à créer un nouveau programme d'entraînement.... Notes de version.",
+      "excerpt": "Après l'échec de sa première tentative, Joshua s'est tourné vers ChatGPT pour l'aider à créer un nouveau programme d'entraînement.... Notes de version.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     },
     {
-      "title": "OpenAI dévoile Skydive, une IA capable de contrôler votre Mac jusqu'à 26 fois plus...",
-      "link": "https://global.techradar.com/fr-fr/ai-platforms-assistants/chatgpt/openai-devoile-skydive-une-ia-capable-de-controler-votre-mac-jusqua-26-fois-plus-rapidement-que-son-precedent-systeme",
-      "url": "https://global.techradar.com/fr-fr/ai-platforms-assistants/chatgpt/openai-devoile-skydive-une-ia-capable-de-controler-votre-mac-jusqua-26-fois-plus-rapidement-que-son-precedent-systeme",
-      "publishedAt": "2026-12-16T17:18:09.000Z",
-      "date": "2026-12-16T17:18:09.000Z",
-      "description": "Skydive est une mise à jour de l'application ChatGPT pour Mac qui transforme vos paroles en actions. Ce qui peut prêter à confusion, c'est que ChatGPT...",
-      "excerpt": "Skydive est une mise à jour de l'application ChatGPT pour Mac qui transforme vos paroles en actions. Ce qui peut prêter à confusion, c'est que ChatGPT...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "ChatGPT: GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
-      "link": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
-      "publishedAt": "2026-12-16T16:51:03.000Z",
-      "date": "2026-12-16T16:51:03.000Z",
-      "description": "ChatGPT: GPT-6.3 Astra peut deviner le code de votre smartphone... Les Nums, l' Update. sponsorisé. #04 avec Bastien Lion: « Plus que jamais...",
-      "excerpt": "ChatGPT: GPT-6.3 Astra peut deviner le code de votre smartphone... Les Nums, l' Update. sponsorisé. #04 avec Bastien Lion: « Plus que jamais...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Google réplique à ChatGPT: Gemini peut désormais contrôler votre Mac gratuitement",
-      "link": "https://www.frandroid.com/marques/apple/3367051_google-replique-a-chatgpt-gemini-peut-desormais-controler-votre-mac-gratuitement",
-      "url": "https://www.frandroid.com/marques/apple/3367051_google-replique-a-chatgpt-gemini-peut-desormais-controler-votre-mac-gratuitement",
-      "publishedAt": "2026-12-16T16:40:56.000Z",
-      "date": "2026-12-16T16:40:56.000Z",
-      "description": "Google n'est d'ailleurs pas le premier à brancher son IA sur les applications d'Apple: ChatGPT... notes de version relayées par 9to5Google. Autant de...",
-      "excerpt": "Google n'est d'ailleurs pas le premier à brancher son IA sur les applications d'Apple: ChatGPT... notes de version relayées par 9to5Google. Autant de...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Gemini Titanium: Google lance sa nouvelle IA pour la cybersécurité - KultureGeek",
-      "link": "https://kulturegeek.fr/news-366245/gemini-titanium-google-lance-nouvelle-ia-cybersecurite",
-      "url": "https://kulturegeek.fr/news-366245/gemini-titanium-google-lance-nouvelle-ia-cybersecurite",
-      "publishedAt": "2026-12-16T16:35:45.000Z",
-      "date": "2026-12-16T16:35:45.000Z",
-      "description": "ChatGPT Logo Internet · GPT-6 Cyber: OpenAI lance sa nouvelle IA pour la cybersécurité. Laisser un commentaire. Cliquez ici pour annuler la réponse...",
-      "excerpt": "ChatGPT Logo Internet · GPT-6 Cyber: OpenAI lance sa nouvelle IA pour la cybersécurité. Laisser un commentaire. Cliquez ici pour annuler la réponse...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT peut désormais piloter votre ordinateur à la vitesse de l'éclair, voici comment...",
-      "link": "https://www.phonandroid.com/chatgpt-piloter-ordinateur-vitesse-eclair-comment-acceder-skydive-france.html",
-      "url": "https://www.phonandroid.com/chatgpt-piloter-ordinateur-vitesse-eclair-comment-acceder-skydive-france.html",
-      "publishedAt": "2026-12-16T16:26:46.000Z",
-      "date": "2026-12-16T16:26:46.000Z",
-      "description": "Cybersécurité · eSIM avec · Streaming · IA · Actualités · Forum · Bien-être... ChatGPT peut désormais piloter votre ordinateur à la vitesse de l'éclair...",
-      "excerpt": "Cybersécurité · eSIM avec · Streaming · IA · Actualités · Forum · Bien-être... ChatGPT peut désormais piloter votre ordinateur à la vitesse de l'éclair...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT Ads: ce que les marques paient à force de courir après la nouveauté - JDN",
-      "link": "https://www.journaldunet.com/martech/1560101-chatgpt-ads-ce-que-les-marques-paient-a-force-de-courir-apres-la-nouveaute/",
-      "url": "https://www.journaldunet.com/martech/1560101-chatgpt-ads-ce-que-les-marques-paient-a-force-de-courir-apres-la-nouveaute/",
-      "publishedAt": "2026-12-16T16:14:31.000Z",
-      "date": "2026-12-16T16:14:31.000Z",
-      "description": "Cybersécurité · Start-up · SEO/GEO · Cloud · Robotique · IA News · Média... ChatGPT Ads: ce que les marques paient à force de courir après la...",
-      "excerpt": "Cybersécurité · Start-up · SEO/GEO · Cloud · Robotique · IA News · Média... ChatGPT Ads: ce que les marques paient à force de courir après la...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Les créateurs de ChatGPT et de Claude achètent des refuges à 20 millions de dollars en...",
-      "link": "https://mobidevices.com/fr/anthropic-bunker-estates-case-an-apocalypse",
-      "url": "https://mobidevices.com/fr/anthropic-bunker-estates-case-an-apocalypse",
-      "publishedAt": "2026-12-16T16:12:53.000Z",
-      "date": "2026-12-16T16:12:53.000Z",
-      "description": "Les créateurs de ChatGPT et de Claude achètent des refuges à 20 millions de dollars en prévision d'une apocalypse de l'IA · Ils sont prêts à dépenser...",
-      "excerpt": "Les créateurs de ChatGPT et de Claude achètent des refuges à 20 millions de dollars en prévision d'une apocalypse de l'IA · Ils sont prêts à dépenser...",
+      "title": "Skydive: ChatGPT clicks on your screen for you - YouTube",
+      "link": "https://www.youtube.com/watch?v=cN48jLvlv80",
+      "url": "https://www.youtube.com/watch?v=cN48jLvlv80",
+      "publishedAt": "2026-12-16T17:55:11.000Z",
+      "date": "2026-12-16T17:55:11.000Z",
+      "description": "Avec Skydive, ChatGPT voit votre écran en direct et réagit à votre voix: il clique, écrit et passe d'un outil à l'autre pendant que vous parlez.",
+      "excerpt": "Avec Skydive, ChatGPT voit votre écran en direct et réagit à votre voix: il clique, écrit et passe d'un outil à l'autre pendant que vous parlez.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
