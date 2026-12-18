@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:15:03.350Z",
+  "generatedAt": "2026-12-18T11:46:41.416Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,16 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "ChatGPT reconstitue les documents déchiquetés d'Epstein - KarloBag.eu",
+      "link": "https://karlobag.eu/fr/technologie/un-etudiant-de-stanford-reconstitue-avec-chatgpt-des-documents-dechiquetes-lies-zpah2/",
+      "url": "https://karlobag.eu/fr/technologie/un-etudiant-de-stanford-reconstitue-avec-chatgpt-des-documents-dechiquetes-lies-zpah2/",
+      "publishedAt": "2026-12-18T04:02:33.000Z",
+      "date": "2026-12-18T04:02:33.000Z",
+      "description": "Il voit des changements similaires dans le domaine de la cybersécurité, où la découverte de vulnérabilités et l'analyse des systèmes cryptographiques...",
+      "excerpt": "Il voit des changements similaires dans le domaine de la cybersécurité, où la découverte de vulnérabilités et l'analyse des systèmes cryptographiques...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "La sortie de l'enceinte connectée d'OpenAI aurait été reportée, le groupe évaluant son...",
       "link": "https://www.unite.ai/fr/openai-smart-speaker-reportedly-delayed-as-business-use-is-weighed/",
@@ -117,16 +127,6 @@
       "date": "2026-12-17T13:15:52.000Z",
       "description": "Cybersécurité · Cyberattaque · Ransomware · Virus · Authentification · Réseaux et... Agents IA: Claude dépasse ChatGPT, dans un web désormais dominé à...",
       "excerpt": "Cybersécurité · Cyberattaque · Ransomware · Virus · Authentification · Réseaux et... Agents IA: Claude dépasse ChatGPT, dans un web désormais dominé à...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT: OpenAI généralise la fusion de Chat et Work, et les abonnés Plus déchantent",
-      "link": "https://www.clubic.com/actualite-644845-chatgpt-openai-generalise-la-fusion-de-chat-et-work-et-les-abonnes-plus-dechantent.html",
-      "url": "https://www.clubic.com/actualite-644845-chatgpt-openai-generalise-la-fusion-de-chat-et-work-et-les-abonnes-plus-dechantent.html",
-      "publishedAt": "2026-12-17T13:10:23.000Z",
-      "date": "2026-12-17T13:10:23.000Z",
-      "description": "ChatGPT: OpenAI généralise la fusion de Chat et Work, et les abonnés Plus déchantent. ParChloé ClaessensSpécialiste cybersécurité. Publié le 17...",
-      "excerpt": "ChatGPT: OpenAI généralise la fusion de Chat et Work, et les abonnés Plus déchantent. ParChloé ClaessensSpécialiste cybersécurité. Publié le 17...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
