@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:37:37.421Z",
+  "generatedAt": "2026-12-18T03:15:03.350Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,26 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "La sortie de l'enceinte connectée d'OpenAI aurait été reportée, le groupe évaluant son...",
+      "link": "https://www.unite.ai/fr/openai-smart-speaker-reportedly-delayed-as-business-use-is-weighed/",
+      "url": "https://www.unite.ai/fr/openai-smart-speaker-reportedly-delayed-as-business-use-is-weighed/",
+      "publishedAt": "2026-12-17T22:45:44.000Z",
+      "date": "2026-12-17T22:45:44.000Z",
+      "description": "Cybersécurité · Robotique · SEO · Informatique... OpenAI a lancé ces fonctionnalités dans ChatGPT en octobre 2026 sous le nom d'Intelligent UI.",
+      "excerpt": "Cybersécurité · Robotique · SEO · Informatique... OpenAI a lancé ces fonctionnalités dans ChatGPT en octobre 2026 sous le nom d'Intelligent UI.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "LG prévoit AIbyMe sur trois moniteurs en 2027 - Brief IA",
+      "link": "https://www.briefia.fr/article/lg-prevoit-aibyme-sur-trois-moniteurs-en-2027",
+      "url": "https://www.briefia.fr/article/lg-prevoit-aibyme-sur-trois-moniteurs-en-2027",
+      "publishedAt": "2026-12-17T20:37:39.000Z",
+      "date": "2026-12-17T20:37:39.000Z",
+      "description": "'application doit utiliser le contenu affiché pour contextualiser les demandes à ChatGPT ou Gemini, selon LG.... Update. Ce programme affiche...",
+      "excerpt": "'application doit utiliser le contenu affiché pour contextualiser les demandes à ChatGPT ou Gemini, selon LG.... Update. Ce programme affiche...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "Cyera lève 1 milliard de dollars: la cybersécurité des agents IA vaut-elle déjà 20 milliards",
       "link": "https://www.leconseilpatrimoine.fr/radar/actualites/cyera-levee-1-milliard-valorisation-20-milliards-cybersecurite-ia/",
@@ -107,26 +127,6 @@
       "date": "2026-12-17T13:10:23.000Z",
       "description": "ChatGPT: OpenAI généralise la fusion de Chat et Work, et les abonnés Plus déchantent. ParChloé ClaessensSpécialiste cybersécurité. Publié le 17...",
       "excerpt": "ChatGPT: OpenAI généralise la fusion de Chat et Work, et les abonnés Plus déchantent. ParChloé ClaessensSpécialiste cybersécurité. Publié le 17...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Piratage du DOJ: NemesIIS révèle les failles de l'IA en cybersécurité - Brief IA",
-      "link": "https://www.briefia.fr/blog/piratage-doj-securite-ia",
-      "url": "https://www.briefia.fr/blog/piratage-doj-securite-ia",
-      "publishedAt": "2026-12-17T13:07:16.000Z",
-      "date": "2026-12-17T13:07:16.000Z",
-      "description": "Audience professionnelle française · Référencé Google News · Cité par ChatGPT, Claude et Perplexity Tarifs indicatifs, chaque campagne se...",
-      "excerpt": "Audience professionnelle française · Référencé Google News · Cité par ChatGPT, Claude et Perplexity Tarifs indicatifs, chaque campagne se...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "L'application ChatGPT pour Android plante fréquemment et touche des utilisateurs de... - TechRitual",
-      "link": "https://www.techritual.com/ai/fr/news/openai-944743446/",
-      "url": "https://www.techritual.com/ai/fr/news/openai-944743446/",
-      "publishedAt": "2026-12-17T12:45:22.000Z",
-      "date": "2026-12-17T12:45:22.000Z",
-      "description": "... ChatGPT continue de planter fréquemment et de ne plus... TechRitual: fiches techniques smartphones, suivi cybersécurité, classement IA, comparatif VPN...",
-      "excerpt": "... ChatGPT continue de planter fréquemment et de ne plus... TechRitual: fiches techniques smartphones, suivi cybersécurité, classement IA, comparatif VPN...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
