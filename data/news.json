@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:06:43.823Z",
+  "generatedAt": "2026-12-18T21:26:10.136Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -10,14 +10,64 @@
   "failedSources": [],
   "items": [
     {
+      "title": "OpenAI lance ChatGPT sur l'Apple Watch pour écrire ou parler à votre agent Dot depuis votre poignet",
+      "link": "https://selectra.info/telecom/actualites/marche/chatgpt-apple-watch-2026-agent-dot-appel",
+      "url": "https://selectra.info/telecom/actualites/marche/chatgpt-apple-watch-2026-agent-dot-appel",
+      "publishedAt": "2026-12-18T18:45:27.000Z",
+      "date": "2026-12-18T18:45:27.000Z",
+      "description": "Elle est réservée aux abonnés majeurs de ChatGPT Plus, Pro et Business. Ce que l'appli ChatGPT permet sur l'Apple Watch. Selon les notes de version...",
+      "excerpt": "Elle est réservée aux abonnés majeurs de ChatGPT Plus, Pro et Business. Ce que l'appli ChatGPT permet sur l'Apple Watch. Selon les notes de version...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Un port expérimental de Skydive d'OpenAI apparaît sur Android - Gagadget.com",
+      "link": "https://gagadget.com/fr/738847-un-port-experimental-de-skydive-dopenai-apparait-sur-android/",
+      "url": "https://gagadget.com/fr/738847-un-port-experimental-de-skydive-dopenai-apparait-sur-android/",
+      "publishedAt": "2026-12-18T17:55:03.000Z",
+      "date": "2026-12-18T17:55:03.000Z",
+      "description": "Le projet Joyride, publié sur GitHub, reproduit le mode Skydive de ChatGPT sur Android 13 et plus, avec des sessions limitées à 10 minutes.",
+      "excerpt": "Le projet Joyride, publié sur GitHub, reproduit le mode Skydive de ChatGPT sur Android 13 et plus, avec des sessions limitées à 10 minutes.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "ChatGPT Dots débarque déjà sur l'Apple Watch, deux semaines après son arrivée en France",
+      "link": "https://www.01net.com/actualites/deux-semaines-arrivee-france-chatgpt-met-deja-agent-dots-apple-watch.html",
+      "url": "https://www.01net.com/actualites/deux-semaines-arrivee-france-chatgpt-met-deja-agent-dots-apple-watch.html",
+      "publishedAt": "2026-12-18T17:34:24.000Z",
+      "date": "2026-12-18T17:34:24.000Z",
+      "description": "Messages et appels vocaux au poignet, lumières, alarmes et contacts pilotés d'une phrase: l'agent personnel de ChatGPT s'installe au cœur de...",
+      "excerpt": "Messages et appels vocaux au poignet, lumières, alarmes et contacts pilotés d'une phrase: l'agent personnel de ChatGPT s'installe au cœur de...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "OpenAI bannit près de 10 000 comptes pour des tentatives d'ingérence électorale",
+      "link": "https://fr.dataconomy.com/2026/12/18/openai-bannit-pres-de-10-000-comptes-pour-des-tentatives-dingerence-electorale/",
+      "url": "https://fr.dataconomy.com/2026/12/18/openai-bannit-pres-de-10-000-comptes-pour-des-tentatives-dingerence-electorale/",
+      "publishedAt": "2026-12-18T16:15:00.000Z",
+      "date": "2026-12-18T16:15:00.000Z",
+      "description": "in Cybersécurité, Nouvelles... L'entreprise a indiqué qu'un bannissement ne signifiait pas que ChatGPT avait aidé un compte à interférer avec une...",
+      "excerpt": "in Cybersécurité, Nouvelles... L'entreprise a indiqué qu'un bannissement ne signifiait pas que ChatGPT avait aidé un compte à interférer avec une...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video | OpenAI",
+      "link": "https://openai.com/fr-FR/index/introducing-gpt-live-1-2/",
+      "url": "https://openai.com/fr-FR/index/introducing-gpt-live-1-2/",
+      "publishedAt": "2026-12-18T16:12:35.000Z",
+      "date": "2026-12-18T16:12:35.000Z",
+      "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It... Notes de version. Plateforme API Plateforme API. Présentation · Se...",
+      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It... Notes de version. Plateforme API Plateforme API. Présentation · Se...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
       "title": "ChatGPT sur Apple Watch – watchOS 26 et abonnement requis - Meteora Web",
       "link": "https://meteoraweb.com/fr/news/chatgpt-pour-apple-watch-app-dots-watchos-26-abonnement-payant",
       "url": "https://meteoraweb.com/fr/news/chatgpt-pour-apple-watch-app-dots-watchos-26-abonnement-payant",
       "publishedAt": "2026-12-18T15:39:15.000Z",
       "date": "2026-12-18T15:39:15.000Z",
-      "description": "Cybersécurité · Développement web · Marketing digital · Logiciels de gestion... ChatGPT pour Apple Watch – l'app avec les dots nécessite watchOS...",
-      "excerpt": "Cybersécurité · Développement web · Marketing digital · Logiciels de gestion... ChatGPT pour Apple Watch – l'app avec les dots nécessite watchOS...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+      "description": "OpenAI a lancé sa première app ChatGPT pour Apple Watch, avec les notes de version du 17 décembre. Sur la montre, pas de discussions classiques...",
+      "excerpt": "OpenAI a lancé sa première app ChatGPT pour Apple Watch, avec les notes de version du 17 décembre. Sur la montre, pas de discussions classiques...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     },
     {
       "title": "Wise: ChatGPT et Claude peuvent désormais lire les comptes des clients - TradingView",
@@ -78,56 +128,6 @@
       "description": "Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons... ChatGPT passe à un tout autre niveau avec sa nouvelle mis à jour...",
       "excerpt": "Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons... ChatGPT passe à un tout autre niveau avec sa nouvelle mis à jour...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Le premier appareil ChatGPT aurait pris du retard, voici les dernières fuites - 01net.com",
-      "link": "https://www.01net.com/actualites/le-premier-appareil-chatgpt-aurait-pris-du-retard-voici-les-dernieres-fuites.html",
-      "url": "https://www.01net.com/actualites/le-premier-appareil-chatgpt-aurait-pris-du-retard-voici-les-dernieres-fuites.html",
-      "publishedAt": "2026-12-18T14:25:34.000Z",
-      "date": "2026-12-18T14:25:34.000Z",
-      "description": "C'est finalement l'application ChatGPT qui servira de passerelle entre l'utilisateur et l'appareil.... Cybersécurité · Société · Télécoms · Auto...",
-      "excerpt": "C'est finalement l'application ChatGPT qui servira de passerelle entre l'utilisateur et l'appareil.... Cybersécurité · Société · Télécoms · Auto...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Cybersécurité managée: Celeste s'offre la technologie d'Alekso",
-      "link": "https://www.itforbusiness.fr/cybersecurite-managee-celeste-soffre-la-technologie-dalekso-111334",
-      "url": "https://www.itforbusiness.fr/cybersecurite-managee-celeste-soffre-la-technologie-dalekso-111334",
-      "publishedAt": "2026-12-18T14:07:46.000Z",
-      "date": "2026-12-18T14:07:46.000Z",
-      "description": "Cybersécurité managée: Celeste s'offre la technologie d'Alekso. Par... Accès à Albert ( ChatGPT for IT). +. Contenus réservés à la communauté d...",
-      "excerpt": "Cybersécurité managée: Celeste s'offre la technologie d'Alekso. Par... Accès à Albert ( ChatGPT for IT). +. Contenus réservés à la communauté d...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Apple Watch: ChatGPT, Claude, Grok et Muse arrivent - AppSystem",
-      "link": "https://www.appsystem.fr/266844/apple-watch-apps-ia-chatgpt-claude-grok-muse/",
-      "url": "https://www.appsystem.fr/266844/apple-watch-apps-ia-chatgpt-claude-grok-muse/",
-      "publishedAt": "2026-12-18T13:36:03.000Z",
-      "date": "2026-12-18T13:36:03.000Z",
-      "description": "ChatGPT, Claude, Grok et Muse arrivent sur Apple Watch: fonctions... Cybersécurité: naviguer en confiance sur iPhone et MacDécouvrir...",
-      "excerpt": "ChatGPT, Claude, Grok et Muse arrivent sur Apple Watch: fonctions... Cybersécurité: naviguer en confiance sur iPhone et MacDécouvrir...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Bug Windows Update: en attendant un correctif, Microsoft suggère de réinstaller Windows 11",
-      "link": "https://www.01net.com/actualites/bug-windows-update-en-attendant-un-correctif-microsoft-suggere-de-reinstaller-windows-11.html",
-      "url": "https://www.01net.com/actualites/bug-windows-update-en-attendant-un-correctif-microsoft-suggere-de-reinstaller-windows-11.html",
-      "publishedAt": "2026-12-18T13:33:03.000Z",
-      "date": "2026-12-18T13:33:03.000Z",
-      "description": "ChatGPT · Microsoft 365 · Opera One · Avast One. Les tests à la une. AirPods Pro 3 · Google Pixel 9a · Google Pixel 10 · Google Pixel 10 Pro XL...",
-      "excerpt": "ChatGPT · Microsoft 365 · Opera One · Avast One. Les tests à la une. AirPods Pro 3 · Google Pixel 9a · Google Pixel 10 · Google Pixel 10 Pro XL...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Du jour au lendemain, l'Apple Watch devient plus intéressante grâce à ChatGPT, Muse et Claude",
-      "link": "https://www.presse-citron.net/du-jour-au-lendemain-lapple-watch-devient-plus-interessante-grace-a-chatgpt-muse-et-claude/",
-      "url": "https://www.presse-citron.net/du-jour-au-lendemain-lapple-watch-devient-plus-interessante-grace-a-chatgpt-muse-et-claude/",
-      "publishedAt": "2026-12-18T12:46:09.000Z",
-      "date": "2026-12-18T12:46:09.000Z",
-      "description": "— ChatGPT (@ ChatGPT ) December 18, 2026... Start a voice conversation from your wrist, or continue a recent one. Available on all plans. Update the...",
-      "excerpt": "— ChatGPT (@ ChatGPT ) December 18, 2026... Start a voice conversation from your wrist, or continue a recent one. Available on all plans. Update the...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
 }
