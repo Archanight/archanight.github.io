@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:14:26.197Z",
+  "generatedAt": "2026-12-19T16:16:00.451Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,56 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "OpenAI GPT-Live-1.2, vidéo plein duplex et 15 nouvelles voix - Linformatique.org",
+      "link": "https://www.linformatique.org/openai-gpt-live-1-2-video-plein-duplex-tarifs-api/",
+      "url": "https://www.linformatique.org/openai-gpt-live-1-2-video-plein-duplex-tarifs-api/",
+      "publishedAt": "2026-12-19T12:43:31.000Z",
+      "date": "2026-12-19T12:43:31.000Z",
+      "description": "OpenAI déploie GPT-Live-1.2 avec vidéo plein duplex et partage d'écran dans ChatGPT... cybersécurité en passant par les guides pratiques. Je...",
+      "excerpt": "OpenAI déploie GPT-Live-1.2 avec vidéo plein duplex et partage d'écran dans ChatGPT... cybersécurité en passant par les guides pratiques. Je...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Faux CAPTCHA, fausses visioconférences et vrais malwares: les pirates ont redoublé d...",
+      "link": "https://www.macg.co/mac/2026/12/faux-captcha-fausses-visioconferences-et-vrais-malwares-les-pirates-ont-redouble-dingeniosite-sur-mac-en-2026-313223",
+      "url": "https://www.macg.co/mac/2026/12/faux-captcha-fausses-visioconferences-et-vrais-malwares-les-pirates-ont-redouble-dingeniosite-sur-mac-en-2026-313223",
+      "publishedAt": "2026-12-19T10:23:05.000Z",
+      "date": "2026-12-19T10:23:05.000Z",
+      "description": "C'est l'une des trouvailles des pirates recensées par Moonlock, la branche de MacPaw spécialisée dans la cybersécurité, dans son bilan annuel des...",
+      "excerpt": "C'est l'une des trouvailles des pirates recensées par Moonlock, la branche de MacPaw spécialisée dans la cybersécurité, dans son bilan annuel des...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Comment un cabinet de gestion de patrimoine utilise ChatGPT | Radar du non coté",
+      "link": "https://www.leconseilpatrimoine.fr/radar/actualites/chatgpt-gestion-patrimoine-abundance/",
+      "url": "https://www.leconseilpatrimoine.fr/radar/actualites/chatgpt-gestion-patrimoine-abundance/",
+      "publishedAt": "2026-12-19T08:53:02.000Z",
+      "date": "2026-12-19T08:53:02.000Z",
+      "description": "Chez Abundance, ChatGPT et Codex aident les conseillers à préparer les rendez-vous.... cybersécurité des agents IA vaut-elle déjà 20 milliards?",
+      "excerpt": "Chez Abundance, ChatGPT et Codex aident les conseillers à préparer les rendez-vous.... cybersécurité des agents IA vaut-elle déjà 20 milliards?",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Une cyberattaque chez Deloitte expose les données de paie de près de 390 000 salariés...",
+      "link": "https://ceoeconomy.com/fr/article/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees-filin",
+      "url": "https://ceoeconomy.com/fr/article/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees-filin",
+      "publishedAt": "2026-12-19T07:38:54.000Z",
+      "date": "2026-12-19T07:38:54.000Z",
+      "description": "Accueil› Cybersécurité Cybersécurité. Une cyberattaque chez Deloitte... ChatGPT peut-il détecter une étape ignorée? Démo Pancake d'OpenAI.",
+      "excerpt": "Accueil› Cybersécurité Cybersécurité. Une cyberattaque chez Deloitte... ChatGPT peut-il détecter une étape ignorée? Démo Pancake d'OpenAI.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Des mégabanques américaines relient en privé la Chine et d'autres États à une vague de...",
+      "link": "https://ceoeconomy.com/fr/article/us-megabanks-privately-link-china-other-states-to-ai-powered-cyberatta",
+      "url": "https://ceoeconomy.com/fr/article/us-megabanks-privately-link-china-other-states-to-ai-powered-cyberatta",
+      "publishedAt": "2026-12-19T04:23:22.000Z",
+      "date": "2026-12-19T04:23:22.000Z",
+      "description": "Accueil› Cybersécurité Cybersécurité. Des mégabanques américaines relient... ChatGPT peut-il détecter une étape ignorée? Démo Pancake d...",
+      "excerpt": "Accueil› Cybersécurité Cybersécurité. Des mégabanques américaines relient... ChatGPT peut-il détecter une étape ignorée? Démo Pancake d...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "OpenAI lance GPT-Live-1.2, qui permet à ChatGPT de comprendre la vidéo et l'écran du téléphone",
       "link": "https://www.lefilia.fr/article/6642913-openai-lance-gpt-live-1-2-qui-permet-a-chatgpt-de-comprendre-la-video-et-l-ecran-du-telephone",
@@ -60,6 +110,16 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     },
     {
+      "title": "Google: des contrôles pour l'IA dans les écoles - Branchez-Vous",
+      "link": "https://branchez-vous.com/actualites/google-recherche-ia-ecoles-family-link/",
+      "url": "https://branchez-vous.com/actualites/google-recherche-ia-ecoles-family-link/",
+      "publishedAt": "2026-12-19T02:31:38.000Z",
+      "date": "2026-12-19T02:31:38.000Z",
+      "description": "Smartphone affichant ChatGPT à côté d'un ordinateur portable. Quand les IA se parlent sans nous: du GibberLink au neuralese. vendredi, 18 décembre...",
+      "excerpt": "Smartphone affichant ChatGPT à côté d'un ordinateur portable. Quand les IA se parlent sans nous: du GibberLink au neuralese. vendredi, 18 décembre...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
       "title": "OpenAI propose Skydive sur Windows avec un accès gratuit temporaire - Unite.AI",
       "link": "https://www.unite.ai/fr/openai-brings-skydive-to-windows-with-temporary-free-access/",
       "url": "https://www.unite.ai/fr/openai-brings-skydive-to-windows-with-temporary-free-access/",
@@ -68,66 +128,6 @@
       "description": "Cybersécurité... Skydive se trouve au bas de la barre latérale de la nouvelle application de bureau ChatGPT, et non de ChatGPT Classic.",
       "excerpt": "Cybersécurité... Skydive se trouve au bas de la barre latérale de la nouvelle application de bureau ChatGPT, et non de ChatGPT Classic.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Le contrôle vocal Skydive de ChatGPT arrive sur Windows avec un accès temporaire à Plus",
-      "link": "https://news.lavx.hu/fr/article/le-controle-vocal-skydive-de-chatgpt-arrive-sur-windows-avec-un-acces-temporaire-a-plus",
-      "url": "https://news.lavx.hu/fr/article/le-controle-vocal-skydive-de-chatgpt-arrive-sur-windows-avec-un-acces-temporaire-a-plus",
-      "publishedAt": "2026-12-19T00:40:40.000Z",
-      "date": "2026-12-19T00:40:40.000Z",
-      "description": "OpenAI a intégré Skydive, son outil de commande vocale pour ordinateurs, à l'application de bureau ChatGPT sur Windows... Cybersécurité Vulnérabilités...",
-      "excerpt": "OpenAI a intégré Skydive, son outil de commande vocale pour ordinateurs, à l'application de bureau ChatGPT sur Windows... Cybersécurité Vulnérabilités...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI déploie GPT-Live-1.2 avec la vidéo dans ChatGPT | Brief IA",
-      "link": "https://www.briefia.fr/article/openai-deploie-gpt-live-1-2-avec-la-video-dans-chatgpt",
-      "url": "https://www.briefia.fr/article/openai-deploie-gpt-live-1-2-avec-la-video-dans-chatgpt",
-      "publishedAt": "2026-12-18T23:17:27.000Z",
-      "date": "2026-12-18T23:17:27.000Z",
-      "description": "ChatGPT propose désormais 41 voix distinctes. Le catalogue vocal s... Selon OpenAI, le modèle atteint le seuil « critique » en cybersécurité.",
-      "excerpt": "ChatGPT propose désormais 41 voix distinctes. Le catalogue vocal s... Selon OpenAI, le modèle atteint le seuil « critique » en cybersécurité.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Tu utilises ChatGPT depuis des mois… mais l'as-tu déjà configuré? #shorts - YouTube",
-      "link": "https://www.youtube.com/watch?v=5CWvUPlxXf4",
-      "url": "https://www.youtube.com/watch?v=5CWvUPlxXf4",
-      "publishedAt": "2026-12-18T21:25:40.000Z",
-      "date": "2026-12-18T21:25:40.000Z",
-      "description": "... ChatGPT qui peut t'éviter de tourner en rond dans tes conversations... ChatGPT répond. Sur ordinateur Paramètres → Personnalisation...",
-      "excerpt": "... ChatGPT qui peut t'éviter de tourner en rond dans tes conversations... ChatGPT répond. Sur ordinateur Paramètres → Personnalisation...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "ChatGPT Dots sur Apple Watch: fonctions et accès - NeoTeo",
-      "link": "https://www.neoteo.com/fr/openai-annonce-le-deploiement-de-chatgpt-dots-sur-apple-watch",
-      "url": "https://www.neoteo.com/fr/openai-annonce-le-deploiement-de-chatgpt-dots-sur-apple-watch",
-      "publishedAt": "2026-12-18T21:17:48.000Z",
-      "date": "2026-12-18T21:17:48.000Z",
-      "description": "Les notes de version d'OpenAI précisent ces conditions de connexion. Les notifications ChatGPT sur la montre sont, elles, reproduites depuis l...",
-      "excerpt": "Les notes de version d'OpenAI précisent ces conditions de connexion. Les notifications ChatGPT sur la montre sont, elles, reproduites depuis l...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "GPT-Live-1.2, ChatGPT voit avec la caméra pendant qu'il parle et écoute - Meteora Web",
-      "link": "https://meteoraweb.com/fr/news/gpt-live-1-2-chatgpt-voit-avec-la-camera-pendant-qu-il-parle-et-ecoute",
-      "url": "https://meteoraweb.com/fr/news/gpt-live-1-2-chatgpt-voit-avec-la-camera-pendant-qu-il-parle-et-ecoute",
-      "publishedAt": "2026-12-18T21:04:43.000Z",
-      "date": "2026-12-18T21:04:43.000Z",
-      "description": "Cybersécurité · Développement web · Marketing digital · Logiciels de gestion... GPT-Live-1.2, ChatGPT voit avec la caméra pendant qu'il parle et écoute.",
-      "excerpt": "Cybersécurité · Développement web · Marketing digital · Logiciels de gestion... GPT-Live-1.2, ChatGPT voit avec la caméra pendant qu'il parle et écoute.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Smartsheet annonce le lancement de plug-ins pour ChatGPT for Marketing - Zonebourse",
-      "link": "https://www.zonebourse.com/actualite-bourse/smartsheet-annonce-le-lancement-de-plug-ins-pour-chatgpt-for-marketing-ce7850d2da8ff620",
-      "url": "https://www.zonebourse.com/actualite-bourse/smartsheet-annonce-le-lancement-de-plug-ins-pour-chatgpt-for-marketing-ce7850d2da8ff620",
-      "publishedAt": "2026-12-18T19:56:55.000Z",
-      "date": "2026-12-18T19:56:55.000Z",
-      "description": "... ChatGPT à leurs plans en temps réel et à leurs... Les cotations sont fournies par Factset, Morningstar et S&P Capital IQ - Release 6631a47e.",
-      "excerpt": "... ChatGPT à leurs plans en temps réel et à leurs... Les cotations sont fournies par Factset, Morningstar et S&P Capital IQ - Release 6631a47e.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
 }
