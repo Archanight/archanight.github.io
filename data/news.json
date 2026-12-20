@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:31:29.147Z",
+  "generatedAt": "2026-12-20T20:55:34.419Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,16 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Il a fait ce que le FBI « n'a pas pu faire »: grâce à ChatGPT, un étudiant de 20 ans...",
+      "link": "https://www.leparisien.fr/high-tech/il-a-fait-ce-que-le-fbi-na-pas-pu-faire-grace-a-chatgpt-un-etudiant-de-20-ans-reconstitue-des-documents-dechiquetes-de-laffaire-epstein-20-12-2026-ZENUGFIVEBFWROGRLVQZ6MU7KM.php",
+      "url": "https://www.leparisien.fr/high-tech/il-a-fait-ce-que-le-fbi-na-pas-pu-faire-grace-a-chatgpt-un-etudiant-de-20-ans-reconstitue-des-documents-dechiquetes-de-laffaire-epstein-20-12-2026-ZENUGFIVEBFWROGRLVQZ6MU7KM.php",
+      "publishedAt": "2026-12-20T17:45:43.000Z",
+      "date": "2026-12-20T17:45:43.000Z",
+      "description": "Il a fait ce que le FBI « n'a pas pu faire »: grâce à ChatGPT, un étudiant de 20 ans reconstitue des documents déchiquetés de l'affaire Epstein. Par...",
+      "excerpt": "Il a fait ce que le FBI « n'a pas pu faire »: grâce à ChatGPT, un étudiant de 20 ans reconstitue des documents déchiquetés de l'affaire Epstein. Par...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "Face à l'IA, le vertigineux contre-la-montre de la cybersécurité - Le Soir",
       "link": "https://www.lesoir.be/789488/article/2026-12-20/face-lia-le-vertigineux-contre-la-montre-de-la-cybersecurite",
@@ -118,16 +128,6 @@
       "description": "Disabilities addon update 2.0 | Minecraft bedrock. Pancaked. New... I Told ChatGPT I'm an AI... It Added Me to a Group Chat. GPT Roast•2M...",
       "excerpt": "Disabilities addon update 2.0 | Minecraft bedrock. Pancaked. New... I Told ChatGPT I'm an AI... It Added Me to a Group Chat. GPT Roast•2M...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "L'« apocalypse des hackers » de l'IA est en marche — découvrez comment vous y préparer",
-      "link": "https://www.bbc.com/afrique/articles/cry49e40y019o",
-      "url": "https://www.bbc.com/afrique/articles/cry49e40y019o",
-      "publishedAt": "2026-12-19T22:58:19.000Z",
-      "date": "2026-12-19T22:58:19.000Z",
-      "description": "... cybersécurité, alimenté par l'intelligence artificielle, si grave que... Des médecins mettent en garde contre l'IA: des familles accusent ChatGPT d'...",
-      "excerpt": "... cybersécurité, alimenté par l'intelligence artificielle, si grave que... Des médecins mettent en garde contre l'IA: des familles accusent ChatGPT d'...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
 }
