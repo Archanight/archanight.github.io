@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:23:54.170Z",
+  "generatedAt": "2026-12-20T16:31:29.147Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,36 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Face à l'IA, le vertigineux contre-la-montre de la cybersécurité - Le Soir",
+      "link": "https://www.lesoir.be/789488/article/2026-12-20/face-lia-le-vertigineux-contre-la-montre-de-la-cybersecurite",
+      "url": "https://www.lesoir.be/789488/article/2026-12-20/face-lia-le-vertigineux-contre-la-montre-de-la-cybersecurite",
+      "publishedAt": "2026-12-20T16:00:41.000Z",
+      "date": "2026-12-20T16:00:41.000Z",
+      "description": "Face à l'IA, le vertigineux contre-la-montre de la cybersécurité... Histoire d'enfoncer le clou, OpenAI (éditeur de ChatGPT ) et Anthropic...",
+      "excerpt": "Face à l'IA, le vertigineux contre-la-montre de la cybersécurité... Histoire d'enfoncer le clou, OpenAI (éditeur de ChatGPT ) et Anthropic...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Même action, résultat différent: Java vs Bedrock - YouTube",
+      "link": "https://www.youtube.com/watch?v=db3_t8aDQBk",
+      "url": "https://www.youtube.com/watch?v=db3_t8aDQBk",
+      "publishedAt": "2026-12-20T13:31:58.000Z",
+      "date": "2026-12-20T13:31:58.000Z",
+      "description": "I Told ChatGPT I'm an AI... It Added Me to a Group Chat. GPT Roast... Jeb's SHOCKING REPLY To The Backlash + New Minecraft NETHER UPDATE REVEALED!",
+      "excerpt": "I Told ChatGPT I'm an AI... It Added Me to a Group Chat. GPT Roast... Jeb's SHOCKING REPLY To The Backlash + New Minecraft NETHER UPDATE REVEALED!",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "ChatGPT Skydive sur iPhone et Android, ce qu'il fait - Meteora Web",
+      "link": "https://meteoraweb.com/fr/news/chatgpt-skydive-sur-iphone-et-android-ce-qu-il-fait-vraiment",
+      "url": "https://meteoraweb.com/fr/news/chatgpt-skydive-sur-iphone-et-android-ce-qu-il-fait-vraiment",
+      "publishedAt": "2026-12-20T11:18:33.000Z",
+      "date": "2026-12-20T11:18:33.000Z",
+      "description": "Cybersécurité · Développement web · Marketing digital · Logiciels de gestion... ChatGPT Skydive sur iPhone et Android, ce qu'il fait vraiment et...",
+      "excerpt": "Cybersécurité · Développement web · Marketing digital · Logiciels de gestion... ChatGPT Skydive sur iPhone et Android, ce qu'il fait vraiment et...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Un étudiant utilise ChatGPT pour reconstituer 182 documents déchiquetés de l... - Les Numériques",
       "link": "https://www.lesnumeriques.com/intelligence-artificielle/un-etudiant-utilise-chatgpt-pour-reconstituer-182-documents-dechiquetes-de-l-affaire-epstein-en-quelques-heures-la-ou-le-fbi-avait-echoue-en-grande-partie-n269860.html",
@@ -28,6 +58,16 @@
       "description": "The steps come from OpenAI's release notes for 15 December: Open ChatGPT in a browser and sign in to the account you use on your phone. Go to Settings...",
       "excerpt": "The steps come from OpenAI's release notes for 15 December: Open ChatGPT in a browser and sign in to the account you use on your phone. Go to Settings...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Des inquiétudes surgissent à mesure que l'IA devient médecin pour les jeunes. - Vietnam.vn",
+      "link": "https://www.vietnam.vn/fr/lo-ngai-khi-ai-tro-thanh-bac-si-cua-nguoi-tre",
+      "url": "https://www.vietnam.vn/fr/lo-ngai-khi-ai-tro-thanh-bac-si-cua-nguoi-tre",
+      "publishedAt": "2026-12-20T05:20:50.000Z",
+      "date": "2026-12-20T05:20:50.000Z",
+      "description": "Cet avertissement intervient alors que deux familles témoignent de ce qu'elles pensent être le rôle joué par ChatGPT dans la mort de leur fils.",
+      "excerpt": "Cet avertissement intervient alors que deux familles témoignent de ce qu'elles pensent être le rôle joué par ChatGPT dans la mort de leur fils.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
       "title": "Quelqu'un a utilisé le nouveau ChatGPT pour reconstituer des documents... | chat gpt | TikTok",
@@ -60,6 +100,16 @@
       "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
     },
     {
+      "title": "AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认 - TradingView",
+      "link": "https://fr.tradingview.com/news/gelonghui:de74a82b2e3f9:0/",
+      "url": "https://fr.tradingview.com/news/gelonghui:de74a82b2e3f9:0/",
+      "publishedAt": "2026-12-20T00:17:05.000Z",
+      "date": "2026-12-20T00:17:05.000Z",
+      "description": "... ChatGPT 以及Meta的Muse。不同AI智能体获得的交易权限有所区别。通过 ChatGPT... Conforme à SOC 2. Plus qu'un produit. Supercharts. Screeners. Actions · ETFs...",
+      "excerpt": "... ChatGPT 以及Meta的Muse。不同AI智能体获得的交易权限有所区别。通过 ChatGPT... Conforme à SOC 2. Plus qu'un produit. Supercharts. Screeners. Actions · ETFs...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
       "title": "Mojang et l'iPhone viennent de détruire Roblox - YouTube",
       "link": "https://www.youtube.com/watch?v=_53GV-BgO3g",
       "url": "https://www.youtube.com/watch?v=_53GV-BgO3g",
@@ -78,56 +128,6 @@
       "description": "... cybersécurité, alimenté par l'intelligence artificielle, si grave que... Des médecins mettent en garde contre l'IA: des familles accusent ChatGPT d'...",
       "excerpt": "... cybersécurité, alimenté par l'intelligence artificielle, si grave que... Des médecins mettent en garde contre l'IA: des familles accusent ChatGPT d'...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "La commande vocale Skydive de ChatGPT arrive sur Windows, avec un essai gratuit d'une...",
-      "link": "https://www.lefilia.fr/article/6644805-la-commande-vocale-skydive-de-chatgpt-arrive-sur-windows-avec-un-essai-gratuit-d-une-heure-par-semaine-jusqu-au-2-janvier",
-      "url": "https://www.lefilia.fr/article/6644805-la-commande-vocale-skydive-de-chatgpt-arrive-sur-windows-avec-un-essai-gratuit-d-une-heure-par-semaine-jusqu-au-2-janvier",
-      "publishedAt": "2026-12-19T21:30:08.000Z",
-      "date": "2026-12-19T21:30:08.000Z",
-      "description": "OpenAI étend sur Windows, via l'application de bureau ChatGPT, son mode de contrôle vocal Skydive, lancé sur macOS plus tôt cette semaine.",
-      "excerpt": "OpenAI étend sur Windows, via l'application de bureau ChatGPT, son mode de contrôle vocal Skydive, lancé sur macOS plus tôt cette semaine.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT peut désormais voir à travers votre caméra: que devient la vidéo - Notebookcheck",
-      "link": "https://www.notebookcheck.biz/ChatGPT-peut-desormais-voir-a-travers-votre-camera-que-devient-la-video.1483638.0.html",
-      "url": "https://www.notebookcheck.biz/ChatGPT-peut-desormais-voir-a-travers-votre-camera-que-devient-la-video.1483638.0.html",
-      "publishedAt": "2026-12-19T20:08:24.000Z",
-      "date": "2026-12-19T20:08:24.000Z",
-      "description": "D'après les notes de version, activer la vidéo n'épuisera pas... OpenAI, Centre d'aide d'OpenAI, Notes de version de ChatGPT, Android Headlines.",
-      "excerpt": "D'après les notes de version, activer la vidéo n'épuisera pas... OpenAI, Centre d'aide d'OpenAI, Notes de version de ChatGPT, Android Headlines.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Dungeonborne: les codes pour le mois de décembre 2026 - games.gg",
-      "link": "https://games.gg/fr/roblox/guides/dungeonborne-les-codes-de-d%C3%A9cembre-2026/",
-      "url": "https://games.gg/fr/roblox/guides/dungeonborne-les-codes-de-d%C3%A9cembre-2026/",
-      "publishedAt": "2026-12-19T18:27:16.000Z",
-      "date": "2026-12-19T18:27:16.000Z",
-      "description": "RELEASE est le seul code actif qui rapporte de l'or: utilisez-le même... Nos guides vous répondent dans ChatGPT, avec des tests, des actus et des...",
-      "excerpt": "RELEASE est le seul code actif qui rapporte de l'or: utilisez-le même... Nos guides vous répondent dans ChatGPT, avec des tests, des actus et des...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "ChatGPT gagne enfin la vision en temps réel OpenAI déploie GPT-Live-1.2, une mise à jour...",
-      "link": "https://www.instagram.com/p/DhIdjEbjcpb/",
-      "url": "https://www.instagram.com/p/DhIdjEbjcpb/",
-      "publishedAt": "2026-12-19T16:42:40.000Z",
-      "date": "2026-12-19T16:42:40.000Z",
-      "description": "Découvrez comment votre smartphone devient un assistant visuel intelligent. https://www.allotech-dz.com/gpt-live-1-2- chatgpt -gagne-enfin-la-vision-...",
-      "excerpt": "Découvrez comment votre smartphone devient un assistant visuel intelligent. https://www.allotech-dz.com/gpt-live-1-2- chatgpt -gagne-enfin-la-vision-...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Grok Bots dans une Tesla, peut-on travailler en conduite assistée? - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/44356/grok-bots-tesla-travailler-conduite-assistee",
-      "url": "https://pasqualepillitteri.it/fr/news/44356/grok-bots-tesla-travailler-conduite-assistee",
-      "publishedAt": "2026-12-19T16:11:33.000Z",
-      "date": "2026-12-19T16:11:33.000Z",
-      "description": "ChatGPT · Robotique · Outils IA & Avis... Dans la voiture, il faut une Tesla compatible avec Grok et l'Holiday Update...",
-      "excerpt": "ChatGPT · Robotique · Outils IA & Avis... Dans la voiture, il faut une Tesla compatible avec Grok et l'Holiday Update...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
 }
