@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:42:58.023Z",
+  "generatedAt": "2026-12-20T02:52:53.695Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,16 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "La commande vocale Skydive de ChatGPT arrive sur Windows, avec un essai gratuit d'une...",
+      "link": "https://www.lefilia.fr/article/6644805-la-commande-vocale-skydive-de-chatgpt-arrive-sur-windows-avec-un-essai-gratuit-d-une-heure-par-semaine-jusqu-au-2-janvier",
+      "url": "https://www.lefilia.fr/article/6644805-la-commande-vocale-skydive-de-chatgpt-arrive-sur-windows-avec-un-essai-gratuit-d-une-heure-par-semaine-jusqu-au-2-janvier",
+      "publishedAt": "2026-12-19T21:30:08.000Z",
+      "date": "2026-12-19T21:30:08.000Z",
+      "description": "OpenAI étend sur Windows, via l'application de bureau ChatGPT, son mode de contrôle vocal Skydive, lancé sur macOS plus tôt cette semaine.",
+      "excerpt": "OpenAI étend sur Windows, via l'application de bureau ChatGPT, son mode de contrôle vocal Skydive, lancé sur macOS plus tôt cette semaine.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "ChatGPT peut désormais voir à travers votre caméra: que devient la vidéo - Notebookcheck",
       "link": "https://www.notebookcheck.biz/ChatGPT-peut-desormais-voir-a-travers-votre-camera-que-devient-la-video.1483638.0.html",
@@ -117,16 +127,6 @@
       "date": "2026-12-19T07:38:54.000Z",
       "description": "Accueil› Cybersécurité Cybersécurité. Microsoft confirme des attaques... ChatGPT peut-il détecter une étape ignorée? Démo Pancake d'OpenAI.",
       "excerpt": "Accueil› Cybersécurité Cybersécurité. Microsoft confirme des attaques... ChatGPT peut-il détecter une étape ignorée? Démo Pancake d'OpenAI.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Une cyberattaque chez Deloitte expose les données de paie de près de 390 000 salariés...",
-      "link": "https://ceoeconomy.com/fr/article/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees-filin",
-      "url": "https://ceoeconomy.com/fr/article/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees-filin",
-      "publishedAt": "2026-12-19T07:38:54.000Z",
-      "date": "2026-12-19T07:38:54.000Z",
-      "description": "Accueil› Cybersécurité Cybersécurité. Une cyberattaque chez Deloitte... ChatGPT peut-il détecter une étape ignorée? Démo Pancake d'OpenAI.",
-      "excerpt": "Accueil› Cybersécurité Cybersécurité. Une cyberattaque chez Deloitte... ChatGPT peut-il détecter une étape ignorée? Démo Pancake d'OpenAI.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
