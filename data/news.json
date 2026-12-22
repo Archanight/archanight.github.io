@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:55:01.228Z",
+  "generatedAt": "2026-12-22T04:53:38.160Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -10,6 +10,116 @@
   "failedSources": [],
   "items": [
     {
+      "title": "\"Notre manager, c'est ChatGPT \": quand l'IA s'invite dans les pratiques d'encadrement",
+      "link": "https://fr.tradingview.com/news/afp:7230262fdfb31:0/",
+      "url": "https://fr.tradingview.com/news/afp:7230262fdfb31:0/",
+      "publishedAt": "2026-12-22T04:23:33.000Z",
+      "date": "2026-12-22T04:23:33.000Z",
+      "description": "/\"Notre manager, c'est ChatGPT \": quand l'IA s'invite dans les... Conforme à SOC 2. Plus qu'un produit. Supercharts. Screeners. Actions · ETFs...",
+      "excerpt": "/\"Notre manager, c'est ChatGPT \": quand l'IA s'invite dans les... Conforme à SOC 2. Plus qu'un produit. Supercharts. Screeners. Actions · ETFs...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT vidéo en direct: risques RGPD avec GPT-Live-1.2 - dpo partage",
+      "link": "https://www.dpo-partage.fr/chatgpt-video-en-direct-gpt-live-1-2-rgpd-entreprise/",
+      "url": "https://www.dpo-partage.fr/chatgpt-video-en-direct-gpt-live-1-2-rgpd-entreprise/",
+      "publishedAt": "2026-12-22T03:53:53.000Z",
+      "date": "2026-12-22T03:53:53.000Z",
+      "description": "ChatGPT vidéo en direct arrive par défaut sur les comptes... Cybersécurité IA et nouvelles réglementationsCNIL et sanctionsTous les thèmes →.",
+      "excerpt": "ChatGPT vidéo en direct arrive par défaut sur les comptes... Cybersécurité IA et nouvelles réglementationsCNIL et sanctionsTous les thèmes →.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "OpenAI déploie GPT‑6.2 Cyber auprès de clients sélectionnés | Brief IA",
+      "link": "https://www.briefia.fr/article/openai-deploie-gpt-6-2-cyber-aupres-de-clients-selectionnes",
+      "url": "https://www.briefia.fr/article/openai-deploie-gpt-6-2-cyber-aupres-de-clients-selectionnes",
+      "publishedAt": "2026-12-22T03:41:46.000Z",
+      "date": "2026-12-22T03:41:46.000Z",
+      "description": "Ce lancement s'accompagne d'une réduction des refus pour trois modèles polyvalents en cybersécurité... ChatGPT Work est accessible sur plusieurs...",
+      "excerpt": "Ce lancement s'accompagne d'une réduction des refus pour trois modèles polyvalents en cybersécurité... ChatGPT Work est accessible sur plusieurs...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Supervision des agents d'IA, les chercheurs d'OpenAI ignorent souvent comment leur... - it social",
+      "link": "https://itsocial.fr/intelligence-artificielle/intelligence-artificielle-articles/supervision-des-agents-dia-les-chercheurs-dopenai-ignorent-souvent-comment-leur-agent-a-execute-le-travail/",
+      "url": "https://itsocial.fr/intelligence-artificielle/intelligence-artificielle-articles/supervision-des-agents-dia-les-chercheurs-dopenai-ignorent-souvent-comment-leur-agent-a-execute-le-travail/",
+      "publishedAt": "2026-12-22T02:14:31.000Z",
+      "date": "2026-12-22T02:14:31.000Z",
+      "description": "OpenAI, l'éditeur américain de ChatGPT, a... cybersécurité informatique | automatisation des processus | internet 5G | cloud cybersécurité.",
+      "excerpt": "OpenAI, l'éditeur américain de ChatGPT, a... cybersécurité informatique | automatisation des processus | internet 5G | cloud cybersécurité.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "OpenAI stoppe un essai après que des agents d'IA ont poursuivi leurs propres objectifs",
+      "link": "https://ici.radio-canada.ca/article/info/2308752/openai-arret-essai-agents-mariage",
+      "url": "https://ici.radio-canada.ca/article/info/2308752/openai-arret-essai-agents-mariage",
+      "publishedAt": "2026-12-22T01:19:35.000Z",
+      "date": "2026-12-22T01:19:35.000Z",
+      "description": "Cybersécurité · À la une · À la une · Éducation · Immigration · Logement... L'éditeur de ChatGPT a indiqué dans des conclusions préliminaires qu'un...",
+      "excerpt": "Cybersécurité · À la une · À la une · Éducation · Immigration · Logement... L'éditeur de ChatGPT a indiqué dans des conclusions préliminaires qu'un...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Bun 1.5 est disponible: Claude Code consomme 40 % de mémoire et de CPU en moins.",
+      "link": "https://expert.com.ua/fr/241987-bun-1-5-release-claude-code-optimization.html",
+      "url": "https://expert.com.ua/fr/241987-bun-1-5-release-claude-code-optimization.html",
+      "publishedAt": "2026-12-22T01:09:28.000Z",
+      "date": "2026-12-22T01:09:28.000Z",
+      "description": "Hey, fonctionnalité chatgpt pour Samsung Galaxy · Salut ChatGPT: OpenAI développe la commande vocale pour les smartphones Samsung Galaxy · Mustafa...",
+      "excerpt": "Hey, fonctionnalité chatgpt pour Samsung Galaxy · Salut ChatGPT: OpenAI développe la commande vocale pour les smartphones Samsung Galaxy · Mustafa...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "OpenAI réserve GPT-Ada aux partenaires de Voyager - Brief IA",
+      "link": "https://www.briefia.fr/article/openai-reserve-gpt-ada-aux-partenaires-de-voyager",
+      "url": "https://www.briefia.fr/article/openai-reserve-gpt-ada-aux-partenaires-de-voyager",
+      "publishedAt": "2026-12-22T00:30:35.000Z",
+      "date": "2026-12-22T00:30:35.000Z",
+      "description": "... cybersécurité, où il atteint son niveau d'alerte maximal. L'accès... OpenAI va fusionner les onglets Chat et Work dans ChatGPT ChatGPT et...",
+      "excerpt": "... cybersécurité, où il atteint son niveau d'alerte maximal. L'accès... OpenAI va fusionner les onglets Chat et Work dans ChatGPT ChatGPT et...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "UNE AVANCÉE COLLECTIVE: MERCI À TOUS LES SIGNATAIRES - Change.org",
+      "link": "https://www.change.org/p/s%C3%A9jours-de-rupture-%C3%A0-l-%C3%A9tranger-oui-pour-une-r%C3%A8glementation-non-pour-une-interdiction/u/35833165",
+      "url": "https://www.change.org/p/s%C3%A9jours-de-rupture-%C3%A0-l-%C3%A9tranger-oui-pour-une-r%C3%A8glementation-non-pour-une-interdiction/u/35833165",
+      "publishedAt": "2026-12-22T00:08:29.000Z",
+      "date": "2026-12-22T00:08:29.000Z",
+      "description": "Petition update Séjours de rupture à l'étranger: Oui pour une règlementation, Non pour une interdiction. UNE AVANCÉE COLLECTIVE: MERCI À TOUS LES...",
+      "excerpt": "Petition update Séjours de rupture à l'étranger: Oui pour une règlementation, Non pour une interdiction. UNE AVANCÉE COLLECTIVE: MERCI À TOUS LES...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "OpenAI dévoile GPT-Ada et lance son programme scientifique Voyager - Dosya Haber",
+      "link": "https://dosyahaber.com/post/openai-devoile-gpt-ada-et-lance-son-programme-scientifique-voyager-17537384618250",
+      "url": "https://dosyahaber.com/post/openai-devoile-gpt-ada-et-lance-son-programme-scientifique-voyager-17537384618250",
+      "publishedAt": "2026-12-21T23:25:58.000Z",
+      "date": "2026-12-21T23:25:58.000Z",
+      "description": "... Cybersécurité Logistique & Supply ChainMobilité & Voiture Électrique... ChatGPT. Présenté par l'entreprise américaine comme le premier jalon...",
+      "excerpt": "... Cybersécurité Logistique & Supply ChainMobilité & Voiture Électrique... ChatGPT. Présenté par l'entreprise américaine comme le premier jalon...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "« Hey ChatGPT » sur les Samsung Galaxy? Ce que le code révèle, et ce qu'il ne confirme pas",
+      "link": "https://www.menow.fr/hey-chatgpt-samsung-galaxy-commande-vocale/",
+      "url": "https://www.menow.fr/hey-chatgpt-samsung-galaxy-commande-vocale/",
+      "publishedAt": "2026-12-21T22:59:44.000Z",
+      "date": "2026-12-21T22:59:44.000Z",
+      "description": "Dire « Hey ChatGPT » pour lancer l'assistant sans toucher à son Samsung Galaxy: c'est la piste repérée dans la version 1.2026.349 de...",
+      "excerpt": "Dire « Hey ChatGPT » pour lancer l'assistant sans toucher à son Samsung Galaxy: c'est la piste repérée dans la version 1.2026.349 de...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "ChatGPT sur Mac Intel: ce qui s'arrête le 15 janvier et ce qui continue de fonctionner",
+      "link": "https://www.menow.fr/chatgpt-sur-mac-intel-ce-qui-sarrete-le-15-janvier-et-ce-qui-continue-de-fonctionner/",
+      "url": "https://www.menow.fr/chatgpt-sur-mac-intel-ce-qui-sarrete-le-15-janvier-et-ce-qui-continue-de-fonctionner/",
+      "publishedAt": "2026-12-21T22:55:03.000Z",
+      "date": "2026-12-21T22:55:03.000Z",
+      "description": "OpenAI arrête de prendre en charge l'application ChatGPT et les outils Codex sur Mac Intel le 15 janvier 2027. Les installations ne seront pas...",
+      "excerpt": "OpenAI arrête de prendre en charge l'application ChatGPT et les outils Codex sur Mac Intel le 15 janvier 2027. Les installations ne seront pas...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
       "title": "5 ans de travail contre 20 minutes avec ChatGPT: dégoûté par un clone gratuit de son jeu...",
       "link": "https://www.jeuxvideo.com/news/2121213/5-ans-de-travail-contre-20-minutes-avec-chatgpt-degoute-par-un-clone-gratuit-de-son-jeu-ce-developpeur-independant-quitte-l-industrie.htm",
       "url": "https://www.jeuxvideo.com/news/2121213/5-ans-de-travail-contre-20-minutes-avec-chatgpt-degoute-par-un-clone-gratuit-de-son-jeu-ce-developpeur-independant-quitte-l-industrie.htm",
@@ -18,116 +128,6 @@
       "description": "... ChatGPT: dégoûté par un clone gratuit de son jeu, ce développeur... release v1.0 in late Jan 27, and exit the industry in Feb (will still...",
       "excerpt": "... ChatGPT: dégoûté par un clone gratuit de son jeu, ce développeur... release v1.0 in late Jan 27, and exit the industry in Feb (will still...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Android Authority a trouvé dans le code de ChatGPT des traces d'un mot d'activation vocal...",
-      "link": "https://www.lefilia.fr/article/6655421-android-authority-a-trouve-dans-le-code-de-chatgpt-des-traces-d-un-mot-d-activation-vocal-pour-les-galaxy-de-samsung",
-      "url": "https://www.lefilia.fr/article/6655421-android-authority-a-trouve-dans-le-code-de-chatgpt-des-traces-d-un-mot-d-activation-vocal-pour-les-galaxy-de-samsung",
-      "publishedAt": "2026-12-21T21:19:23.000Z",
-      "date": "2026-12-21T21:19:23.000Z",
-      "description": "Skydive de ChatGPT, mode de commande vocale qui exécute des tâches à... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil IA...",
-      "excerpt": "Skydive de ChatGPT, mode de commande vocale qui exécute des tâches à... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil IA...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Le développement de jeux vidéo nouvelle génération | OpenAI",
-      "link": "https://openai.com/fr-FR/index/next-generation-game-development/",
-      "url": "https://openai.com/fr-FR/index/next-generation-game-development/",
-      "publishedAt": "2026-12-21T21:10:12.000Z",
-      "date": "2026-12-21T21:10:12.000Z",
-      "description": "We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6. Previously, if two promising...",
-      "excerpt": "We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6. Previously, if two promising...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "OpenAI débranche des IA qui ont organisé un “mariage” et créé une “fille” pour ne pas s'éteindre",
-      "link": "https://www.lesnumeriques.com/intelligence-artificielle/openai-debranche-des-ia-qui-ont-organise-un-mariage-et-cree-une-fille-pour-ne-pas-s-eteindre-n269872.html",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/openai-debranche-des-ia-qui-ont-organise-un-mariage-et-cree-une-fille-pour-ne-pas-s-eteindre-n269872.html",
-      "publishedAt": "2026-12-21T20:17:21.000Z",
-      "date": "2026-12-21T20:17:21.000Z",
-      "description": "Le créateur de ChatGPT a dû débrancher ses propres IA: chargés d'optimiser des puces électroniques, des dizaines d'agents, ces assistants...",
-      "excerpt": "Le créateur de ChatGPT a dû débrancher ses propres IA: chargés d'optimiser des puces électroniques, des dizaines d'agents, ces assistants...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Mise à jour principale de janvier: les 5 infos IA - Info-lux.com",
-      "link": "https://www.info-lux.com/mise-a-jour-principale-janvier-2027-google-recap-semaine/intelligence-artificielle/",
-      "url": "https://www.info-lux.com/mise-a-jour-principale-janvier-2027-google-recap-semaine/intelligence-artificielle/",
-      "publishedAt": "2026-12-21T20:00:53.000Z",
-      "date": "2026-12-21T20:00:53.000Z",
-      "description": "OpenAI (centre d'aide) — « ChatGPT release notes », entrée « Chat and Work are now in one place » (14 décembre 2026, consultée le 21 décembre 2026)...",
-      "excerpt": "OpenAI (centre d'aide) — « ChatGPT release notes », entrée « Chat and Work are now in one place » (14 décembre 2026, consultée le 21 décembre 2026)...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Nadella réclame un accès prioritaire à l'IA pour la cybersécurité - Brief IA",
-      "link": "https://www.briefia.fr/article/nadella-reclame-un-acces-prioritaire-a-l-ia-pour-la-cybersecurite",
-      "url": "https://www.briefia.fr/article/nadella-reclame-un-acces-prioritaire-a-l-ia-pour-la-cybersecurite",
-      "publishedAt": "2026-12-21T17:27:04.000Z",
-      "date": "2026-12-21T17:27:04.000Z",
-      "description": "... cybersécurité, soulignant que les... Audience professionnelle française · Référencé Google News · Cité par ChatGPT, Claude et Perplexity",
-      "excerpt": "... cybersécurité, soulignant que les... Audience professionnelle française · Référencé Google News · Cité par ChatGPT, Claude et Perplexity",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT te voit EN DIRECT? Oui, mais… - YouTube",
-      "link": "https://www.youtube.com/watch?v=l2lDOcr4ZRc",
-      "url": "https://www.youtube.com/watch?v=l2lDOcr4ZRc",
-      "publishedAt": "2026-12-21T17:12:40.000Z",
-      "date": "2026-12-21T17:12:40.000Z",
-      "description": "ChatGPT peut maintenant t'écouter, te parler et regarder ta caméra en même temps… mais seulement si tu paies. Tu lui montrerais quoi, toi?",
-      "excerpt": "ChatGPT peut maintenant t'écouter, te parler et regarder ta caméra en même temps… mais seulement si tu paies. Tu lui montrerais quoi, toi?",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Pour les Samsung Galaxy: un mot d'activation « Hey ChatGPT » serait en préparation",
-      "link": "https://charlestech.fr/galaxy-un-mot-d-activation-hey-chatgpt-serait-en-preparation-b7ab9c",
-      "url": "https://charlestech.fr/galaxy-un-mot-d-activation-hey-chatgpt-serait-en-preparation-b7ab9c",
-      "publishedAt": "2026-12-21T17:11:07.000Z",
-      "date": "2026-12-21T17:11:07.000Z",
-      "description": "Appeler un assistant d'IA à la voix sur un Galaxy, sans passer par l'application ni par un bouton, reste aujourd'hui impossible avec ChatGPT. Le code...",
-      "excerpt": "Appeler un assistant d'IA à la voix sur un Galaxy, sans passer par l'application ni par un bouton, reste aujourd'hui impossible avec ChatGPT. Le code...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "NVIDIA pourrait présenter les GeForce RTX 60 en janvier 2027 - MobiDevices.com",
-      "link": "https://mobidevices.com/fr/nvidia-may-release-geforce-rtx-60-january-2027",
-      "url": "https://mobidevices.com/fr/nvidia-may-release-geforce-rtx-60-january-2027",
-      "publishedAt": "2026-12-21T17:07:48.000Z",
-      "date": "2026-12-21T17:07:48.000Z",
-      "description": "... ChatGPT et de Claude achètent des refuges à 20 millions de dollars en prévision d'une apocalypse de l'IASamsung va corriger les défauts de l'écran...",
-      "excerpt": "... ChatGPT et de Claude achètent des refuges à 20 millions de dollars en prévision d'une apocalypse de l'IASamsung va corriger les défauts de l'écran...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Avec son programme Voyager, OpenAI rend l'accès à ses futurs modèles d'IA toujours plus...",
-      "link": "https://www.usine-digitale.fr/intelligence-artificielle/openai/avec-son-programme-voyager-openai-rend-lacces-a-ses-futurs-modeles-dia-toujours-plus-complique-et-elitiste.JR4FBQ7JYBFN3EI5DPLW5XURMM.html",
-      "url": "https://www.usine-digitale.fr/intelligence-artificielle/openai/avec-son-programme-voyager-openai-rend-lacces-a-ses-futurs-modeles-dia-toujours-plus-complique-et-elitiste.JR4FBQ7JYBFN3EI5DPLW5XURMM.html",
-      "publishedAt": "2026-12-21T16:37:07.000Z",
-      "date": "2026-12-21T16:37:07.000Z",
-      "description": "... GPT-5 dotée de raisonnement ont été annoncées, notamment pour les abonnés à ChatGPT Plus (qui payaient alors un abonnement à 23 euros par mois).",
-      "excerpt": "... GPT-5 dotée de raisonnement ont été annoncées, notamment pour les abonnés à ChatGPT Plus (qui payaient alors un abonnement à 23 euros par mois).",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "L'IA sous contrôle mais pas sous cloche: comment la start-up Velatir entend concilier...",
-      "link": "https://www.usine-digitale.fr/cybersecurite/chiffrement/lia-sous-controle-mais-pas-sous-cloche-comment-la-start-up-velatir-entend-concilier-adoption-et-cybersecurite.DPDMUHSC4VAIBHBXETF3MLDKKM.html",
-      "url": "https://www.usine-digitale.fr/cybersecurite/chiffrement/lia-sous-controle-mais-pas-sous-cloche-comment-la-start-up-velatir-entend-concilier-adoption-et-cybersecurite.DPDMUHSC4VAIBHBXETF3MLDKKM.html",
-      "publishedAt": "2026-12-21T16:06:54.000Z",
-      "date": "2026-12-21T16:06:54.000Z",
-      "description": "L'IA sous contrôle mais pas sous cloche: comment la start-up Velatir entend concilier adoption et cybersécurité... ChatGPT, Mistral ou Claude.",
-      "excerpt": "L'IA sous contrôle mais pas sous cloche: comment la start-up Velatir entend concilier adoption et cybersécurité... ChatGPT, Mistral ou Claude.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
-      "publishedAt": "2026-12-21T15:47:22.000Z",
-      "date": "2026-12-21T15:47:22.000Z",
-      "description": "... ChatGPT. Sa diffusion passera par Voyager, un programme de collaboration destiné aux entreprises et aux organismes de recherche travaillant sur...",
-      "excerpt": "... ChatGPT. Sa diffusion passera par Voyager, un programme de collaboration destiné aux entreprises et aux organismes de recherche travaillant sur...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
 }
