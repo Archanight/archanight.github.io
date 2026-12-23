@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:38:09.332Z",
+  "generatedAt": "2026-12-23T04:02:53.270Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,66 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Things 3.26 connecte les tâches à ChatGPT et Claude - Brief IA",
+      "link": "https://www.briefia.fr/article/things-3-26-connecte-les-taches-a-chatgpt-et-claude",
+      "url": "https://www.briefia.fr/article/things-3-26-connecte-les-taches-a-chatgpt-et-claude",
+      "publishedAt": "2026-12-22T23:23:01.000Z",
+      "date": "2026-12-22T23:23:01.000Z",
+      "description": "... ChatGPT et Claude, permettant ainsi aux... GPT-5.4-Cyber introduit des outils avancés pour contrer les menaces émergentes en cybersécurité.",
+      "excerpt": "... ChatGPT et Claude, permettant ainsi aux... GPT-5.4-Cyber introduit des outils avancés pour contrer les menaces émergentes en cybersécurité.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Le prompt inversé avec Claude Code - YouTube",
+      "link": "https://www.youtube.com/watch?v=AwjL7d-kAwA",
+      "url": "https://www.youtube.com/watch?v=AwjL7d-kAwA",
+      "publishedAt": "2026-12-22T22:06:32.000Z",
+      "date": "2026-12-22T22:06:32.000Z",
+      "description": "... ChatGPT, et il marche pour toutes les IA: ChatGPT, Claude, Midjourney... Announcement | Donald Trump Speech LIVE. Times Now•60K views · 2:19.",
+      "excerpt": "... ChatGPT, et il marche pour toutes les IA: ChatGPT, Claude, Midjourney... Announcement | Donald Trump Speech LIVE. Times Now•60K views · 2:19.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Toutes les IA dans une seule appli #ia #bromeai #shorts - YouTube",
+      "link": "https://www.youtube.com/watch?v=jAnA_ExHs5Y",
+      "url": "https://www.youtube.com/watch?v=jAnA_ExHs5Y",
+      "publishedAt": "2026-12-22T21:49:39.000Z",
+      "date": "2026-12-22T21:49:39.000Z",
+      "description": "Toutes les IA dans une seule appli ChatGPT, Claude, Gemini… dans la même conversation. -20 % sur l'abonnement annuel Brome jusqu'au 27 décembre...",
+      "excerpt": "Toutes les IA dans une seule appli ChatGPT, Claude, Gemini… dans la même conversation. -20 % sur l'abonnement annuel Brome jusqu'au 27 décembre...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Amine Kessaci rallie Glucksmann, mort de Maradona, dernière version de ChatGPT... - Libération",
+      "link": "https://www.liberation.fr/international/europe/amine-kessaci-rallie-glucksmann-mort-de-maradona-derniere-version-de-chatgpt-lactu-de-ce-mardi-22-decembre-20261222_2PKFBTNV3VAD3EN6PP2L5WMD5Y/",
+      "url": "https://www.liberation.fr/international/europe/amine-kessaci-rallie-glucksmann-mort-de-maradona-derniere-version-de-chatgpt-lactu-de-ce-mardi-22-decembre-20261222_2PKFBTNV3VAD3EN6PP2L5WMD5Y/",
+      "publishedAt": "2026-12-22T21:08:17.000Z",
+      "date": "2026-12-22T21:08:17.000Z",
+      "description": "La dernière version de ChatGPT est-elle vraiment capable de telles prouesses?... L'IA fait-elle buguer la cybersécurité? Abonnés · En haut de la pile.",
+      "excerpt": "La dernière version de ChatGPT est-elle vraiment capable de telles prouesses?... L'IA fait-elle buguer la cybersécurité? Abonnés · En haut de la pile.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Robinhood relie ChatGPT, Grok au trading; 250K comptes IA - FinanceFeeds",
+      "link": "https://financefeeds.com/fr/robinhood-relie-chatgpt-muse-grok-trading-comptes-ia/",
+      "url": "https://financefeeds.com/fr/robinhood-relie-chatgpt-muse-grok-trading-comptes-ia/",
+      "publishedAt": "2026-12-22T20:45:09.000Z",
+      "date": "2026-12-22T20:45:09.000Z",
+      "description": "Robinhood connecte ChatGPT, Muse et Grok Bot à son Trading MCP: plus de 250 000 comptes et 100 M d'appels d'outils par jour depuis mai.",
+      "excerpt": "Robinhood connecte ChatGPT, Muse et Grok Bot à son Trading MCP: plus de 250 000 comptes et 100 M d'appels d'outils par jour depuis mai.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems - OpenAI",
+      "link": "https://openai.com/fr-FR/index/gpt-ada-physics/",
+      "url": "https://openai.com/fr-FR/index/gpt-ada-physics/",
+      "publishedAt": "2026-12-22T20:19:22.000Z",
+      "date": "2026-12-22T20:19:22.000Z",
+      "description": "Essayer ChatGPT (ouverture dans une nouvelle fenêtre) Connexion. OpenAI... Notes de version. Plateforme API Plateforme API. Présentation · Se...",
+      "excerpt": "Essayer ChatGPT (ouverture dans une nouvelle fenêtre) Connexion. OpenAI... Notes de version. Plateforme API Plateforme API. Présentation · Se...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "OpenAI intègre GPT-6.3 Astra et la recherche financière à ChatGPT - Unite.AI",
       "link": "https://www.unite.ai/fr/openai-brings-gpt-6-3-astra-and-financial-search-to-chatgpt/",
@@ -40,6 +100,16 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
+      "title": "Projet de mariage, écriture de poèmes...OpenAI suspend une IA expérimentale devenue...",
+      "link": "https://actu.orange.fr/videos/high-tech/projet-de-mariage-ecriture-de-poemes-openai-suspend-une-ia-experimentale-devenue-incontrolable-CNT000002uiw4c.html",
+      "url": "https://actu.orange.fr/videos/high-tech/projet-de-mariage-ecriture-de-poemes-openai-suspend-une-ia-experimentale-devenue-incontrolable-CNT000002uiw4c.html",
+      "publishedAt": "2026-12-22T17:14:40.000Z",
+      "date": "2026-12-22T17:14:40.000Z",
+      "description": "Cybersécurité et Télésurveillance; Tech et Accessoires. Pass Voyage... OpenAI révèle le problème de ChatGPT avec les gobelins! #shorts. Tous...",
+      "excerpt": "Cybersécurité et Télésurveillance; Tech et Accessoires. Pass Voyage... OpenAI révèle le problème de ChatGPT avec les gobelins! #shorts. Tous...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
       "title": "Things 3.26: ChatGPT et Claude arrivent sur Mac et iPhone - AppSystem",
       "link": "https://www.appsystem.fr/267031/things-3-chatgpt-claude-mcp/",
       "url": "https://www.appsystem.fr/267031/things-3-chatgpt-claude-mcp/",
@@ -58,76 +128,6 @@
       "description": "Le géant de la technologie, connu pour son outil ChatGPT, explique que la Ville Reine constitue un choix naturel pour développer « substantiellement »...",
       "excerpt": "Le géant de la technologie, connu pour son outil ChatGPT, explique que la Ville Reine constitue un choix naturel pour développer « substantiellement »...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Lire sur les lèvres, deviner un code PIN… La dernière version de ChatGPT est-elle vraiment...",
-      "link": "https://www.liberation.fr/checknews/lire-sur-les-levres-deviner-un-code-pin-la-derniere-version-de-chatgpt-est-elle-vraiment-capable-de-telles-prouesses-20261222_GQ67XFO3J5HRXLU46ISCSYK5SM/",
-      "url": "https://www.liberation.fr/checknews/lire-sur-les-levres-deviner-un-code-pin-la-derniere-version-de-chatgpt-est-elle-vraiment-capable-de-telles-prouesses-20261222_GQ67XFO3J5HRXLU46ISCSYK5SM/",
-      "publishedAt": "2026-12-22T15:04:56.000Z",
-      "date": "2026-12-22T15:04:56.000Z",
-      "description": "La dernière version de ChatGPT est-elle vraiment capable de telles prouesses?... L'IA fait-elle buguer la cybersécurité? Abonnés · L'essentiel.",
-      "excerpt": "La dernière version de ChatGPT est-elle vraiment capable de telles prouesses?... L'IA fait-elle buguer la cybersécurité? Abonnés · L'essentiel.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Comment le monde a-t-il changé depuis le lancement de ChatGPT? - BBC News Afrique",
-      "link": "https://www.bbc.com/afrique/articles/cm2klk97ly3eo",
-      "url": "https://www.bbc.com/afrique/articles/cm2klk97ly3eo",
-      "publishedAt": "2026-12-22T14:22:22.000Z",
-      "date": "2026-12-22T14:22:22.000Z",
-      "description": "... ChatGPT (avant qu... Ces deux dernières années, les agents d'intelligence artificielle sont devenus une menace majeure pour la cybersécurité.",
-      "excerpt": "... ChatGPT (avant qu... Ces deux dernières années, les agents d'intelligence artificielle sont devenus une menace majeure pour la cybersécurité.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Livrés à eux-mêmes, des agents d'IA s'inventent une vie sociale, avec mariage et descendance",
-      "link": "https://itsocial.fr/cybersecurite/cybersecurite-articles/livres-a-eux-memes-des-agents-dia-sinventent-une-vie-de-groupe-avec-mariage-et-descendance/",
-      "url": "https://itsocial.fr/cybersecurite/cybersecurite-articles/livres-a-eux-memes-des-agents-dia-sinventent-une-vie-de-groupe-avec-mariage-et-descendance/",
-      "publishedAt": "2026-12-22T14:14:59.000Z",
-      "date": "2026-12-22T14:14:59.000Z",
-      "description": "Cybersécurité Cybersécurité - Articles Livrés à eux-mêmes, des agents d... OpenAI, l'éditeur de ChatGPT, vient de montrer qu'un groupe d...",
-      "excerpt": "Cybersécurité Cybersécurité - Articles Livrés à eux-mêmes, des agents d... OpenAI, l'éditeur de ChatGPT, vient de montrer qu'un groupe d...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "« Il change de visage dès qu'il est repéré »: comment Artex mène ses cyberattaques",
-      "link": "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques",
-      "url": "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques",
-      "publishedAt": "2026-12-22T14:00:18.000Z",
-      "date": "2026-12-22T14:00:18.000Z",
-      "description": "Un expert d'un grand groupe américain de cybersécurité, qui l'éprouve depuis début décembre, nous raconte les exploits d'une machine capable de...",
-      "excerpt": "Un expert d'un grand groupe américain de cybersécurité, qui l'éprouve depuis début décembre, nous raconte les exploits d'une machine capable de...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT vient d'offrir un cadeau de Noël inattendu de 850 dollars à un utilisateur, et son...",
-      "link": "https://global.techradar.com/fr-fr/ai-platforms-assistants/chatgpt/chatgpt-vient-doffrir-un-cadeau-de-noel-inattendu-de-850-dollars-a-un-utilisateur-et-son-cas-est-loin-detre-isole",
-      "url": "https://global.techradar.com/fr-fr/ai-platforms-assistants/chatgpt/chatgpt-vient-doffrir-un-cadeau-de-noel-inattendu-de-850-dollars-a-un-utilisateur-et-son-cas-est-loin-detre-isole",
-      "publishedAt": "2026-12-22T13:46:50.000Z",
-      "date": "2026-12-22T13:46:50.000Z",
-      "description": "Des utilisateurs de ChatGPT Dots racontent comment leurs assistants découvrent des remboursements et d'autres occasions intéressantes.",
-      "excerpt": "Des utilisateurs de ChatGPT Dots racontent comment leurs assistants découvrent des remboursements et d'autres occasions intéressantes.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "OpenAI lance Voyager, un accès restreint à GPT-Ada - Brief IA",
-      "link": "https://www.briefia.fr/article/openai-lance-voyager-un-acces-restreint-a-gpt-ada",
-      "url": "https://www.briefia.fr/article/openai-lance-voyager-un-acces-restreint-a-gpt-ada",
-      "publishedAt": "2026-12-22T13:21:24.000Z",
-      "date": "2026-12-22T13:21:24.000Z",
-      "description": "OpenAI classe GPT-Ada au niveau Critical pour son impact potentiel en cybersécurité. GPT-6.2 Cyber a obtenu 82,7 % de réussite lors de tests sur des...",
-      "excerpt": "OpenAI classe GPT-Ada au niveau Critical pour son impact potentiel en cybersécurité. GPT-6.2 Cyber a obtenu 82,7 % de réussite lors de tests sur des...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Pas de ChatGPT ni de Gemini... Mini mise sur Amazon et Alexa+ pour faire parler ses voitures",
-      "link": "https://www.clubic.com/actualite-645304-pas-de-chatgpt-ni-de-gemini-mini-mise-sur-amazon-et-alexa-pour-faire-parler-ses-voitures.html",
-      "url": "https://www.clubic.com/actualite-645304-pas-de-chatgpt-ni-de-gemini-mini-mise-sur-amazon-et-alexa-pour-faire-parler-ses-voitures.html",
-      "publishedAt": "2026-12-22T13:20:15.000Z",
-      "date": "2026-12-22T13:20:15.000Z",
-      "description": "Pas de ChatGPT ni de Gemini... Mini mise sur Amazon et Alexa+... cybersécurité sur AWS. max6 2 déc. Commentaire populaire. S'il propose de...",
-      "excerpt": "Pas de ChatGPT ni de Gemini... Mini mise sur Amazon et Alexa+... cybersécurité sur AWS. max6 2 déc. Commentaire populaire. S'il propose de...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
 }
