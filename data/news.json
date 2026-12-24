@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:09:55.849Z",
+  "generatedAt": "2026-12-24T12:57:37.354Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,26 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Mesurer sa visibilité dans ChatGPT: la méthode pas à pas",
+      "link": "https://www.leptidigital.fr/webmarketing/seo/mesurer-visibilite-chatgpt-111075/",
+      "url": "https://www.leptidigital.fr/webmarketing/seo/mesurer-visibilite-chatgpt-111075/",
+      "publishedAt": "2026-12-24T06:49:15.000Z",
+      "date": "2026-12-24T06:49:15.000Z",
+      "description": "... ChatGPT... E-mail. Benjamin Beinard. L'auteur. Benjamin Beinard. Principalement passionné par les nouvelles technologies, l'IA, la cybersécurité...",
+      "excerpt": "... ChatGPT... E-mail. Benjamin Beinard. L'auteur. Benjamin Beinard. Principalement passionné par les nouvelles technologies, l'IA, la cybersécurité...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "OpenAI ChatGPT AI应用明年1月15日起不再支持Intel Mac",
+      "link": "https://fr.tradingview.com/news/panews:03444645facdf:0/",
+      "url": "https://fr.tradingview.com/news/panews:03444645facdf:0/",
+      "publishedAt": "2026-12-24T00:36:01.000Z",
+      "date": "2026-12-24T00:36:01.000Z",
+      "description": "PANews 12月24日消息，OpenAI宣布自2027年1月15日起，停止对Intel芯片Mac设备上 ChatGPT 桌面应用、Codex命令行界面及Codex IDE... Conforme à SOC 2. Plus qu'un...",
+      "excerpt": "PANews 12月24日消息，OpenAI宣布自2027年1月15日起，停止对Intel芯片Mac设备上 ChatGPT 桌面应用、Codex命令行界面及Codex IDE... Conforme à SOC 2. Plus qu'un...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Ouverture d'un bureau d'OpenAI au Canada",
       "link": "https://openai.com/fr-CA/index/opening-an-openai-office-in-canada/",
@@ -107,26 +127,6 @@
       "date": "2026-12-23T17:23:46.000Z",
       "description": "Rendre l' administration système et la cybersécurité accessibles, que vous soyez junior ou confirmé.",
       "excerpt": "Rendre l' administration système et la cybersécurité accessibles, que vous soyez junior ou confirmé.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Chez les créateurs de ChatGPT et Facebook, on ferait appel à des sorcières, astrologues et...",
-      "link": "https://www.lesnumeriques.com/intelligence-artificielle/chez-les-createurs-de-chatgpt-et-facebook-on-ferait-appel-a-des-sorcieres-astrologues-et-mediums-pour-obtenir-des-conseils-magiques-n269991.html",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/chez-les-createurs-de-chatgpt-et-facebook-on-ferait-appel-a-des-sorcieres-astrologues-et-mediums-pour-obtenir-des-conseils-magiques-n269991.html",
-      "publishedAt": "2026-12-23T17:04:11.000Z",
-      "date": "2026-12-23T17:04:11.000Z",
-      "description": "... ChatGPT, par une astrologue professionnelle. Interrogé sur l... Les Nums, l' Update. sponsorisé. #04 avec Bastien Lion: « Plus que jamais...",
-      "excerpt": "... ChatGPT, par une astrologue professionnelle. Interrogé sur l... Les Nums, l' Update. sponsorisé. #04 avec Bastien Lion: « Plus que jamais...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Alors que Claude surclasse désormais ChatGPT, la fronde contre Anthropic prend de l'ampleur",
-      "link": "https://www.futura-sciences.com/tech/actualites/anthropic-alors-claude-surclasse-desormais-chatgpt-fronde-anthropic-prend-ampleur-140464/",
-      "url": "https://www.futura-sciences.com/tech/actualites/anthropic-alors-claude-surclasse-desormais-chatgpt-fronde-anthropic-prend-ampleur-140464/",
-      "publishedAt": "2026-12-23T16:44:37.000Z",
-      "date": "2026-12-23T16:44:37.000Z",
-      "description": "Anthropic a aussi renforcé les filtres en matière de cybersécurité et de biologie. La firme est accusée de deux poids, deux mesures. Même Nvidia...",
-      "excerpt": "Anthropic a aussi renforcé les filtres en matière de cybersécurité et de biologie. La firme est accusée de deux poids, deux mesures. Même Nvidia...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
