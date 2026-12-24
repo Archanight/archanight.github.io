@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:25:23.096Z",
+  "generatedAt": "2026-12-24T04:09:55.849Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,56 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Ouverture d'un bureau d'OpenAI au Canada",
+      "link": "https://openai.com/fr-CA/index/opening-an-openai-office-in-canada/",
+      "url": "https://openai.com/fr-CA/index/opening-an-openai-office-in-canada/",
+      "publishedAt": "2026-12-24T00:05:17.000Z",
+      "date": "2026-12-24T00:05:17.000Z",
+      "description": "Essayez ChatGPT (s'ouvre dans une nouvelle fenêtre) Connexion. Ouverture... Notes de version. Plateforme API Plateforme API. Présentation · Se...",
+      "excerpt": "Essayez ChatGPT (s'ouvre dans une nouvelle fenêtre) Connexion. Ouverture... Notes de version. Plateforme API Plateforme API. Présentation · Se...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Ouverture d'un bureau d'OpenAI au Canada",
+      "link": "https://openai.com/fr-FR/index/opening-an-openai-office-in-canada/",
+      "url": "https://openai.com/fr-FR/index/opening-an-openai-office-in-canada/",
+      "publishedAt": "2026-12-24T00:02:28.000Z",
+      "date": "2026-12-24T00:02:28.000Z",
+      "description": "⁠(ouverture dans une nouvelle fenêtre) a déployé ChatGPT Enterprise auprès... Notes de version. Plateforme API Plateforme API. Présentation · Se...",
+      "excerpt": "⁠(ouverture dans une nouvelle fenêtre) a déployé ChatGPT Enterprise auprès... Notes de version. Plateforme API Plateforme API. Présentation · Se...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Mac Intel: fin du support de ChatGPT et Codex - AppSystem",
+      "link": "https://www.appsystem.fr/267135/mac-intel-fin-support-chatgpt-codex/",
+      "url": "https://www.appsystem.fr/267135/mac-intel-fin-support-chatgpt-codex/",
+      "publishedAt": "2026-12-23T23:54:34.000Z",
+      "date": "2026-12-23T23:54:34.000Z",
+      "description": "Dans ses notes de version du 18 décembre, OpenAI annonce la fin du support officiel pour l'application de bureau ChatGPT sur les Mac équipés d'un...",
+      "excerpt": "Dans ses notes de version du 18 décembre, OpenAI annonce la fin du support officiel pour l'application de bureau ChatGPT sur les Mac équipés d'un...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "J'utilise Gemini + ChatGPT pour optimiser mon farm Breach sur PoE2 - YouTube",
+      "link": "https://www.youtube.com/watch?v=TplrJUukjqk",
+      "url": "https://www.youtube.com/watch?v=TplrJUukjqk",
+      "publishedAt": "2026-12-23T23:27:01.000Z",
+      "date": "2026-12-23T23:27:01.000Z",
+      "description": "Je compile des guides Breach avec Gemini et ChatGPT, puis j'applique le PDF à mon Genesis Tree. #PathOfExile2 #PoE2 #GamingFR #AstuceGaming...",
+      "excerpt": "Je compile des guides Breach avec Gemini et ChatGPT, puis j'applique le PDF à mon Genesis Tree. #PathOfExile2 #PoE2 #GamingFR #AstuceGaming...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "OpenAI arrêtera le support sur Mac Intel le 15 janvier 2027 - Brief IA",
+      "link": "https://www.briefia.fr/article/openai-arretera-le-support-sur-mac-intel-le-15-janvier-2027",
+      "url": "https://www.briefia.fr/article/openai-arretera-le-support-sur-mac-intel-le-15-janvier-2027",
+      "publishedAt": "2026-12-23T23:25:25.000Z",
+      "date": "2026-12-23T23:25:25.000Z",
+      "description": "OpenAI fixe au 15 janvier 2027 la fin du support officiel de ChatGPT et de Codex sur Mac Intel... L'avis a été intégré aux notes de version datées du...",
+      "excerpt": "OpenAI fixe au 15 janvier 2027 la fin du support officiel de ChatGPT et de Codex sur Mac Intel... L'avis a été intégré aux notes de version datées du...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "Palo Alto Networks propose d'accompagner les SOC vers l'autonomie - Brief IA",
       "link": "https://www.briefia.fr/article/palo-alto-networks-propose-d-accompagner-les-soc-vers-l-autonomie",
@@ -77,56 +127,6 @@
       "date": "2026-12-23T16:44:37.000Z",
       "description": "Anthropic a aussi renforcé les filtres en matière de cybersécurité et de biologie. La firme est accusée de deux poids, deux mesures. Même Nvidia...",
       "excerpt": "Anthropic a aussi renforcé les filtres en matière de cybersécurité et de biologie. La firme est accusée de deux poids, deux mesures. Même Nvidia...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Nvidia se lance dans la bataille de l'IA: le géant des puces défie ChatGPT et Claude, ses...",
-      "link": "https://www.lesnumeriques.com/intelligence-artificielle/nvidia-se-lance-dans-la-bataille-de-l-ia-le-geant-des-puces-defie-chatgpt-et-claude-ses-propres-clients-avec-les-francais-de-mistral-a-ses-cotes-n269955.html",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/nvidia-se-lance-dans-la-bataille-de-l-ia-le-geant-des-puces-defie-chatgpt-et-claude-ses-propres-clients-avec-les-francais-de-mistral-a-ses-cotes-n269955.html",
-      "publishedAt": "2026-12-23T16:44:07.000Z",
-      "date": "2026-12-23T16:44:07.000Z",
-      "description": "Il vend des puces aux créateurs de ChatGPT et de Claude, et le voilà qui vient chasser sur leurs terres... Les Nums, l' Update. sponsorisé. #04 avec...",
-      "excerpt": "Il vend des puces aux créateurs de ChatGPT et de Claude, et le voilà qui vient chasser sur leurs terres... Les Nums, l' Update. sponsorisé. #04 avec...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Sam Altman: le patron de ChatGPT s'aménage un ranch à 30 millions de dollars pour se...",
-      "link": "https://www.lesnumeriques.com/intelligence-artificielle/sam-altman-le-patron-de-chatgpt-s-amenage-un-ranch-a-30-millions-de-dollars-pour-se-preparer-a-la-fin-du-monde-n269984.html",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/sam-altman-le-patron-de-chatgpt-s-amenage-un-ranch-a-30-millions-de-dollars-pour-se-preparer-a-la-fin-du-monde-n269984.html",
-      "publishedAt": "2026-12-23T16:36:04.000Z",
-      "date": "2026-12-23T16:36:04.000Z",
-      "description": "ChatGPT. Nos réseaux: Suivez-nous. Ajoutez-nous à vos favoris... Les Nums, l' Update. sponsorisé. #04 avec Bastien Lion: « Plus que jamais...",
-      "excerpt": "ChatGPT. Nos réseaux: Suivez-nous. Ajoutez-nous à vos favoris... Les Nums, l' Update. sponsorisé. #04 avec Bastien Lion: « Plus que jamais...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "OpenAI dévoile GPT-6.2 Cyber et assouplit les restrictions sur les modèles de sécurité",
-      "link": "https://fr.dataconomy.com/2026/12/23/openai-devoile-gpt-6-2-cyber-et-assouplit-les-restrictions-sur-les-modeles-de-securite/",
-      "url": "https://fr.dataconomy.com/2026/12/23/openai-devoile-gpt-6-2-cyber-et-assouplit-les-restrictions-sur-les-modeles-de-securite/",
-      "publishedAt": "2026-12-23T16:05:44.000Z",
-      "date": "2026-12-23T16:05:44.000Z",
-      "description": "... cybersécurité. Daybreak Red est le programme d'OpenAI destiné aux... OpenAI ajoute la vidéo en direct et le partage d'écran à ChatGPT.",
-      "excerpt": "... cybersécurité. Daybreak Red est le programme d'OpenAI destiné aux... OpenAI ajoute la vidéo en direct et le partage d'écran à ChatGPT.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Dossier Vibe Coding (3/5): Un risque cyber à contenir d'urgence - ITforBusiness.fr",
-      "link": "https://www.itforbusiness.fr/vibe-coding-cybersecurite-risques-code-ia-111441",
-      "url": "https://www.itforbusiness.fr/vibe-coding-cybersecurite-risques-code-ia-111441",
-      "publishedAt": "2026-12-23T16:01:05.000Z",
-      "date": "2026-12-23T16:01:05.000Z",
-      "description": "Qu'il s'agisse de Claude, de GitHub Copilot ou de ChatGPT Codex, l'IA a su se rendre indispensable auprès des développeurs pour la production de code.",
-      "excerpt": "Qu'il s'agisse de Claude, de GitHub Copilot ou de ChatGPT Codex, l'IA a su se rendre indispensable auprès des développeurs pour la production de code.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI lance une nouvelle IA qui traque les failles de sécurité: voici ce que GPT-6.2 Cyber...",
-      "link": "https://www.lesnumeriques.com/intelligence-artificielle/openai-lance-une-nouvelle-ia-qui-traque-les-failles-de-securite-voici-ce-que-gpt-6-2-cyber-a-deja-decouvert-n269974.html",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/openai-lance-une-nouvelle-ia-qui-traque-les-failles-de-securite-voici-ce-que-gpt-6-2-cyber-a-deja-decouvert-n269974.html",
-      "publishedAt": "2026-12-23T15:58:01.000Z",
-      "date": "2026-12-23T15:58:01.000Z",
-      "description": "OpenAI a dévoilé GPT-6.2 Cyber, son nouvel outil d'IA dédié à la cybersécurité... ChatGPT: GPT-6.3 Astra peut deviner le code de votre...",
-      "excerpt": "OpenAI a dévoilé GPT-6.2 Cyber, son nouvel outil d'IA dédié à la cybersécurité... ChatGPT: GPT-6.3 Astra peut deviner le code de votre...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
