@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:20:32.784Z",
+  "generatedAt": "2026-12-25T03:54:03.711Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,16 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Jujutsu Bit: les codes pour le mois de décembre 2026 - games.gg",
+      "link": "https://games.gg/fr/roblox/guides/jujutsu-bit-les-codes-de-d%C3%A9cembre-2026/",
+      "url": "https://games.gg/fr/roblox/guides/jujutsu-bit-les-codes-de-d%C3%A9cembre-2026/",
+      "publishedAt": "2026-12-24T23:02:21.000Z",
+      "date": "2026-12-24T23:02:21.000Z",
+      "description": "Il rapporte autant de Rerolls que UPDATE, mais davantage de Legacy Points et de Fingers.... Nos guides vous répondent dans ChatGPT, avec des tests,...",
+      "excerpt": "Il rapporte autant de Rerolls que UPDATE, mais davantage de Legacy Points et de Fingers.... Nos guides vous répondent dans ChatGPT, avec des tests,...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "ChatGPT Financial Services reçoit GPT-6.3 Astra: ce qui a changé - OrcaRouter",
       "link": "https://www.orcarouter.ai/fr/blog/gpt-6-3-astra-financial-services",
@@ -80,6 +90,16 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     },
     {
+      "title": "Grafana CVE -2026-142621, comment corriger la faille critique - Meteora Web",
+      "link": "https://meteoraweb.com/fr/news/grafana-cve-2026-142621-faille-critique-sql-expressions-viewer",
+      "url": "https://meteoraweb.com/fr/news/grafana-cve-2026-142621-faille-critique-sql-expressions-viewer",
+      "publishedAt": "2026-12-24T15:28:47.000Z",
+      "date": "2026-12-24T15:28:47.000Z",
+      "description": "Grafana CVE -2026-142621, CVSS 9.2. Mets à jour vers 12.4.18, 13.4... ChatGPT et Codex sur Mac Intel, fin du support officiel le 15 janvier 2027.",
+      "excerpt": "Grafana CVE -2026-142621, CVSS 9.2. Mets à jour vers 12.4.18, 13.4... ChatGPT et Codex sur Mac Intel, fin du support officiel le 15 janvier 2027.",
+      "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
+    },
+    {
       "title": "Les attaquants aussi peinent à contrôler leurs agents d'IA, une faiblesse exploitable",
       "link": "https://itsocial.fr/cybersecurite/cybersecurite-articles/les-attaquants-aussi-peinent-a-controler-leurs-agents-dia-une-faiblesse-que-les-equipes-de-defense-peuvent-exploiter/",
       "url": "https://itsocial.fr/cybersecurite/cybersecurite-articles/les-attaquants-aussi-peinent-a-controler-leurs-agents-dia-une-faiblesse-que-les-equipes-de-defense-peuvent-exploiter/",
@@ -107,26 +127,6 @@
       "date": "2026-12-24T13:37:19.000Z",
       "description": "... ChatGPT... Elle sert notamment à automatiser certaines vérifications de code ou à générer des notes de version à partir des dernières modifications...",
       "excerpt": "... ChatGPT... Elle sert notamment à automatiser certaines vérifications de code ou à générer des notes de version à partir des dernières modifications...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "ChatGPT sur Mac Intel, fin du support le 15 janvier 2027 - Meteora Web",
-      "link": "https://meteoraweb.com/fr/news/chatgpt-et-codex-sur-mac-intel-fin-du-support-le-15-janvier-2027",
-      "url": "https://meteoraweb.com/fr/news/chatgpt-et-codex-sur-mac-intel-fin-du-support-le-15-janvier-2027",
-      "publishedAt": "2026-12-24T13:36:26.000Z",
-      "date": "2026-12-24T13:36:26.000Z",
-      "description": "La date à retenir est le 15 janvier 2027. Selon MacMagazine, l'avertissement apparaît dans les notes de version de ChatGPT du 18 décembre. Ce jour-là,...",
-      "excerpt": "La date à retenir est le 15 janvier 2027. Selon MacMagazine, l'avertissement apparaît dans les notes de version de ChatGPT du 18 décembre. Ce jour-là,...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "OpenAI ajoute la fonctionnalité texte-à-audio à ChatGPT et Codex - KuCoin",
-      "link": "https://www.kucoin.com/fr/news/flash/openai-adds-text-to-audio-feature-to-chatgpt-and-codex",
-      "url": "https://www.kucoin.com/fr/news/flash/openai-adds-text-to-audio-feature-to-chatgpt-and-codex",
-      "publishedAt": "2026-12-24T13:10:23.000Z",
-      "date": "2026-12-24T13:10:23.000Z",
-      "description": "... ChatGPT et Codex. Les utilisateurs peuvent désormais générer des effets sonore.... OpenAI a décrit le déploiement dans ses notes de version de ChatGPT...",
-      "excerpt": "... ChatGPT et Codex. Les utilisateurs peuvent désormais générer des effets sonore.... OpenAI a décrit le déploiement dans ses notes de version de ChatGPT...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
