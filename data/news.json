@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:54:03.711Z",
+  "generatedAt": "2026-12-25T12:50:36.743Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,16 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Avec Revolut Metal, vos abonnements favoris sont inclus à l'année - BFM",
+      "link": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/avec-revolut-metal-vos-abonnements-favoris-sont-inclus-a-l-annee_AB-202612250011.html",
+      "url": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/avec-revolut-metal-vos-abonnements-favoris-sont-inclus-a-l-annee_AB-202612250011.html",
+      "publishedAt": "2026-12-25T07:30:26.000Z",
+      "date": "2026-12-25T07:30:26.000Z",
+      "description": "ClassPass, Super Duolingo, Uber One ou encore ChatGPT sont des... Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons plans...",
+      "excerpt": "ClassPass, Super Duolingo, Uber One ou encore ChatGPT sont des... Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons plans...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Jujutsu Bit: les codes pour le mois de décembre 2026 - games.gg",
       "link": "https://games.gg/fr/roblox/guides/jujutsu-bit-les-codes-de-d%C3%A9cembre-2026/",
@@ -118,16 +128,6 @@
       "description": "... ChatGPT au gouvernement Trump (Nouvelles technologies)... Cybersécurité: qu'est-ce qu'ARTEX, ce logiciel chinois fondé sur...",
       "excerpt": "... ChatGPT au gouvernement Trump (Nouvelles technologies)... Cybersécurité: qu'est-ce qu'ARTEX, ce logiciel chinois fondé sur...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel - Le Monde Informatique",
-      "link": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
-      "url": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
-      "publishedAt": "2026-12-24T13:37:19.000Z",
-      "date": "2026-12-24T13:37:19.000Z",
-      "description": "... ChatGPT... Elle sert notamment à automatiser certaines vérifications de code ou à générer des notes de version à partir des dernières modifications...",
-      "excerpt": "... ChatGPT... Elle sert notamment à automatiser certaines vérifications de code ou à générer des notes de version à partir des dernières modifications...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
 }
