@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:50:36.743Z",
+  "generatedAt": "2026-12-25T22:18:17.715Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -10,6 +10,116 @@
   "failedSources": [],
   "items": [
     {
+      "title": "Après les frigos des supermarchés, l'agence européenne de cybersécurité prévient - Futura Sciences",
+      "link": "https://www.futura-sciences.com/tech/actualites/cybersecurite-apres-frigos-supermarches-agence-europeenne-cybersecurite-previent-electromenager-pourrait-suivre-k8p9-140440/",
+      "url": "https://www.futura-sciences.com/tech/actualites/cybersecurite-apres-frigos-supermarches-agence-europeenne-cybersecurite-previent-electromenager-pourrait-suivre-k8p9-140440/",
+      "publishedAt": "2026-12-25T20:57:13.000Z",
+      "date": "2026-12-25T20:57:13.000Z",
+      "description": "Alors que Claude surclasse désormais ChatGPT, la fronde contre Anthropic prend de l'ampleur. Et si les prouesses de l'IA nous faisaient oublier la...",
+      "excerpt": "Alors que Claude surclasse désormais ChatGPT, la fronde contre Anthropic prend de l'ampleur. Et si les prouesses de l'IA nous faisaient oublier la...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Corée du Sud, un couple bat son assureur grâce à ChatGPT - Linformatique.org",
+      "link": "https://www.linformatique.org/coree-du-sud-proces-assurance-chatgpt-sans-avocat-4-88-millions/",
+      "url": "https://www.linformatique.org/coree-du-sud-proces-assurance-chatgpt-sans-avocat-4-88-millions/",
+      "publishedAt": "2026-12-25T20:36:16.000Z",
+      "date": "2026-12-25T20:36:16.000Z",
+      "description": "En Corée du Sud, un mari a préparé seul le dossier judiciaire de son épouse avec ChatGPT et obtenu en première instance le remboursement de...",
+      "excerpt": "En Corée du Sud, un mari a préparé seul le dossier judiciaire de son épouse avec ChatGPT et obtenu en première instance le remboursement de...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Grande distribution: la cybersécurité devient un enjeu de continuité commerciale",
+      "link": "https://www.informatiquenews.fr/digitalisation-des-points-de-vente-cybersecurite-315474",
+      "url": "https://www.informatiquenews.fr/digitalisation-des-points-de-vente-cybersecurite-315474",
+      "publishedAt": "2026-12-25T19:30:49.000Z",
+      "date": "2026-12-25T19:30:49.000Z",
+      "description": "Accueil › Tribunes› IA & Automatisation› Grande distribution: la cybersécurité devient un enjeu de…... À lire également. ChatGPT devient une...",
+      "excerpt": "Accueil › Tribunes› IA & Automatisation› Grande distribution: la cybersécurité devient un enjeu de…... À lire également. ChatGPT devient une...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "OpenAI explique comment vos données personnelles influencent les recherches de...",
+      "link": "https://www.lefilia.fr/article/6679004-openai-explique-comment-vos-donnees-personnelles-influencent-les-recherches-de-chatgpt-sur-le-web",
+      "url": "https://www.lefilia.fr/article/6679004-openai-explique-comment-vos-donnees-personnelles-influencent-les-recherches-de-chatgpt-sur-le-web",
+      "publishedAt": "2026-12-25T18:30:49.000Z",
+      "date": "2026-12-25T18:30:49.000Z",
+      "description": "La localisation et la conversation en cours orientent les recherches web de ChatGPT, tout comme les préférences enregistrées si la fonction Memory...",
+      "excerpt": "La localisation et la conversation en cours orientent les recherches web de ChatGPT, tout comme les préférences enregistrées si la fonction Memory...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT génère désormais des effets sonores et de la musique instrumentale avec les...",
+      "link": "https://news.lavx.hu/fr/article/chatgpt-genere-desormais-des-effets-sonores-et-de-la-musique-instrumentale-avec-les-forfaits-payants",
+      "url": "https://news.lavx.hu/fr/article/chatgpt-genere-desormais-des-effets-sonores-et-de-la-musique-instrumentale-avec-les-forfaits-payants",
+      "publishedAt": "2026-12-25T18:07:29.000Z",
+      "date": "2026-12-25T18:07:29.000Z",
+      "description": "ChatGPT génère désormais des effets sonores et de la musique... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
+      "excerpt": "ChatGPT génère désormais des effets sonores et de la musique... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Fin de ChatGPT et Codex sur Mac Intel dès janvier 2027 - Linformatique.org",
+      "link": "https://www.linformatique.org/openai-fin-support-chatgpt-codex-mac-intel-janvier-2027/",
+      "url": "https://www.linformatique.org/openai-fin-support-chatgpt-codex-mac-intel-janvier-2027/",
+      "publishedAt": "2026-12-25T15:36:45.000Z",
+      "date": "2026-12-25T15:36:45.000Z",
+      "description": "OpenAI arrête le support officiel de ChatGPT et de Codex sur les Mac Intel dès le 15 janvier 2027, alignant ses outils sur macOS 27 et les puces...",
+      "excerpt": "OpenAI arrête le support officiel de ChatGPT et de Codex sur les Mac Intel dès le 15 janvier 2027, alignant ses outils sur macOS 27 et les puces...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT crée désormais des effets sonores et de la musique: ce qu'offrent les...",
+      "link": "https://www.notebookcheck.biz/ChatGPT-cree-desormais-des-effets-sonores-et-de-la-musique-ce-qu-offrent-les-abonnements-payants.1488376.0.html",
+      "url": "https://www.notebookcheck.biz/ChatGPT-cree-desormais-des-effets-sonores-et-de-la-musique-ce-qu-offrent-les-abonnements-payants.1488376.0.html",
+      "publishedAt": "2026-12-25T14:01:50.000Z",
+      "date": "2026-12-25T14:01:50.000Z",
+      "description": "ChatGPT crée désormais des effets sonores et de la musique: ce qu... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
+      "excerpt": "ChatGPT crée désormais des effets sonores et de la musique: ce qu... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Grâce à l'assistant Dot de ChatGPT, un internaute affirme avoir récupéré 850 dollars pour un",
+      "link": "https://www.lefilia.fr/article/6677318-grace-a-l-assistant-dot-de-chatgpt-un-internaute-affirme-avoir-recupere-850-dollars-pour-un-vol-annule",
+      "url": "https://www.lefilia.fr/article/6677318-grace-a-l-assistant-dot-de-chatgpt-un-internaute-affirme-avoir-recupere-850-dollars-pour-un-vol-annule",
+      "publishedAt": "2026-12-25T12:10:52.000Z",
+      "date": "2026-12-25T12:10:52.000Z",
+      "description": "Sur Reddit, l'internaute tylerisplayfull affirme avoir récupéré 850 dollars grâce à Dot, assistant de ChatGPT. L'outil a suggéré de relancer la…",
+      "excerpt": "Sur Reddit, l'internaute tylerisplayfull affirme avoir récupéré 850 dollars grâce à Dot, assistant de ChatGPT. L'outil a suggéré de relancer la…",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Quels chatbots peuvent vous signaler à la police - Pasquale Pillitteri",
+      "link": "https://pasqualepillitteri.it/fr/news/46930/quels-chatbots-peuvent-vous-signaler-a-la-police",
+      "url": "https://pasqualepillitteri.it/fr/news/46930/quels-chatbots-peuvent-vous-signaler-a-la-police",
+      "publishedAt": "2026-12-25T09:53:16.000Z",
+      "date": "2026-12-25T09:53:16.000Z",
+      "description": "Cloud et DevOps · Médecine · Smartphones · Tesla · Amazon · IA en local · ChatGPT...",
+      "excerpt": "Cloud et DevOps · Médecine · Smartphones · Tesla · Amazon · IA en local · ChatGPT...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "L'IA de pointe d'il y a 11 mois arrive sur un MacBook, révèle Epoch AI - Pasquale Pillitteri",
+      "link": "https://pasqualepillitteri.it/fr/news/46873/ia-de-pointe-il-y-a-11-mois-arrive-sur-un-macbook-epoch-ai",
+      "url": "https://pasqualepillitteri.it/fr/news/46873/ia-de-pointe-il-y-a-11-mois-arrive-sur-un-macbook-epoch-ai",
+      "publishedAt": "2026-12-25T09:37:15.000Z",
+      "date": "2026-12-25T09:37:15.000Z",
+      "description": "Cloud et DevOps · Médecine · Smartphones · Tesla · Amazon · IA en local · ChatGPT... GPT-5...",
+      "excerpt": "Cloud et DevOps · Médecine · Smartphones · Tesla · Amazon · IA en local · ChatGPT... GPT-5...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "OpenAI semble préparer un mot d'activation « Hey ChatGPT » pour les Samsung Galaxy... - Le Fil IA",
+      "link": "https://www.lefilia.fr/article/6674982-openai-semble-preparer-un-mot-d-activation-hey-chatgpt-pour-les-samsung-galaxy-d-apres-son-code",
+      "url": "https://www.lefilia.fr/article/6674982-openai-semble-preparer-un-mot-d-activation-hey-chatgpt-pour-les-samsung-galaxy-d-apres-son-code",
+      "publishedAt": "2026-12-25T07:47:02.000Z",
+      "date": "2026-12-25T07:47:02.000Z",
+      "description": "Les possesseurs de Samsung Galaxy pourraient appeler ChatGPT à la voix dès le premier ou deuxième trimestre 2027... Cybersécurité IASouveraineté IATous...",
+      "excerpt": "Les possesseurs de Samsung Galaxy pourraient appeler ChatGPT à la voix dès le premier ou deuxième trimestre 2027... Cybersécurité IASouveraineté IATous...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
       "title": "Avec Revolut Metal, vos abonnements favoris sont inclus à l'année - BFM",
       "link": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/avec-revolut-metal-vos-abonnements-favoris-sont-inclus-a-l-annee_AB-202612250011.html",
       "url": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/avec-revolut-metal-vos-abonnements-favoris-sont-inclus-a-l-annee_AB-202612250011.html",
@@ -17,116 +127,6 @@
       "date": "2026-12-25T07:30:26.000Z",
       "description": "ClassPass, Super Duolingo, Uber One ou encore ChatGPT sont des... Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons plans...",
       "excerpt": "ClassPass, Super Duolingo, Uber One ou encore ChatGPT sont des... Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons plans...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Jujutsu Bit: les codes pour le mois de décembre 2026 - games.gg",
-      "link": "https://games.gg/fr/roblox/guides/jujutsu-bit-les-codes-de-d%C3%A9cembre-2026/",
-      "url": "https://games.gg/fr/roblox/guides/jujutsu-bit-les-codes-de-d%C3%A9cembre-2026/",
-      "publishedAt": "2026-12-24T23:02:21.000Z",
-      "date": "2026-12-24T23:02:21.000Z",
-      "description": "Il rapporte autant de Rerolls que UPDATE, mais davantage de Legacy Points et de Fingers.... Nos guides vous répondent dans ChatGPT, avec des tests,...",
-      "excerpt": "Il rapporte autant de Rerolls que UPDATE, mais davantage de Legacy Points et de Fingers.... Nos guides vous répondent dans ChatGPT, avec des tests,...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "ChatGPT Financial Services reçoit GPT-6.3 Astra: ce qui a changé - OrcaRouter",
-      "link": "https://www.orcarouter.ai/fr/blog/gpt-6-3-astra-financial-services",
-      "url": "https://www.orcarouter.ai/fr/blog/gpt-6-3-astra-financial-services",
-      "publishedAt": "2026-12-24T19:23:23.000Z",
-      "date": "2026-12-24T19:23:23.000Z",
-      "description": "ChatGPT for Financial Services d'OpenAI fonctionne désormais sur GPT-6.3 Astra, avec un nouvel index de recherche et des Company Screeners.",
-      "excerpt": "ChatGPT for Financial Services d'OpenAI fonctionne désormais sur GPT-6.3 Astra, avec un nouvel index de recherche et des Company Screeners.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "6 outils IA pour agent immobilier (Gamma, Claude, connecteurs ChatGPT ): partie 2/2",
-      "link": "https://www.youtube.com/watch?v=3seqg5o58wM",
-      "url": "https://www.youtube.com/watch?v=3seqg5o58wM",
-      "publishedAt": "2026-12-24T17:43:48.000Z",
-      "date": "2026-12-24T17:43:48.000Z",
-      "description": "... ChatGPT pour t'entraîner aux objections, les connecteurs Figaro... Announcement | Donald Trump Speech LIVE. Times Now•127K views · 2:19. Go to...",
-      "excerpt": "... ChatGPT pour t'entraîner aux objections, les connecteurs Figaro... Announcement | Donald Trump Speech LIVE. Times Now•127K views · 2:19. Go to...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "L'application de tâches Things s'ouvre à ChatGPT et Claude grâce au protocole MCP, en...",
-      "link": "https://www.lefilia.fr/article/6674039-l-application-de-taches-things-s-ouvre-a-chatgpt-et-claude-grace-au-protocole-mcp-en-beta-publique",
-      "url": "https://www.lefilia.fr/article/6674039-l-application-de-taches-things-s-ouvre-a-chatgpt-et-claude-grace-au-protocole-mcp-en-beta-publique",
-      "publishedAt": "2026-12-24T17:35:48.000Z",
-      "date": "2026-12-24T17:35:48.000Z",
-      "description": "Things, l'application de tâches de Cultured Code, s'ouvre à ChatGPT... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil IA...",
-      "excerpt": "Things, l'application de tâches de Cultured Code, s'ouvre à ChatGPT... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil IA...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Rick Heitzmann privilégie la cybersécurité pour 2027 - Brief IA",
-      "link": "https://www.briefia.fr/article/rick-heitzmann-privilegie-la-cybersecurite-pour-2027",
-      "url": "https://www.briefia.fr/article/rick-heitzmann-privilegie-la-cybersecurite-pour-2027",
-      "publishedAt": "2026-12-24T17:14:12.000Z",
-      "date": "2026-12-24T17:14:12.000Z",
-      "description": "Rick Heitzmann fait de la cybersécurité sa priorité pour 2027. Global X Cybersecurity affiche un rendement supérieur à 100 % depuis le début de...",
-      "excerpt": "Rick Heitzmann fait de la cybersécurité sa priorité pour 2027. Global X Cybersecurity affiche un rendement supérieur à 100 % depuis le début de...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Samsung Galaxy: ce que révèle le code de l'app ChatGPT sur l'arrivée d'un mot d'activation",
-      "link": "https://www.zdnet.fr/actualites/samsung-galaxy-ce-que-revele-le-code-de-lapp-chatgpt-sur-larrivee-dun-mot-dactivation-hey-chatgpt-510953.htm",
-      "url": "https://www.zdnet.fr/actualites/samsung-galaxy-ce-que-revele-le-code-de-lapp-chatgpt-sur-larrivee-dun-mot-dactivation-hey-chatgpt-510953.htm",
-      "publishedAt": "2026-12-24T17:01:44.000Z",
-      "date": "2026-12-24T17:01:44.000Z",
-      "description": "Un nouveau mot d'activation « Hey ChatGPT » pourrait faire son apparition sur les smartphones Samsung Galaxy. Des chaînes de code APK laissent...",
-      "excerpt": "Un nouveau mot d'activation « Hey ChatGPT » pourrait faire son apparition sur les smartphones Samsung Galaxy. Des chaînes de code APK laissent...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "OpenAI met fin à la prise en charge des Mac Intel pour ChatGPT et Codex le 15 janvier 2027",
-      "link": "https://news.lavx.hu/fr/article/openai-met-fin-a-la-prise-en-charge-des-mac-intel-pour-chatgpt-et-codex-le-15-janvier-2027",
-      "url": "https://news.lavx.hu/fr/article/openai-met-fin-a-la-prise-en-charge-des-mac-intel-pour-chatgpt-et-codex-le-15-janvier-2027",
-      "publishedAt": "2026-12-24T16:58:59.000Z",
-      "date": "2026-12-24T16:58:59.000Z",
-      "description": "OpenAI cessera de prendre en charge ChatGPT et Codex sur les Mac équipés de processeurs Intel le 15 janvier 2027... Cybersécurité Vulnérabilités...",
-      "excerpt": "OpenAI cessera de prendre en charge ChatGPT et Codex sur les Mac équipés de processeurs Intel le 15 janvier 2027... Cybersécurité Vulnérabilités...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "L'iPhone Duo 2 sera doté d'un bloc photo inspiré de celui de l'iPhone 18 Pro et de Face ID...",
-      "link": "https://mobidevices.com/fr/iphone-duo-2-update-design",
-      "url": "https://mobidevices.com/fr/iphone-duo-2-update-design",
-      "publishedAt": "2026-12-24T16:55:38.000Z",
-      "date": "2026-12-24T16:55:38.000Z",
-      "description": "... ChatGPT et de Claude achètent des refuges à 20 millions de dollars en prévision d'une apocalypse de l'IALe design des iPhone 18 et iPhone 18e...",
-      "excerpt": "... ChatGPT et de Claude achètent des refuges à 20 millions de dollars en prévision d'une apocalypse de l'IALe design des iPhone 18 et iPhone 18e...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Grafana CVE -2026-142621, comment corriger la faille critique - Meteora Web",
-      "link": "https://meteoraweb.com/fr/news/grafana-cve-2026-142621-faille-critique-sql-expressions-viewer",
-      "url": "https://meteoraweb.com/fr/news/grafana-cve-2026-142621-faille-critique-sql-expressions-viewer",
-      "publishedAt": "2026-12-24T15:28:47.000Z",
-      "date": "2026-12-24T15:28:47.000Z",
-      "description": "Grafana CVE -2026-142621, CVSS 9.2. Mets à jour vers 12.4.18, 13.4... ChatGPT et Codex sur Mac Intel, fin du support officiel le 15 janvier 2027.",
-      "excerpt": "Grafana CVE -2026-142621, CVSS 9.2. Mets à jour vers 12.4.18, 13.4... ChatGPT et Codex sur Mac Intel, fin du support officiel le 15 janvier 2027.",
-      "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
-    },
-    {
-      "title": "Les attaquants aussi peinent à contrôler leurs agents d'IA, une faiblesse exploitable",
-      "link": "https://itsocial.fr/cybersecurite/cybersecurite-articles/les-attaquants-aussi-peinent-a-controler-leurs-agents-dia-une-faiblesse-que-les-equipes-de-defense-peuvent-exploiter/",
-      "url": "https://itsocial.fr/cybersecurite/cybersecurite-articles/les-attaquants-aussi-peinent-a-controler-leurs-agents-dia-une-faiblesse-que-les-equipes-de-defense-peuvent-exploiter/",
-      "publishedAt": "2026-12-24T14:07:06.000Z",
-      "date": "2026-12-24T14:07:06.000Z",
-      "description": "Cybersécurité Cybersécurité - Actualités Les attaquants aussi peinent à... GPT-Live-1.2 donne la vue à ChatGPT, une étape vers l'action dans...",
-      "excerpt": "Cybersécurité Cybersécurité - Actualités Les attaquants aussi peinent à... GPT-Live-1.2 donne la vue à ChatGPT, une étape vers l'action dans...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "\"Les modèles IA sont désormais plus intelligents que les humains\": l'appel du patron de...",
-      "link": "https://www.tf1info.fr/high-tech/les-modeles-ia-sont-desormais-plus-intelligents-que-les-humains-l-appel-du-patron-de-chatgpt-au-gouvernement-trump-2484585.html",
-      "url": "https://www.tf1info.fr/high-tech/les-modeles-ia-sont-desormais-plus-intelligents-que-les-humains-l-appel-du-patron-de-chatgpt-au-gouvernement-trump-2484585.html",
-      "publishedAt": "2026-12-24T13:45:45.000Z",
-      "date": "2026-12-24T13:45:45.000Z",
-      "description": "... ChatGPT au gouvernement Trump (Nouvelles technologies)... Cybersécurité: qu'est-ce qu'ARTEX, ce logiciel chinois fondé sur...",
-      "excerpt": "... ChatGPT au gouvernement Trump (Nouvelles technologies)... Cybersécurité: qu'est-ce qu'ARTEX, ce logiciel chinois fondé sur...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
