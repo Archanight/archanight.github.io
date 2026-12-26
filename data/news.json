@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:52:07.710Z",
+  "generatedAt": "2026-12-26T12:07:37.226Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,36 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "OpenAI lance ChatGPT Plus gratuit pour les chercheurs, les critères - Pasquale Pillitteri",
+      "link": "https://pasqualepillitteri.it/fr/news/47580/openai-lance-chatgpt-plus-gratuit-pour-les-chercheurs",
+      "url": "https://pasqualepillitteri.it/fr/news/47580/openai-lance-chatgpt-plus-gratuit-pour-les-chercheurs",
+      "publishedAt": "2026-12-26T10:16:59.000Z",
+      "date": "2026-12-26T10:16:59.000Z",
+      "description": "OpenAI offre trois abonnements ChatGPT Plus, jusqu'à douze mois, aux chercheurs éligibles: 50 000 nouvelles attributions pour les premiers...",
+      "excerpt": "OpenAI offre trois abonnements ChatGPT Plus, jusqu'à douze mois, aux chercheurs éligibles: 50 000 nouvelles attributions pour les premiers...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "ChatGPT: créez une ambiance sonore pour vos vidéos - YouTube",
+      "link": "https://www.youtube.com/shorts/4HlbdJOato8",
+      "url": "https://www.youtube.com/shorts/4HlbdJOato8",
+      "publishedAt": "2026-12-26T07:40:08.000Z",
+      "date": "2026-12-26T07:40:08.000Z",
+      "description": "... chatgpt - release-notes https://help.openai.com/en/articles/20001764-generating-sound-in- chatgpt -and-codex Abonnez-vous à IA Côté Business: l'IA...",
+      "excerpt": "... chatgpt - release-notes https://help.openai.com/en/articles/20001764-generating-sound-in- chatgpt -and-codex Abonnez-vous à IA Côté Business: l'IA...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Revolut Metal regroupe 20 abonnements partenaires à l'année - Dosya Haber",
+      "link": "https://dosyahaber.com/post/revolut-metal-regroupe-20-abonnements-partenaires-a-l-annee-17537384625081",
+      "url": "https://dosyahaber.com/post/revolut-metal-regroupe-20-abonnements-partenaires-a-l-annee-17537384625081",
+      "publishedAt": "2026-12-26T02:34:19.000Z",
+      "date": "2026-12-26T02:34:19.000Z",
+      "description": "... Cybersécurité Logistique & Supply ChainMobilité & Voiture Électrique... Parmi les services compris figurent notamment ChatGPT, WeWork, MasterClass,...",
+      "excerpt": "... Cybersécurité Logistique & Supply ChainMobilité & Voiture Électrique... Parmi les services compris figurent notamment ChatGPT, WeWork, MasterClass,...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Après les frigos des supermarchés, l'agence européenne de cybersécurité prévient - Futura Sciences",
       "link": "https://www.futura-sciences.com/tech/actualites/cybersecurite-apres-frigos-supermarches-agence-europeenne-cybersecurite-previent-electromenager-pourrait-suivre-k8p9-140440/",
@@ -38,6 +68,16 @@
       "description": "Accueil › Tribunes› IA & Automatisation› Grande distribution: la cybersécurité devient un enjeu de…... À lire également. ChatGPT devient une...",
       "excerpt": "Accueil › Tribunes› IA & Automatisation› Grande distribution: la cybersécurité devient un enjeu de…... À lire également. ChatGPT devient une...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT creates sound effects, we tested it on 3 silent videos #AI #tech #shorts - YouTube",
+      "link": "https://www.youtube.com/shorts/G0MbZSKKwh8",
+      "url": "https://www.youtube.com/shorts/G0MbZSKKwh8",
+      "publishedAt": "2026-12-25T19:22:51.000Z",
+      "date": "2026-12-25T19:22:51.000Z",
+      "description": "... notes de version de ChatGPT (23/12/2026), aide OpenAI « Generating sound... Sources: ChatGPT release notes (December 23, 2026), OpenAI help...",
+      "excerpt": "... notes de version de ChatGPT (23/12/2026), aide OpenAI « Generating sound... Sources: ChatGPT release notes (December 23, 2026), OpenAI help...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     },
     {
       "title": "OpenAI explique comment vos données personnelles influencent les recherches de...",
@@ -88,46 +128,6 @@
       "description": "ChatGPT crée désormais des effets sonores et de la musique: ce qu... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
       "excerpt": "ChatGPT crée désormais des effets sonores et de la musique: ce qu... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Grâce à l'assistant Dot de ChatGPT, un internaute affirme avoir récupéré 850 dollars pour un",
-      "link": "https://www.lefilia.fr/article/6677318-grace-a-l-assistant-dot-de-chatgpt-un-internaute-affirme-avoir-recupere-850-dollars-pour-un-vol-annule",
-      "url": "https://www.lefilia.fr/article/6677318-grace-a-l-assistant-dot-de-chatgpt-un-internaute-affirme-avoir-recupere-850-dollars-pour-un-vol-annule",
-      "publishedAt": "2026-12-25T12:10:52.000Z",
-      "date": "2026-12-25T12:10:52.000Z",
-      "description": "Sur Reddit, l'internaute tylerisplayfull affirme avoir récupéré 850 dollars grâce à Dot, assistant de ChatGPT. L'outil a suggéré de relancer la…",
-      "excerpt": "Sur Reddit, l'internaute tylerisplayfull affirme avoir récupéré 850 dollars grâce à Dot, assistant de ChatGPT. L'outil a suggéré de relancer la…",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Quels chatbots peuvent vous signaler à la police - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/46930/quels-chatbots-peuvent-vous-signaler-a-la-police",
-      "url": "https://pasqualepillitteri.it/fr/news/46930/quels-chatbots-peuvent-vous-signaler-a-la-police",
-      "publishedAt": "2026-12-25T09:53:16.000Z",
-      "date": "2026-12-25T09:53:16.000Z",
-      "description": "Cloud et DevOps · Médecine · Smartphones · Tesla · Amazon · IA en local · ChatGPT...",
-      "excerpt": "Cloud et DevOps · Médecine · Smartphones · Tesla · Amazon · IA en local · ChatGPT...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "L'IA de pointe d'il y a 11 mois arrive sur un MacBook, révèle Epoch AI - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/46873/ia-de-pointe-il-y-a-11-mois-arrive-sur-un-macbook-epoch-ai",
-      "url": "https://pasqualepillitteri.it/fr/news/46873/ia-de-pointe-il-y-a-11-mois-arrive-sur-un-macbook-epoch-ai",
-      "publishedAt": "2026-12-25T09:37:15.000Z",
-      "date": "2026-12-25T09:37:15.000Z",
-      "description": "Cloud et DevOps · Médecine · Smartphones · Tesla · Amazon · IA en local · ChatGPT... GPT-5...",
-      "excerpt": "Cloud et DevOps · Médecine · Smartphones · Tesla · Amazon · IA en local · ChatGPT... GPT-5...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI semble préparer un mot d'activation « Hey ChatGPT » pour les Samsung Galaxy... - Le Fil IA",
-      "link": "https://www.lefilia.fr/article/6674982-openai-semble-preparer-un-mot-d-activation-hey-chatgpt-pour-les-samsung-galaxy-d-apres-son-code",
-      "url": "https://www.lefilia.fr/article/6674982-openai-semble-preparer-un-mot-d-activation-hey-chatgpt-pour-les-samsung-galaxy-d-apres-son-code",
-      "publishedAt": "2026-12-25T07:47:02.000Z",
-      "date": "2026-12-25T07:47:02.000Z",
-      "description": "Les possesseurs de Samsung Galaxy pourraient appeler ChatGPT à la voix dès le premier ou deuxième trimestre 2027... Cybersécurité IASouveraineté IATous...",
-      "excerpt": "Les possesseurs de Samsung Galaxy pourraient appeler ChatGPT à la voix dès le premier ou deuxième trimestre 2027... Cybersécurité IASouveraineté IATous...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
 }
