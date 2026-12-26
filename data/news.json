@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:18:17.715Z",
+  "generatedAt": "2026-12-26T03:52:07.710Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -47,6 +47,16 @@
       "date": "2026-12-25T18:30:49.000Z",
       "description": "La localisation et la conversation en cours orientent les recherches web de ChatGPT, tout comme les préférences enregistrées si la fonction Memory...",
       "excerpt": "La localisation et la conversation en cours orientent les recherches web de ChatGPT, tout comme les préférences enregistrées si la fonction Memory...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Coinbase confirme l'exploitation d'une faille liée aux dépôts alors qu'un analyste signale 80...",
+      "link": "https://news.lavx.hu/fr/article/coinbase-confirme-l-exploitation-d-une-faille-liee-aux-depots-alors-qu-un-analyste-signale-80-millions-de-dollars-de-retraits",
+      "url": "https://news.lavx.hu/fr/article/coinbase-confirme-l-exploitation-d-une-faille-liee-aux-depots-alors-qu-un-analyste-signale-80-millions-de-dollars-de-retraits",
+      "publishedAt": "2026-12-25T18:12:06.000Z",
+      "date": "2026-12-25T18:12:06.000Z",
+      "description": "Cybersécurité 25 décembre 2026 à 15:31 1 min de lecture. Coinbase confirme l... ChatGPT génère désormais des effets sonores et de la musique...",
+      "excerpt": "Cybersécurité 25 décembre 2026 à 15:31 1 min de lecture. Coinbase confirme l... ChatGPT génère désormais des effets sonores et de la musique...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
@@ -117,16 +127,6 @@
       "date": "2026-12-25T07:47:02.000Z",
       "description": "Les possesseurs de Samsung Galaxy pourraient appeler ChatGPT à la voix dès le premier ou deuxième trimestre 2027... Cybersécurité IASouveraineté IATous...",
       "excerpt": "Les possesseurs de Samsung Galaxy pourraient appeler ChatGPT à la voix dès le premier ou deuxième trimestre 2027... Cybersécurité IASouveraineté IATous...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Avec Revolut Metal, vos abonnements favoris sont inclus à l'année - BFM",
-      "link": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/avec-revolut-metal-vos-abonnements-favoris-sont-inclus-a-l-annee_AB-202612250011.html",
-      "url": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/avec-revolut-metal-vos-abonnements-favoris-sont-inclus-a-l-annee_AB-202612250011.html",
-      "publishedAt": "2026-12-25T07:30:26.000Z",
-      "date": "2026-12-25T07:30:26.000Z",
-      "description": "ClassPass, Super Duolingo, Uber One ou encore ChatGPT sont des... Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons plans...",
-      "excerpt": "ClassPass, Super Duolingo, Uber One ou encore ChatGPT sont des... Cybersécurité · Innovation · Gaming · Produits · Tests · Guides d'achat · Bons plans...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
