@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:07:37.226Z",
+  "generatedAt": "2026-12-26T21:13:28.972Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -10,6 +10,56 @@
   "failedSources": [],
   "items": [
     {
+      "title": "Update: l'un des plus grands talents d'Anderlecht en passe de s'inscrire dans la durée chez...",
+      "link": "https://www.walfoot.be/news/2026-12-26/update-lun-des-plus-grands-talents-danderlecht-en-passe-de-sinscrire-dans-la-duree-chez-les-mauves",
+      "url": "https://www.walfoot.be/news/2026-12-26/update-lun-des-plus-grands-talents-danderlecht-en-passe-de-sinscrire-dans-la-duree-chez-les-mauves",
+      "publishedAt": "2026-12-26T16:06:02.000Z",
+      "date": "2026-12-26T16:06:02.000Z",
+      "description": "ChatGPT pour battre le record de Romelu Lukaku · Fenerbahce 15:00. ▽ Ad by Refinery89. \"Il fallait être avec certains agents\": Kevin Mirallas...",
+      "excerpt": "ChatGPT pour battre le record de Romelu Lukaku · Fenerbahce 15:00. ▽ Ad by Refinery89. \"Il fallait être avec certains agents\": Kevin Mirallas...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "ChatGPT et Codex refusent de composer de la musique sous forme de code Python, de...",
+      "link": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/",
+      "publishedAt": "2026-12-26T14:29:46.000Z",
+      "date": "2026-12-26T14:29:46.000Z",
+      "description": "Les utilisateurs de Codex et de ChatGPT expriment leur colère après à une récente mise à jour d'OpenAI qui interdit aux modèles de composer de la...",
+      "excerpt": "Les utilisateurs de Codex et de ChatGPT expriment leur colère après à une récente mise à jour d'OpenAI qui interdit aux modèles de composer de la...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Un attaquant s'inspire de... ChatGPT pour battre le record de Romelu Lukaku - Walfoot.be",
+      "link": "https://www.walfoot.be/news/2026-12-26/un-attaquant-sinspire-de-chatgpt-pour-battre-le-record-de-romelu-lukaku",
+      "url": "https://www.walfoot.be/news/2026-12-26/un-attaquant-sinspire-de-chatgpt-pour-battre-le-record-de-romelu-lukaku",
+      "publishedAt": "2026-12-26T14:04:29.000Z",
+      "date": "2026-12-26T14:04:29.000Z",
+      "description": "Thierno Barry a trouvé un outil étonnant pour réaliser ses ambitions à Everton. L'attaquant français utilise ChatGPT pour se fixer des objectifs...",
+      "excerpt": "Thierno Barry a trouvé un outil étonnant pour réaliser ses ambitions à Everton. L'attaquant français utilise ChatGPT pour se fixer des objectifs...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Cet attaquant français utilise ChatGPT pour ses objectifs - Orange Sport",
+      "link": "https://sports.orange.fr/football/angleterre/everton/article/cet-attaquant-francais-utilise-chatgpt-pour-ses-objectifs-exclu-CNT000002ujd1G.html",
+      "url": "https://sports.orange.fr/football/angleterre/everton/article/cet-attaquant-francais-utilise-chatgpt-pour-ses-objectifs-exclu-CNT000002ujd1G.html",
+      "publishedAt": "2026-12-26T13:22:47.000Z",
+      "date": "2026-12-26T13:22:47.000Z",
+      "description": "Cybersécurité et Télésurveillance; Tech et Accessoires. Pass Voyage: Go... « J'aime bien interroger ChatGPT pour rigoler durant la saison afin de me...",
+      "excerpt": "Cybersécurité et Télésurveillance; Tech et Accessoires. Pass Voyage: Go... « J'aime bien interroger ChatGPT pour rigoler durant la saison afin de me...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Bousculé par ChatGPT, Google voit dans l'IA à la fois une chance et une menace - Le Fil IA",
+      "link": "https://www.lefilia.fr/article/6681736-bouscule-par-chatgpt-google-voit-dans-l-ia-a-la-fois-une-chance-et-une-menace",
+      "url": "https://www.lefilia.fr/article/6681736-bouscule-par-chatgpt-google-voit-dans-l-ia-a-la-fois-une-chance-et-une-menace",
+      "publishedAt": "2026-12-26T12:10:55.000Z",
+      "date": "2026-12-26T12:10:55.000Z",
+      "description": "Face à ChatGPT, Google dépense massivement dans l'IA, au risque de... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil IA...",
+      "excerpt": "Face à ChatGPT, Google dépense massivement dans l'IA, au risque de... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil IA...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
       "title": "OpenAI lance ChatGPT Plus gratuit pour les chercheurs, les critères - Pasquale Pillitteri",
       "link": "https://pasqualepillitteri.it/fr/news/47580/openai-lance-chatgpt-plus-gratuit-pour-les-chercheurs",
       "url": "https://pasqualepillitteri.it/fr/news/47580/openai-lance-chatgpt-plus-gratuit-pour-les-chercheurs",
@@ -18,6 +68,26 @@
       "description": "OpenAI offre trois abonnements ChatGPT Plus, jusqu'à douze mois, aux chercheurs éligibles: 50 000 nouvelles attributions pour les premiers...",
       "excerpt": "OpenAI offre trois abonnements ChatGPT Plus, jusqu'à douze mois, aux chercheurs éligibles: 50 000 nouvelles attributions pour les premiers...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Récap suisse 26.12: Interdiscount subit une attaque informatique - DCOD",
+      "link": "https://dcod.ch/2026/12/26/recap-suisse-26-decembre-2026/",
+      "url": "https://dcod.ch/2026/12/26/recap-suisse-26-decembre-2026/",
+      "publishedAt": "2026-12-26T09:35:45.000Z",
+      "date": "2026-12-26T09:35:45.000Z",
+      "description": "Le groupe suisse de recrutement dit avoir été informé d'un incident potentiel de cybersécurité... ChatGPT et d'autres outils. Le gouvernement...",
+      "excerpt": "Le groupe suisse de recrutement dit avoir été informé d'un incident potentiel de cybersécurité... ChatGPT et d'autres outils. Le gouvernement...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "L'éclipse de 2026 fait chuter le trafic internet jusqu'à 47% - DCOD",
+      "link": "https://dcod.ch/2026/12/26/cloudflare-trafic-internet-eclipse-bots/",
+      "url": "https://dcod.ch/2026/12/26/cloudflare-trafic-internet-eclipse-bots/",
+      "publishedAt": "2026-12-26T09:35:43.000Z",
+      "date": "2026-12-26T09:35:43.000Z",
+      "description": "Chez les agents IA, Claude d'Anthropic a dépassé ChatGPT en... Veille stratégique Cybersécurité, IA & Tech. Produite par Marc Barbezat...",
+      "excerpt": "Chez les agents IA, Claude d'Anthropic a dépassé ChatGPT en... Veille stratégique Cybersécurité, IA & Tech. Produite par Marc Barbezat...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
       "title": "ChatGPT: créez une ambiance sonore pour vos vidéos - YouTube",
@@ -58,76 +128,6 @@
       "description": "En Corée du Sud, un mari a préparé seul le dossier judiciaire de son épouse avec ChatGPT et obtenu en première instance le remboursement de...",
       "excerpt": "En Corée du Sud, un mari a préparé seul le dossier judiciaire de son épouse avec ChatGPT et obtenu en première instance le remboursement de...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Grande distribution: la cybersécurité devient un enjeu de continuité commerciale",
-      "link": "https://www.informatiquenews.fr/digitalisation-des-points-de-vente-cybersecurite-315474",
-      "url": "https://www.informatiquenews.fr/digitalisation-des-points-de-vente-cybersecurite-315474",
-      "publishedAt": "2026-12-25T19:30:49.000Z",
-      "date": "2026-12-25T19:30:49.000Z",
-      "description": "Accueil › Tribunes› IA & Automatisation› Grande distribution: la cybersécurité devient un enjeu de…... À lire également. ChatGPT devient une...",
-      "excerpt": "Accueil › Tribunes› IA & Automatisation› Grande distribution: la cybersécurité devient un enjeu de…... À lire également. ChatGPT devient une...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT creates sound effects, we tested it on 3 silent videos #AI #tech #shorts - YouTube",
-      "link": "https://www.youtube.com/shorts/G0MbZSKKwh8",
-      "url": "https://www.youtube.com/shorts/G0MbZSKKwh8",
-      "publishedAt": "2026-12-25T19:22:51.000Z",
-      "date": "2026-12-25T19:22:51.000Z",
-      "description": "... notes de version de ChatGPT (23/12/2026), aide OpenAI « Generating sound... Sources: ChatGPT release notes (December 23, 2026), OpenAI help...",
-      "excerpt": "... notes de version de ChatGPT (23/12/2026), aide OpenAI « Generating sound... Sources: ChatGPT release notes (December 23, 2026), OpenAI help...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "OpenAI explique comment vos données personnelles influencent les recherches de...",
-      "link": "https://www.lefilia.fr/article/6679004-openai-explique-comment-vos-donnees-personnelles-influencent-les-recherches-de-chatgpt-sur-le-web",
-      "url": "https://www.lefilia.fr/article/6679004-openai-explique-comment-vos-donnees-personnelles-influencent-les-recherches-de-chatgpt-sur-le-web",
-      "publishedAt": "2026-12-25T18:30:49.000Z",
-      "date": "2026-12-25T18:30:49.000Z",
-      "description": "La localisation et la conversation en cours orientent les recherches web de ChatGPT, tout comme les préférences enregistrées si la fonction Memory...",
-      "excerpt": "La localisation et la conversation en cours orientent les recherches web de ChatGPT, tout comme les préférences enregistrées si la fonction Memory...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Coinbase confirme l'exploitation d'une faille liée aux dépôts alors qu'un analyste signale 80...",
-      "link": "https://news.lavx.hu/fr/article/coinbase-confirme-l-exploitation-d-une-faille-liee-aux-depots-alors-qu-un-analyste-signale-80-millions-de-dollars-de-retraits",
-      "url": "https://news.lavx.hu/fr/article/coinbase-confirme-l-exploitation-d-une-faille-liee-aux-depots-alors-qu-un-analyste-signale-80-millions-de-dollars-de-retraits",
-      "publishedAt": "2026-12-25T18:12:06.000Z",
-      "date": "2026-12-25T18:12:06.000Z",
-      "description": "Cybersécurité 25 décembre 2026 à 15:31 1 min de lecture. Coinbase confirme l... ChatGPT génère désormais des effets sonores et de la musique...",
-      "excerpt": "Cybersécurité 25 décembre 2026 à 15:31 1 min de lecture. Coinbase confirme l... ChatGPT génère désormais des effets sonores et de la musique...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT génère désormais des effets sonores et de la musique instrumentale avec les...",
-      "link": "https://news.lavx.hu/fr/article/chatgpt-genere-desormais-des-effets-sonores-et-de-la-musique-instrumentale-avec-les-forfaits-payants",
-      "url": "https://news.lavx.hu/fr/article/chatgpt-genere-desormais-des-effets-sonores-et-de-la-musique-instrumentale-avec-les-forfaits-payants",
-      "publishedAt": "2026-12-25T18:07:29.000Z",
-      "date": "2026-12-25T18:07:29.000Z",
-      "description": "ChatGPT génère désormais des effets sonores et de la musique... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
-      "excerpt": "ChatGPT génère désormais des effets sonores et de la musique... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Fin de ChatGPT et Codex sur Mac Intel dès janvier 2027 - Linformatique.org",
-      "link": "https://www.linformatique.org/openai-fin-support-chatgpt-codex-mac-intel-janvier-2027/",
-      "url": "https://www.linformatique.org/openai-fin-support-chatgpt-codex-mac-intel-janvier-2027/",
-      "publishedAt": "2026-12-25T15:36:45.000Z",
-      "date": "2026-12-25T15:36:45.000Z",
-      "description": "OpenAI arrête le support officiel de ChatGPT et de Codex sur les Mac Intel dès le 15 janvier 2027, alignant ses outils sur macOS 27 et les puces...",
-      "excerpt": "OpenAI arrête le support officiel de ChatGPT et de Codex sur les Mac Intel dès le 15 janvier 2027, alignant ses outils sur macOS 27 et les puces...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT crée désormais des effets sonores et de la musique: ce qu'offrent les...",
-      "link": "https://www.notebookcheck.biz/ChatGPT-cree-desormais-des-effets-sonores-et-de-la-musique-ce-qu-offrent-les-abonnements-payants.1488376.0.html",
-      "url": "https://www.notebookcheck.biz/ChatGPT-cree-desormais-des-effets-sonores-et-de-la-musique-ce-qu-offrent-les-abonnements-payants.1488376.0.html",
-      "publishedAt": "2026-12-25T14:01:50.000Z",
-      "date": "2026-12-25T14:01:50.000Z",
-      "description": "ChatGPT crée désormais des effets sonores et de la musique: ce qu... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
-      "excerpt": "ChatGPT crée désormais des effets sonores et de la musique: ce qu... OpenAI a annoncé cette fonctionnalité dans ses notes de version le 23...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
 }
