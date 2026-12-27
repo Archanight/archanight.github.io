@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T03:29:34.924Z",
+  "generatedAt": "2026-12-27T12:22:21.132Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,46 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Des pirates nord-coréens ont utilisé ChatGPT, Gemini, Claude et Grok pour piéger plus de 1...",
+      "link": "https://www.clubic.com/actualite-645832-pirates-nord-coreens-chatgpt-gemini-claude-grok-facestealer.html",
+      "url": "https://www.clubic.com/actualite-645832-pirates-nord-coreens-chatgpt-gemini-claude-grok-facestealer.html",
+      "publishedAt": "2026-12-27T10:06:37.000Z",
+      "date": "2026-12-27T10:06:37.000Z",
+      "description": "... ChatGPT, Gemini, Claude et Grok pour piéger plus de 1 400 victimes. ParMélina LoupiaJournaliste rédactrice, spécialiste tech et cybersécurité.",
+      "excerpt": "... ChatGPT, Gemini, Claude et Grok pour piéger plus de 1 400 victimes. ParMélina LoupiaJournaliste rédactrice, spécialiste tech et cybersécurité.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Les bots génèrent environ 3 requêtes web sur 5 selon Cloudflare - DCOD",
+      "link": "https://dcod.ch/2026/12/27/bots-trafic-internet-cloudflare/",
+      "url": "https://dcod.ch/2026/12/27/bots-trafic-internet-cloudflare/",
+      "publishedAt": "2026-12-27T08:02:57.000Z",
+      "date": "2026-12-27T08:02:57.000Z",
+      "description": "Anthropic a dépassé ChatGPT en septembre 2026 sur le terrain des... Veille stratégique Cybersécurité, IA & Tech. Produite par Marc Barbezat...",
+      "excerpt": "Anthropic a dépassé ChatGPT en septembre 2026 sur le terrain des... Veille stratégique Cybersécurité, IA & Tech. Produite par Marc Barbezat...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Cyberattaque présumée: le géant mondial des plateformes éducatives Blackboard mis hors ligne",
+      "link": "https://frenchbreaches.com/blog/blackboard-cyberattaque-plateforme-educative-universites-hors-service",
+      "url": "https://frenchbreaches.com/blog/blackboard-cyberattaque-plateforme-educative-universites-hors-service",
+      "publishedAt": "2026-12-27T01:29:20.000Z",
+      "date": "2026-12-27T01:29:20.000Z",
+      "description": "... cybersécurité. Utilisé par des établissements d'enseignement supérieur dans de nombreux pays, dont la France, Blackboard permet notamment d...",
+      "excerpt": "... cybersécurité. Utilisé par des établissements d'enseignement supérieur dans de nombreux pays, dont la France, Blackboard permet notamment d...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "CrowdStrike, SAP, Workday, Palo Alto, Salesforce, les éditeurs rachètent la couche... - IT Social",
+      "link": "https://itsocial.fr/test-journaliste/rachats-couche-agentique-crowdstrike-zscaler-sap-pigment-workday-salesforce-noma/",
+      "url": "https://itsocial.fr/test-journaliste/rachats-couche-agentique-crowdstrike-zscaler-sap-pigment-workday-salesforce-noma/",
+      "publishedAt": "2026-12-26T23:44:26.000Z",
+      "date": "2026-12-26T23:44:26.000Z",
+      "description": "GPT-Live-1.2 donne la vue à ChatGPT, une étape vers l'action dans...... cybersécurité informatique | automatisation des processus | internet 5G | cloud...",
+      "excerpt": "GPT-Live-1.2 donne la vue à ChatGPT, une étape vers l'action dans...... cybersécurité informatique | automatisation des processus | internet 5G | cloud...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Google AI Pro vs ChatGPT Plus vs Claude Pro, coût en 2027 - Pasquale Pillitteri",
       "link": "https://pasqualepillitteri.it/fr/news/48119/google-ai-pro-vs-chatgpt-plus-vs-claude-pro-cout-2027",
@@ -88,46 +128,6 @@
       "description": "OpenAI offre trois abonnements ChatGPT Plus, jusqu'à douze mois, aux chercheurs éligibles: 50 000 nouvelles attributions pour les premiers...",
       "excerpt": "OpenAI offre trois abonnements ChatGPT Plus, jusqu'à douze mois, aux chercheurs éligibles: 50 000 nouvelles attributions pour les premiers...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Récap suisse 26.12: Interdiscount subit une attaque informatique - DCOD",
-      "link": "https://dcod.ch/2026/12/26/recap-suisse-26-decembre-2026/",
-      "url": "https://dcod.ch/2026/12/26/recap-suisse-26-decembre-2026/",
-      "publishedAt": "2026-12-26T09:35:45.000Z",
-      "date": "2026-12-26T09:35:45.000Z",
-      "description": "Le groupe suisse de recrutement dit avoir été informé d'un incident potentiel de cybersécurité... ChatGPT et d'autres outils. Le gouvernement...",
-      "excerpt": "Le groupe suisse de recrutement dit avoir été informé d'un incident potentiel de cybersécurité... ChatGPT et d'autres outils. Le gouvernement...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "L'éclipse de 2026 fait chuter le trafic internet jusqu'à 47% - DCOD",
-      "link": "https://dcod.ch/2026/12/26/cloudflare-trafic-internet-eclipse-bots/",
-      "url": "https://dcod.ch/2026/12/26/cloudflare-trafic-internet-eclipse-bots/",
-      "publishedAt": "2026-12-26T09:35:43.000Z",
-      "date": "2026-12-26T09:35:43.000Z",
-      "description": "Chez les agents IA, Claude d'Anthropic a dépassé ChatGPT en... Veille stratégique Cybersécurité, IA & Tech. Produite par Marc Barbezat...",
-      "excerpt": "Chez les agents IA, Claude d'Anthropic a dépassé ChatGPT en... Veille stratégique Cybersécurité, IA & Tech. Produite par Marc Barbezat...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT: créez une ambiance sonore pour vos vidéos - YouTube",
-      "link": "https://www.youtube.com/shorts/4HlbdJOato8",
-      "url": "https://www.youtube.com/shorts/4HlbdJOato8",
-      "publishedAt": "2026-12-26T07:40:08.000Z",
-      "date": "2026-12-26T07:40:08.000Z",
-      "description": "... chatgpt - release-notes https://help.openai.com/en/articles/20001764-generating-sound-in- chatgpt -and-codex Abonnez-vous à IA Côté Business: l'IA...",
-      "excerpt": "... chatgpt - release-notes https://help.openai.com/en/articles/20001764-generating-sound-in- chatgpt -and-codex Abonnez-vous à IA Côté Business: l'IA...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Revolut Metal regroupe 20 abonnements partenaires à l'année - Dosya Haber",
-      "link": "https://dosyahaber.com/post/revolut-metal-regroupe-20-abonnements-partenaires-a-l-annee-17537384625081",
-      "url": "https://dosyahaber.com/post/revolut-metal-regroupe-20-abonnements-partenaires-a-l-annee-17537384625081",
-      "publishedAt": "2026-12-26T02:34:19.000Z",
-      "date": "2026-12-26T02:34:19.000Z",
-      "description": "... Cybersécurité Logistique & Supply ChainMobilité & Voiture Électrique... Parmi les services compris figurent notamment ChatGPT, WeWork, MasterClass,...",
-      "excerpt": "... Cybersécurité Logistique & Supply ChainMobilité & Voiture Électrique... Parmi les services compris figurent notamment ChatGPT, WeWork, MasterClass,...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
 }
