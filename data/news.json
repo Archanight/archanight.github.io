@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:22:21.132Z",
+  "generatedAt": "2026-12-27T21:41:54.966Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,76 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "ChatGPT 6.3 astra: r/ChatGPTcomplaints - Reddit",
+      "link": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1yug6ii/chatgpt_63_astra/",
+      "url": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1yug6ii/chatgpt_63_astra/",
+      "publishedAt": "2026-12-27T16:57:15.000Z",
+      "date": "2026-12-27T16:57:15.000Z",
+      "description": "r/ ChatGPT - GPT 6.3 ASTRA Release. 581. 102. GPT 6.3 Astra is a... I should have stopped using ChatGPT as soon as GPT-5.2 came out... 109.",
+      "excerpt": "r/ ChatGPT - GPT 6.3 ASTRA Release. 581. 102. GPT 6.3 Astra is a... I should have stopped using ChatGPT as soon as GPT-5.2 came out... 109.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Le modèle sonore d'OpenAI: ChatGPT et Codex, pas encore d'API - OrcaRouter",
+      "link": "https://www.orcarouter.ai/fr/blog/openai-sound-model-chatgpt-codex",
+      "url": "https://www.orcarouter.ai/fr/blog/openai-sound-model-chatgpt-codex",
+      "publishedAt": "2026-12-27T15:57:08.000Z",
+      "date": "2026-12-27T15:57:08.000Z",
+      "description": "La publication d'OpenAI destinée aux développeurs sur X parle elle aussi de « génération sonore améliorée », mais ni les notes de version... gpt-4o...",
+      "excerpt": "La publication d'OpenAI destinée aux développeurs sur X parle elle aussi de « génération sonore améliorée », mais ni les notes de version... gpt-4o...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Santé, Harvard révèle que les chatbots IA cèdent quand on insiste - Pasquale Pillitteri",
+      "link": "https://pasqualepillitteri.it/fr/news/48503/harvard-chatbots-ia-conseils-medicaux",
+      "url": "https://pasqualepillitteri.it/fr/news/48503/harvard-chatbots-ia-conseils-medicaux",
+      "publishedAt": "2026-12-27T15:03:18.000Z",
+      "date": "2026-12-27T15:03:18.000Z",
+      "description": "Selon Harvard, ChatGPT, Gemini et Claude abandonnent un conseil médical sûr quand le patient insiste, dans 82,6 % des conversations bien parties.",
+      "excerpt": "Selon Harvard, ChatGPT, Gemini et Claude abandonnent un conseil médical sûr quand le patient insiste, dans 82,6 % des conversations bien parties.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Test du MSI EdgeMesa N AI+: fuyez Claude et ChatGPT, avoir son IA locale est la seule...",
+      "link": "https://www.01net.com/tests/test-msi-edgemesa-n-ai-plus-avis-spark.html",
+      "url": "https://www.01net.com/tests/test-msi-edgemesa-n-ai-plus-avis-spark.html",
+      "publishedAt": "2026-12-27T14:41:52.000Z",
+      "date": "2026-12-27T14:41:52.000Z",
+      "description": "... ChatGPT ou Gemini sont un aspirateur à données à fuir comme la peste... Revenons sur ce fameux SoC NVIDIA RTX Spark N1X au cœur de la configuration.",
+      "excerpt": "... ChatGPT ou Gemini sont un aspirateur à données à fuir comme la peste... Revenons sur ce fameux SoC NVIDIA RTX Spark N1X au cœur de la configuration.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "En Corée du Sud, un mari aidé de ChatGPT fait condamner en première instance l'assureur...",
+      "link": "https://www.lefilia.fr/article/6686224-en-coree-du-sud-un-mari-aide-de-chatgpt-fait-condamner-en-premiere-instance-l-assureur-de-sa-femme",
+      "url": "https://www.lefilia.fr/article/6686224-en-coree-du-sud-un-mari-aide-de-chatgpt-fait-condamner-en-premiere-instance-l-assureur-de-sa-femme",
+      "publishedAt": "2026-12-27T14:30:01.000Z",
+      "date": "2026-12-27T14:30:01.000Z",
+      "description": "En Corée du Sud, un mari aidé de ChatGPT fait condamner en première instance l'assureur de sa femme... Cybersécurité IASouveraineté IATous les dossiers...",
+      "excerpt": "En Corée du Sud, un mari aidé de ChatGPT fait condamner en première instance l'assureur de sa femme... Cybersécurité IASouveraineté IATous les dossiers...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "ChatGPT, Claude et votre banque: qui est responsable quand les agents d'IA paient",
+      "link": "https://www.notebookcheck.biz/ChatGPT-Claude-et-votre-banque-qui-est-responsable-quand-les-agents-d-IA-paient.1489254.0.html",
+      "url": "https://www.notebookcheck.biz/ChatGPT-Claude-et-votre-banque-qui-est-responsable-quand-les-agents-d-IA-paient.1489254.0.html",
+      "publishedAt": "2026-12-27T14:04:12.000Z",
+      "date": "2026-12-27T14:04:12.000Z",
+      "description": "À partir de février 2027, BBVA interdira à ses clients en Espagne de communiquer leurs mots de passe bancaires à des agents d'IA tels que ChatGPT...",
+      "excerpt": "À partir de février 2027, BBVA interdira à ses clients en Espagne de communiquer leurs mots de passe bancaires à des agents d'IA tels que ChatGPT...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Cybersécurité: en 2027, les experts interrogés par 01net prévoient une année sous tension...",
+      "link": "https://www.lefilia.fr/article/6685406-cybersecurite-en-2027-les-experts-interroges-par-01net-prevoient-une-annee-sous-tension-marquee-par-l-ia",
+      "url": "https://www.lefilia.fr/article/6685406-cybersecurite-en-2027-les-experts-interroges-par-01net-prevoient-une-annee-sous-tension-marquee-par-l-ia",
+      "publishedAt": "2026-12-27T12:16:01.000Z",
+      "date": "2026-12-27T12:16:01.000Z",
+      "description": "Cybersécurité: en 2027, les experts interrogés par 01net prévoient... GPT-5 DeepSeekDeepSeek V4GeminiMistral AIMeta IAApple IntelligenceSora...",
+      "excerpt": "Cybersécurité: en 2027, les experts interrogés par 01net prévoient... GPT-5 DeepSeekDeepSeek V4GeminiMistral AIMeta IAApple IntelligenceSora...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Des pirates nord-coréens ont utilisé ChatGPT, Gemini, Claude et Grok pour piéger plus de 1...",
       "link": "https://www.clubic.com/actualite-645832-pirates-nord-coreens-chatgpt-gemini-claude-grok-facestealer.html",
@@ -57,76 +127,6 @@
       "date": "2026-12-26T22:22:36.000Z",
       "description": "Google AI Pro coûte 19,99 dollars par mois, ChatGPT Plus et Claude Pro 20. Les trois se distinguent par les limites, les outils de code et les...",
       "excerpt": "Google AI Pro coûte 19,99 dollars par mois, ChatGPT Plus et Claude Pro 20. Les trois se distinguent par les limites, les outils de code et les...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Grafana, la faille CVE -2026-142621 à la portée d'un simple Viewer - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/47903/grafana-faille-cve-2026-142621-viewer",
-      "url": "https://pasqualepillitteri.it/fr/news/47903/grafana-faille-cve-2026-142621-viewer",
-      "publishedAt": "2026-12-26T19:52:08.000Z",
-      "date": "2026-12-26T19:52:08.000Z",
-      "description": "Ce n'est pas la faille du rôle admin du début du mois. En décembre, Grafana s'est déjà retrouvé sous les projecteurs pour un autre problème, la CVE -...",
-      "excerpt": "Ce n'est pas la faille du rôle admin du début du mois. En décembre, Grafana s'est déjà retrouvé sous les projecteurs pour un autre problème, la CVE -...",
-      "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
-    },
-    {
-      "title": "Update: l'un des plus grands talents d'Anderlecht en passe de s'inscrire dans la durée chez...",
-      "link": "https://www.walfoot.be/news/2026-12-26/update-lun-des-plus-grands-talents-danderlecht-en-passe-de-sinscrire-dans-la-duree-chez-les-mauves",
-      "url": "https://www.walfoot.be/news/2026-12-26/update-lun-des-plus-grands-talents-danderlecht-en-passe-de-sinscrire-dans-la-duree-chez-les-mauves",
-      "publishedAt": "2026-12-26T16:06:02.000Z",
-      "date": "2026-12-26T16:06:02.000Z",
-      "description": "ChatGPT pour battre le record de Romelu Lukaku · Fenerbahce 15:00. ▽ Ad by Refinery89. \"Il fallait être avec certains agents\": Kevin Mirallas...",
-      "excerpt": "ChatGPT pour battre le record de Romelu Lukaku · Fenerbahce 15:00. ▽ Ad by Refinery89. \"Il fallait être avec certains agents\": Kevin Mirallas...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "ChatGPT et Codex refusent de composer de la musique sous forme de code Python, de...",
-      "link": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/",
-      "url": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/",
-      "publishedAt": "2026-12-26T14:29:46.000Z",
-      "date": "2026-12-26T14:29:46.000Z",
-      "description": "Les utilisateurs de Codex et de ChatGPT expriment leur colère après à une récente mise à jour d'OpenAI qui interdit aux modèles de composer de la...",
-      "excerpt": "Les utilisateurs de Codex et de ChatGPT expriment leur colère après à une récente mise à jour d'OpenAI qui interdit aux modèles de composer de la...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Un attaquant s'inspire de... ChatGPT pour battre le record de Romelu Lukaku - Walfoot.be",
-      "link": "https://www.walfoot.be/news/2026-12-26/un-attaquant-sinspire-de-chatgpt-pour-battre-le-record-de-romelu-lukaku",
-      "url": "https://www.walfoot.be/news/2026-12-26/un-attaquant-sinspire-de-chatgpt-pour-battre-le-record-de-romelu-lukaku",
-      "publishedAt": "2026-12-26T14:04:29.000Z",
-      "date": "2026-12-26T14:04:29.000Z",
-      "description": "Thierno Barry a trouvé un outil étonnant pour réaliser ses ambitions à Everton. L'attaquant français utilise ChatGPT pour se fixer des objectifs...",
-      "excerpt": "Thierno Barry a trouvé un outil étonnant pour réaliser ses ambitions à Everton. L'attaquant français utilise ChatGPT pour se fixer des objectifs...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Cet attaquant français utilise ChatGPT pour ses objectifs - Orange Sport",
-      "link": "https://sports.orange.fr/football/angleterre/everton/article/cet-attaquant-francais-utilise-chatgpt-pour-ses-objectifs-exclu-CNT000002ujd1G.html",
-      "url": "https://sports.orange.fr/football/angleterre/everton/article/cet-attaquant-francais-utilise-chatgpt-pour-ses-objectifs-exclu-CNT000002ujd1G.html",
-      "publishedAt": "2026-12-26T13:22:47.000Z",
-      "date": "2026-12-26T13:22:47.000Z",
-      "description": "Cybersécurité et Télésurveillance; Tech et Accessoires. Pass Voyage: Go... « J'aime bien interroger ChatGPT pour rigoler durant la saison afin de me...",
-      "excerpt": "Cybersécurité et Télésurveillance; Tech et Accessoires. Pass Voyage: Go... « J'aime bien interroger ChatGPT pour rigoler durant la saison afin de me...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Bousculé par ChatGPT, Google voit dans l'IA à la fois une chance et une menace - Le Fil IA",
-      "link": "https://www.lefilia.fr/article/6681736-bouscule-par-chatgpt-google-voit-dans-l-ia-a-la-fois-une-chance-et-une-menace",
-      "url": "https://www.lefilia.fr/article/6681736-bouscule-par-chatgpt-google-voit-dans-l-ia-a-la-fois-une-chance-et-une-menace",
-      "publishedAt": "2026-12-26T12:10:55.000Z",
-      "date": "2026-12-26T12:10:55.000Z",
-      "description": "Face à ChatGPT, Google dépense massivement dans l'IA, au risque de... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil IA...",
-      "excerpt": "Face à ChatGPT, Google dépense massivement dans l'IA, au risque de... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil IA...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI lance ChatGPT Plus gratuit pour les chercheurs, les critères - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/47580/openai-lance-chatgpt-plus-gratuit-pour-les-chercheurs",
-      "url": "https://pasqualepillitteri.it/fr/news/47580/openai-lance-chatgpt-plus-gratuit-pour-les-chercheurs",
-      "publishedAt": "2026-12-26T10:16:59.000Z",
-      "date": "2026-12-26T10:16:59.000Z",
-      "description": "OpenAI offre trois abonnements ChatGPT Plus, jusqu'à douze mois, aux chercheurs éligibles: 50 000 nouvelles attributions pour les premiers...",
-      "excerpt": "OpenAI offre trois abonnements ChatGPT Plus, jusqu'à douze mois, aux chercheurs éligibles: 50 000 nouvelles attributions pour les premiers...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
