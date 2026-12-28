@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:41:54.966Z",
+  "generatedAt": "2026-12-28T03:55:52.640Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,16 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "ChatGPT tells you the price of any car #Shorts - YouTube",
+      "link": "https://www.youtube.com/watch?v=zBppMQsVwI0",
+      "url": "https://www.youtube.com/watch?v=zBppMQsVwI0",
+      "publishedAt": "2026-12-27T20:02:43.000Z",
+      "date": "2026-12-27T20:02:43.000Z",
+      "description": "C'est terminé: ChatGPT 6.3 Astra donne le prix de n'importe quelle voiture dans la rue. Juste en la filmant. Gavin s'ennuyait dans un taxi au...",
+      "excerpt": "C'est terminé: ChatGPT 6.3 Astra donne le prix de n'importe quelle voiture dans la rue. Juste en la filmant. Gavin s'ennuyait dans un taxi au...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "ChatGPT 6.3 astra: r/ChatGPTcomplaints - Reddit",
       "link": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1yug6ii/chatgpt_63_astra/",
@@ -118,16 +128,6 @@
       "description": "GPT-Live-1.2 donne la vue à ChatGPT, une étape vers l'action dans...... cybersécurité informatique | automatisation des processus | internet 5G | cloud...",
       "excerpt": "GPT-Live-1.2 donne la vue à ChatGPT, une étape vers l'action dans...... cybersécurité informatique | automatisation des processus | internet 5G | cloud...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Google AI Pro vs ChatGPT Plus vs Claude Pro, coût en 2027 - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/fr/news/48119/google-ai-pro-vs-chatgpt-plus-vs-claude-pro-cout-2027",
-      "url": "https://pasqualepillitteri.it/fr/news/48119/google-ai-pro-vs-chatgpt-plus-vs-claude-pro-cout-2027",
-      "publishedAt": "2026-12-26T22:22:36.000Z",
-      "date": "2026-12-26T22:22:36.000Z",
-      "description": "Google AI Pro coûte 19,99 dollars par mois, ChatGPT Plus et Claude Pro 20. Les trois se distinguent par les limites, les outils de code et les...",
-      "excerpt": "Google AI Pro coûte 19,99 dollars par mois, ChatGPT Plus et Claude Pro 20. Les trois se distinguent par les limites, les outils de code et les...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
 }
