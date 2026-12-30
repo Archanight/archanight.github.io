@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:56:36.911Z",
+  "generatedAt": "2026-12-30T04:12:16.020Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -27,6 +27,16 @@
       "date": "2026-12-29T18:55:28.000Z",
       "description": "... ChatGPT and Claude name them when buyers ask for recommendations in their category.... Conforme à SOC 2. Plus qu'un produit. Supercharts. Screeners.",
       "excerpt": "... ChatGPT and Claude name them when buyers ask for recommendations in their category.... Conforme à SOC 2. Plus qu'un produit. Supercharts. Screeners.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Pourquoi ai-je reçu une notification concernant la cybersécurité sur mon compte",
+      "link": "https://help.openai.com/fr-fr/articles/20001740-why-did-i-get-an-account-notice-about-cybersecurity",
+      "url": "https://help.openai.com/fr-fr/articles/20001740-why-did-i-get-an-account-notice-about-cybersecurity",
+      "publishedAt": "2026-12-29T17:53:36.000Z",
+      "date": "2026-12-29T17:53:36.000Z",
+      "description": "... ChatGPT et sessions Codex précédentes, ainsi qu'à toutes vos données.... Les mêmes techniques de cybersécurité peuvent servir à protéger des systèmes...",
+      "excerpt": "... ChatGPT et sessions Codex précédentes, ainsi qu'à toutes vos données.... Les mêmes techniques de cybersécurité peuvent servir à protéger des systèmes...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
@@ -117,16 +127,6 @@
       "date": "2026-12-29T11:14:07.000Z",
       "description": "Compte rendu médical ChatGPT: pourquoi un texte clinique reste identifiant sans le nom, ce que disent le secret médical et le HDS,...",
       "excerpt": "Compte rendu médical ChatGPT: pourquoi un texte clinique reste identifiant sans le nom, ce que disent le secret médical et le HDS,...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Abonnés ChatGPT Plus, Pro ou Business: un smartphone suffit pour lancer votre projet d'application",
-      "link": "https://www.clubic.com/actualite-646033-abonnes-chatgpt-plus-pro-ou-business-un-smartphone-suffit-pour-lancer-votre-projet-d-application.html",
-      "url": "https://www.clubic.com/actualite-646033-abonnes-chatgpt-plus-pro-ou-business-un-smartphone-suffit-pour-lancer-votre-projet-d-application.html",
-      "publishedAt": "2026-12-29T10:48:26.000Z",
-      "date": "2026-12-29T10:48:26.000Z",
-      "description": "Cybersécurité · Intelligence artificielle · Logiciels & services · PC... Abonnés ChatGPT Plus, Pro ou Business: un smartphone suffit pour lancer...",
-      "excerpt": "Cybersécurité · Intelligence artificielle · Logiciels & services · PC... Abonnés ChatGPT Plus, Pro ou Business: un smartphone suffit pour lancer...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
