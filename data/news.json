@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:40:30.716Z",
+  "generatedAt": "2026-12-31T22:57:37.386Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,96 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "OpenAI désactive la fonctionnalité d'analyse de Codex après l'envoi de différences Git",
+      "link": "https://www.unite.ai/fr/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+      "url": "https://www.unite.ai/fr/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+      "publishedAt": "2026-12-31T19:54:54.000Z",
+      "date": "2026-12-31T19:54:54.000Z",
+      "description": "Les événements pouvaient contenir du code non validé et des fichiers non suivis, y compris des éléments créés en dehors de ChatGPT; OpenAI a...",
+      "excerpt": "Les événements pouvaient contenir du code non validé et des fichiers non suivis, y compris des éléments créés en dehors de ChatGPT; OpenAI a...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "DefiLlama上线 ChatGPT 插件，支持对话调用DeFi数据 - TradingView",
+      "link": "https://fr.tradingview.com/news/panews:91732f64dacdf:0/",
+      "url": "https://fr.tradingview.com/news/panews:91732f64dacdf:0/",
+      "publishedAt": "2026-12-31T16:42:25.000Z",
+      "date": "2026-12-31T16:42:25.000Z",
+      "description": "PANews 12月31日消息，DefiLlama在X平台发帖称，其 ChatGPT... Conforme à SOC 2. Plus qu'un produit. Supercharts. Screeners. Actions · ETFs...",
+      "excerpt": "PANews 12月31日消息，DefiLlama在X平台发帖称，其 ChatGPT... Conforme à SOC 2. Plus qu'un produit. Supercharts. Screeners. Actions · ETFs...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Une cyberattaque contre France Titres expose les données des permis de conduire",
+      "link": "https://www.economiematin.fr/cyberattaques-france-titres-permis-conduire",
+      "url": "https://www.economiematin.fr/cyberattaques-france-titres-permis-conduire",
+      "publishedAt": "2026-12-31T16:34:51.000Z",
+      "date": "2026-12-31T16:34:51.000Z",
+      "description": "Cela passe par une augmentation significative des investissements en cybersécurité et par une meilleure préparation des ressources humaines. Le chemin...",
+      "excerpt": "Cela passe par une augmentation significative des investissements en cybersécurité et par une meilleure préparation des ressources humaines. Le chemin...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Les patrons de l'IA devront témoigner devant le Congrès américain - KultureGeek",
+      "link": "https://kulturegeek.fr/news-367105/patrons-lia-devront-temoigner-devant-congres-americain",
+      "url": "https://kulturegeek.fr/news-367105/patrons-lia-devront-temoigner-devant-congres-americain",
+      "publishedAt": "2026-12-31T16:09:03.000Z",
+      "date": "2026-12-31T16:09:03.000Z",
+      "description": "Sam Altman, directeur général d'OpenAI ( ChatGPT ); Elon Musk... La cybersécurité devrait également occuper une place importante. Des...",
+      "excerpt": "Sam Altman, directeur général d'OpenAI ( ChatGPT ); Elon Musk... La cybersécurité devrait également occuper une place importante. Des...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Alors qu'il alerte sur les dangers de l'IA, Sam Altman transforme sa propriété en forteresse...",
+      "link": "https://www.journaldugeek.com/2026/12/31/alors-quil-alerte-sur-les-dangers-de-lia-sam-altman-transforme-sa-propriete-en-forteresse-survivaliste/",
+      "url": "https://www.journaldugeek.com/2026/12/31/alors-quil-alerte-sur-les-dangers-de-lia-sam-altman-transforme-sa-propriete-en-forteresse-survivaliste/",
+      "publishedAt": "2026-12-31T15:05:11.000Z",
+      "date": "2026-12-31T15:05:11.000Z",
+      "description": "Le père de ChatGPT... Un fichier chiffré, une clé gardée au chaud sur les serveurs d'Anthropic et aucune ligne dans les notes de version.",
+      "excerpt": "Le père de ChatGPT... Un fichier chiffré, une clé gardée au chaud sur les serveurs d'Anthropic et aucune ligne dans les notes de version.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "FarmBotic, the demo is coming in January - YouTube",
+      "link": "https://www.youtube.com/watch?v=Z5yB1yRMWto",
+      "url": "https://www.youtube.com/watch?v=Z5yB1yRMWto",
+      "publishedAt": "2026-12-31T15:01:15.000Z",
+      "date": "2026-12-31T15:01:15.000Z",
+      "description": "... chatgpt.site Partenariats et liens affiliés: 🖥️ G-Portal: https... release is planned for this summer. A title that looks really fun and...",
+      "excerpt": "... chatgpt.site Partenariats et liens affiliés: 🖥️ G-Portal: https... release is planned for this summer. A title that looks really fun and...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Cybersécurité sincère - Le Club de Mediapart",
+      "link": "https://blogs.mediapart.fr/david-monniaux/blog/311226/cybersecurite-sincere",
+      "url": "https://blogs.mediapart.fr/david-monniaux/blog/311226/cybersecurite-sincere",
+      "publishedAt": "2026-12-31T14:26:30.000Z",
+      "date": "2026-12-31T14:26:30.000Z",
+      "description": "Cybersécurité sincère. Expérience de pensée: et... (*) Si l'application a moins de 3 ans, les stagiaires s'appellent Claude, Copilot, ChatGPT …",
+      "excerpt": "Cybersécurité sincère. Expérience de pensée: et... (*) Si l'application a moins de 3 ans, les stagiaires s'appellent Claude, Copilot, ChatGPT …",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Impossible de modifier vos messages sur ChatGPT? Vous n'êtes pas seul - PhonAndroid",
+      "link": "https://www.phonandroid.com/impossible-de-modifier-vos-messages-sur-chatgpt-vous-netes-pas-seul.html",
+      "url": "https://www.phonandroid.com/impossible-de-modifier-vos-messages-sur-chatgpt-vous-netes-pas-seul.html",
+      "publishedAt": "2026-12-31T13:02:37.000Z",
+      "date": "2026-12-31T13:02:37.000Z",
+      "description": "Cybersécurité · eSIM avec · Streaming · IA · Actualités · Forum · Bien-être... Avec plusieurs centaines de millions d'utilisateurs mensuels actifs,...",
+      "excerpt": "Cybersécurité · eSIM avec · Streaming · IA · Actualités · Forum · Bien-être... Avec plusieurs centaines de millions d'utilisateurs mensuels actifs,...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Récap ChatGPT 2026: le prompt pour revoir ton année",
+      "link": "https://moufle.app/fr/recap-chatgpt-2026",
+      "url": "https://moufle.app/fr/recap-chatgpt-2026",
+      "publishedAt": "2026-12-31T12:33:38.000Z",
+      "date": "2026-12-31T12:33:38.000Z",
+      "description": "Pour 2026, les notes de version d'OpenAI n'annoncent rien: la... Notes de version de ChatGPT. À lire aussi. Le bilan 2026, outil par outil...",
+      "excerpt": "Pour 2026, les notes de version d'OpenAI n'annoncent rien: la... Notes de version de ChatGPT. À lire aussi. Le bilan 2026, outil par outil...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "ChatGPT pourrait aider à diagnostiquer des pannes en écoutant le bruit du moteur | Le Fil IA",
       "link": "https://www.lefilia.fr/article/6702712-chatgpt-pourrait-aider-a-diagnostiquer-des-pannes-en-ecoutant-le-bruit-du-moteur",
@@ -37,96 +127,6 @@
       "date": "2026-12-31T07:01:16.000Z",
       "description": "Cybersécurité 2026: failles exploitées avant leur correctif, armes... Accès à Albert ( ChatGPT for IT). +. Contenus réservés à la communauté d...",
       "excerpt": "Cybersécurité 2026: failles exploitées avant leur correctif, armes... Accès à Albert ( ChatGPT for IT). +. Contenus réservés à la communauté d...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Votre voiture fait un bruit suspect? ChatGPT pourrait bientôt trouver la panne à votre place",
-      "link": "https://www.01net.com/actualites/jai-un-bruit-chatgpt-pourrait-bientot-trouver-la-panne-a-votre-place.html",
-      "url": "https://www.01net.com/actualites/jai-un-bruit-chatgpt-pourrait-bientot-trouver-la-panne-a-votre-place.html",
-      "publishedAt": "2026-12-31T05:41:23.000Z",
-      "date": "2026-12-31T05:41:23.000Z",
-      "description": "La nouvelle version ChatGPT 6.3 Astra est le modèle grand public le plus puissant de ChatGPT.... Cybersécurité · Société · Télécoms · Auto · Médias...",
-      "excerpt": "La nouvelle version ChatGPT 6.3 Astra est le modèle grand public le plus puissant de ChatGPT.... Cybersécurité · Société · Télécoms · Auto · Médias...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Incident de cybersécurité chez un tiers | Les sites web de la SQDC et de Sports Experts mis...",
-      "link": "https://www.lapresse.ca/affaires/techno/2026-12-30/incident-de-cybersecurite-chez-un-tiers/les-sites-web-de-la-sqdc-et-de-sports-experts-mis-hors-service.php",
-      "url": "https://www.lapresse.ca/affaires/techno/2026-12-30/incident-de-cybersecurite-chez-un-tiers/les-sites-web-de-la-sqdc-et-de-sports-experts-mis-hors-service.php",
-      "publishedAt": "2026-12-31T02:05:03.000Z",
-      "date": "2026-12-31T02:05:03.000Z",
-      "description": "... cybersécurité touchant un fournisseur technologique commun. Les... Agent Skydive de ChatGPT Votre clavier peut aller se rhabiller. OpenAI...",
-      "excerpt": "... cybersécurité touchant un fournisseur technologique commun. Les... Agent Skydive de ChatGPT Votre clavier peut aller se rhabiller. OpenAI...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "7AI: des fêtes sous tension pour la cybersécurité - remio AI",
-      "link": "https://www.remio.ai/fr/articles/7ai-cybersecuritys-holiday-from-hell",
-      "url": "https://www.remio.ai/fr/articles/7ai-cybersecuritys-holiday-from-hell",
-      "publishedAt": "2026-12-31T01:37:04.000Z",
-      "date": "2026-12-31T01:37:04.000Z",
-      "description": "... cybersécurité épuisées font face aux menaces liées à l'IA... GPT-5.2 · Grok 4 · GPT-OSS · Claude Opus 4.1 · Génie 3 · Gemini 3 · ChatGPT Atlas...",
-      "excerpt": "... cybersécurité épuisées font face aux menaces liées à l'IA... GPT-5.2 · Grok 4 · GPT-OSS · Claude Opus 4.1 · Génie 3 · Gemini 3 · ChatGPT Atlas...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Cybersécurité 2027: structures les plus exposées, données volées, arnaques et protections",
-      "link": "https://www.dpo-partage.fr/cybersecurite-2027-prospective-menaces-fuites-arnaques/",
-      "url": "https://www.dpo-partage.fr/cybersecurite-2027-prospective-menaces-fuites-arnaques/",
-      "publishedAt": "2026-12-30T23:37:13.000Z",
-      "date": "2026-12-30T23:37:13.000Z",
-      "description": "Cybersécurité 2027: les structures les plus exposées, ce que deviennent... ChatGPT confidentialité des données: pourquoi ne pas mettre une...",
-      "excerpt": "Cybersécurité 2027: les structures les plus exposées, ce que deviennent... ChatGPT confidentialité des données: pourquoi ne pas mettre une...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Why the ChatGPT update is a scam - YouTube",
-      "link": "https://www.youtube.com/shorts/vOo9sRwgNAY",
-      "url": "https://www.youtube.com/shorts/vOo9sRwgNAY",
-      "publishedAt": "2026-12-30T23:15:01.000Z",
-      "date": "2026-12-30T23:15:01.000Z",
-      "description": "Tap to unmute. Your browser can't play this video. Learn more. Auto-dubbed. @lusagous. Subscribe. Why the ChatGPT update is a scam. Like. 0.",
-      "excerpt": "Tap to unmute. Your browser can't play this video. Learn more. Auto-dubbed. @lusagous. Subscribe. Why the ChatGPT update is a scam. Like. 0.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "QEMU: une faille permet de s'échapper d'une VM vers l'hôte - IT-Connect",
-      "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-      "url": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-      "publishedAt": "2026-12-30T20:06:12.000Z",
-      "date": "2026-12-30T20:06:12.000Z",
-      "description": "Rendre l' administration système et la cybersécurité accessibles, que vous soyez junior ou confirmé.... DarkBERT, un équivalent de ChatGPT...",
-      "excerpt": "Rendre l' administration système et la cybersécurité accessibles, que vous soyez junior ou confirmé.... DarkBERT, un équivalent de ChatGPT...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Le crayon pour modifier vos messages ChatGPT a disparu? L'astuce d'OpenAI pour tenter...",
-      "link": "https://selectra.info/telecom/actualites/marche/chatgpt-bouton-modifier-2026-message-disparu",
-      "url": "https://selectra.info/telecom/actualites/marche/chatgpt-bouton-modifier-2026-message-disparu",
-      "publishedAt": "2026-12-30T18:06:10.000Z",
-      "date": "2026-12-30T18:06:10.000Z",
-      "description": "Ces changements ne touchent pas tous les comptes, et les notes de version de ChatGPT, consultées le 30 décembre, n'en parlent pas. À lire aussi.",
-      "excerpt": "Ces changements ne touchent pas tous les comptes, et les notes de version de ChatGPT, consultées le 30 décembre, n'en parlent pas. À lire aussi.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "VMware vCenter, CVE -2026-149566 exploitée et le correctif de novembre ne suffit pas",
-      "link": "https://pasqualepillitteri.it/fr/news/50492/vmware-vcenter-cve-2026-149566-exploitee-correctif",
-      "url": "https://pasqualepillitteri.it/fr/news/50492/vmware-vcenter-cve-2026-149566-exploitee-correctif",
-      "publishedAt": "2026-12-30T17:39:55.000Z",
-      "date": "2026-12-30T17:39:55.000Z",
-      "description": "ChatGPT · Gemini · IA en local · Claude... CVE -2026-149566 Command injection, CVSS 7.2 admin rights needed. Les...",
-      "excerpt": "ChatGPT · Gemini · IA en local · Claude... CVE -2026-149566 Command injection, CVSS 7.2 admin rights needed. Les...",
-      "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
-    },
-    {
-      "title": "Une année 2026 catastrophique pour la cybersécurité française - iPhoneSoft",
-      "link": "https://iphonesoft.fr/2026/12/30/annee-2026-catastrophique-cybersecurite-francaise",
-      "url": "https://iphonesoft.fr/2026/12/30/annee-2026-catastrophique-cybersecurite-francaise",
-      "publishedAt": "2026-12-30T17:12:34.000Z",
-      "date": "2026-12-30T17:12:34.000Z",
-      "description": "Sur le front de la cybersécurité, 2026 aura été une année particulièrement difficile pour la France... ChatGPT arrivent en France02/12 Dargo; Google...",
-      "excerpt": "Sur le front de la cybersécurité, 2026 aura été une année particulièrement difficile pour la France... ChatGPT arrivent en France02/12 Dargo; Google...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
