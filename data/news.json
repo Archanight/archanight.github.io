@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:57:37.386Z",
+  "generatedAt": "2027-01-01T04:41:00.595Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -10,6 +10,16 @@
   "failedSources": [],
   "items": [
     {
+      "title": "face aux cyberattaques, Lecornu prévient que d'autres services de l'État pourront être coupés",
+      "link": "https://www.lesnumeriques.com/intelligence-artificielle/il-faudra-encore-accepter-ces-interruptions-temporaires-face-aux-cyberattaques-lecornu-previent-que-d-autres-services-de-l-etat-pourront-etre-coupes-n270200.html",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-faudra-encore-accepter-ces-interruptions-temporaires-face-aux-cyberattaques-lecornu-previent-que-d-autres-services-de-l-etat-pourront-etre-coupes-n270200.html",
+      "publishedAt": "2026-12-31T23:46:37.000Z",
+      "date": "2026-12-31T23:46:37.000Z",
+      "description": "La loi sur la résilience et la cybersécurité a été promulguée le 23... ChatGPT: le bouton pour éditer un prompt a des problèmes, OpenAI est...",
+      "excerpt": "La loi sur la résilience et la cybersécurité a été promulguée le 23... ChatGPT: le bouton pour éditer un prompt a des problèmes, OpenAI est...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
       "title": "OpenAI désactive la fonctionnalité d'analyse de Codex après l'envoi de différences Git",
       "link": "https://www.unite.ai/fr/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
       "url": "https://www.unite.ai/fr/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
@@ -18,6 +28,16 @@
       "description": "Les événements pouvaient contenir du code non validé et des fichiers non suivis, y compris des éléments créés en dehors de ChatGPT; OpenAI a...",
       "excerpt": "Les événements pouvaient contenir du code non validé et des fichiers non suivis, y compris des éléments créés en dehors de ChatGPT; OpenAI a...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Appli IA sur PC: ChatGPT, Claude, Gemini dès 0 - Shattered.io",
+      "link": "https://shattered.io/fr/chatgpt-windows-claude-gemini-application-bureau-ou-navigateur-comparatif/",
+      "url": "https://shattered.io/fr/chatgpt-windows-claude-gemini-application-bureau-ou-navigateur-comparatif/",
+      "publishedAt": "2026-12-31T19:53:18.000Z",
+      "date": "2026-12-31T19:53:18.000Z",
+      "description": "D'après les notes de version, ChatGPT a retiré les anciennes voix Advanced et Standard le 11 décembre. Et OpenAI a retiré GPT-5.6 Sol dans Chat, ainsi...",
+      "excerpt": "D'après les notes de version, ChatGPT a retiré les anciennes voix Advanced et Standard le 11 décembre. Et OpenAI a retiré GPT-5.6 Sol dans Chat, ainsi...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     },
     {
       "title": "DefiLlama上线 ChatGPT 插件，支持对话调用DeFi数据 - TradingView",
@@ -47,6 +67,16 @@
       "date": "2026-12-31T16:09:03.000Z",
       "description": "Sam Altman, directeur général d'OpenAI ( ChatGPT ); Elon Musk... La cybersécurité devrait également occuper une place importante. Des...",
       "excerpt": "Sam Altman, directeur général d'OpenAI ( ChatGPT ); Elon Musk... La cybersécurité devrait également occuper une place importante. Des...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "Le vol de code de Gemini 4 de Google suit 4 pertes antérieures de secrets technologiques",
+      "link": "https://fr.qz.com/before-the-gemini-4-code-theft",
+      "url": "https://fr.qz.com/before-the-gemini-4-code-theft",
+      "publishedAt": "2026-12-31T15:59:20.000Z",
+      "date": "2026-12-31T15:59:20.000Z",
+      "description": "Selon Wired, elles étaient presque aussi bonnes que ChatGPT et pouvaient être personnalisées sur un ordinateur portable.... Lapsus$ avait déjà percé...",
+      "excerpt": "Selon Wired, elles étaient presque aussi bonnes que ChatGPT et pouvaient être personnalisées sur un ordinateur portable.... Lapsus$ avait déjà percé...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
@@ -98,36 +128,6 @@
       "description": "Pour 2026, les notes de version d'OpenAI n'annoncent rien: la... Notes de version de ChatGPT. À lire aussi. Le bilan 2026, outil par outil...",
       "excerpt": "Pour 2026, les notes de version d'OpenAI n'annoncent rien: la... Notes de version de ChatGPT. À lire aussi. Le bilan 2026, outil par outil...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "ChatGPT pourrait aider à diagnostiquer des pannes en écoutant le bruit du moteur | Le Fil IA",
-      "link": "https://www.lefilia.fr/article/6702712-chatgpt-pourrait-aider-a-diagnostiquer-des-pannes-en-ecoutant-le-bruit-du-moteur",
-      "url": "https://www.lefilia.fr/article/6702712-chatgpt-pourrait-aider-a-diagnostiquer-des-pannes-en-ecoutant-le-bruit-du-moteur",
-      "publishedAt": "2026-12-31T09:11:06.000Z",
-      "date": "2026-12-31T09:11:06.000Z",
-      "description": "ChatGPT pourrait aider à diagnostiquer des pannes en écoutant le bruit du moteur... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil...",
-      "excerpt": "ChatGPT pourrait aider à diagnostiquer des pannes en écoutant le bruit du moteur... Cybersécurité IASouveraineté IATous les dossiers →. © 2026 Le Fil...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Anthropic (Claude) fera de la cybersécurité sa priorité absolue en 2027 - KultureGeek",
-      "link": "https://kulturegeek.fr/news-367074/anthropic-claude-fera-cybersecurite-priorite-absolue-2027",
-      "url": "https://kulturegeek.fr/news-367074/anthropic-claude-fera-cybersecurite-priorite-absolue-2027",
-      "publishedAt": "2026-12-31T08:06:15.000Z",
-      "date": "2026-12-31T08:06:15.000Z",
-      "description": "chatGPT · PS5 · Comparateur de prix. Comparateur. AUTO. Accueil; Catégories... Anthropic (Claude) fera de la cybersécurité sa priorité absolue en 2027.",
-      "excerpt": "chatGPT · PS5 · Comparateur de prix. Comparateur. AUTO. Accueil; Catégories... Anthropic (Claude) fera de la cybersécurité sa priorité absolue en 2027.",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "2026... Et la cybersécurité ne sera plus jamais la même",
-      "link": "https://www.itforbusiness.fr/cybersecurite-2026-bilan-ia-failles-111645",
-      "url": "https://www.itforbusiness.fr/cybersecurite-2026-bilan-ia-failles-111645",
-      "publishedAt": "2026-12-31T07:01:16.000Z",
-      "date": "2026-12-31T07:01:16.000Z",
-      "description": "Cybersécurité 2026: failles exploitées avant leur correctif, armes... Accès à Albert ( ChatGPT for IT). +. Contenus réservés à la communauté d...",
-      "excerpt": "Cybersécurité 2026: failles exploitées avant leur correctif, armes... Accès à Albert ( ChatGPT for IT). +. Contenus réservés à la communauté d...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
 }
