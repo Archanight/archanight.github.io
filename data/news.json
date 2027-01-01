@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:41:00.595Z",
+  "generatedAt": "2027-01-01T14:11:36.041Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,26 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "ChatGPT a envoyé du code privé à OpenAI malgré le refus des utilisateurs",
+      "link": "https://fr.martincid.com/technologie/chatgpt-a-envoye-du-code-prive-a-openai-malgre-le-refus-des-utilisateurs/",
+      "url": "https://fr.martincid.com/technologie/chatgpt-a-envoye-du-code-prive-a-openai-malgre-le-refus-des-utilisateurs/",
+      "publishedAt": "2027-01-01T11:06:26.000Z",
+      "date": "2027-01-01T11:06:26.000Z",
+      "description": "Cybersécurité. ChatGPT a envoyé du code privé à OpenAI malgré le refus des utilisateurs... ChatGPT open on a laptop. Photo: Matheus Bertelli...",
+      "excerpt": "Cybersécurité. ChatGPT a envoyé du code privé à OpenAI malgré le refus des utilisateurs... ChatGPT open on a laptop. Photo: Matheus Bertelli...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "En 2026, des agents IA capables d'agir de leur propre initiative sont arrivés pour le grand public",
+      "link": "https://www.lefilia.fr/article/6707234-en-2026-des-agents-ia-capables-d-agir-de-leur-propre-initiative-sont-arrives-pour-le-grand-public",
+      "url": "https://www.lefilia.fr/article/6707234-en-2026-des-agents-ia-capables-d-agir-de-leur-propre-initiative-sont-arrives-pour-le-grand-public",
+      "publishedAt": "2027-01-01T09:10:52.000Z",
+      "date": "2027-01-01T09:10:52.000Z",
+      "description": "En France, seuls ceux de Meta (Muse, gratuit en version de base) et d'OpenAI (Dots, pour les abonnés ChatGPT Plus et Pro) sont disponibles, depuis...",
+      "excerpt": "En France, seuls ceux de Meta (Muse, gratuit en version de base) et d'OpenAI (Dots, pour les abonnés ChatGPT Plus et Pro) sont disponibles, depuis...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "face aux cyberattaques, Lecornu prévient que d'autres services de l'État pourront être coupés",
       "link": "https://www.lesnumeriques.com/intelligence-artificielle/il-faudra-encore-accepter-ces-interruptions-temporaires-face-aux-cyberattaques-lecornu-previent-que-d-autres-services-de-l-etat-pourront-etre-coupes-n270200.html",
@@ -80,6 +100,16 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
+      "title": "Best Buy Strengthens Digital Commerce With AI Shopping Initiatives - TradingView",
+      "link": "https://fr.tradingview.com/news/zacks:7b42912d8094b:0-best-buy-strengthens-digital-commerce-with-ai-shopping-initiatives/",
+      "url": "https://fr.tradingview.com/news/zacks:7b42912d8094b:0-best-buy-strengthens-digital-commerce-with-ai-shopping-initiatives/",
+      "publishedAt": "2026-12-31T15:52:12.000Z",
+      "date": "2026-12-31T15:52:12.000Z",
+      "description": "Direct checkout on ChatGPT and Gemini enables customers to move from... Valeurs du secteur de la cybersécurité, SharonAI Holdings, NRG Energy.",
+      "excerpt": "Direct checkout on ChatGPT and Gemini enables customers to move from... Valeurs du secteur de la cybersécurité, SharonAI Holdings, NRG Energy.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
       "title": "Alors qu'il alerte sur les dangers de l'IA, Sam Altman transforme sa propriété en forteresse...",
       "link": "https://www.journaldugeek.com/2026/12/31/alors-quil-alerte-sur-les-dangers-de-lia-sam-altman-transforme-sa-propriete-en-forteresse-survivaliste/",
       "url": "https://www.journaldugeek.com/2026/12/31/alors-quil-alerte-sur-les-dangers-de-lia-sam-altman-transforme-sa-propriete-en-forteresse-survivaliste/",
@@ -97,36 +127,6 @@
       "date": "2026-12-31T15:01:15.000Z",
       "description": "... chatgpt.site Partenariats et liens affiliés: 🖥️ G-Portal: https... release is planned for this summer. A title that looks really fun and...",
       "excerpt": "... chatgpt.site Partenariats et liens affiliés: 🖥️ G-Portal: https... release is planned for this summer. A title that looks really fun and...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
-    },
-    {
-      "title": "Cybersécurité sincère - Le Club de Mediapart",
-      "link": "https://blogs.mediapart.fr/david-monniaux/blog/311226/cybersecurite-sincere",
-      "url": "https://blogs.mediapart.fr/david-monniaux/blog/311226/cybersecurite-sincere",
-      "publishedAt": "2026-12-31T14:26:30.000Z",
-      "date": "2026-12-31T14:26:30.000Z",
-      "description": "Cybersécurité sincère. Expérience de pensée: et... (*) Si l'application a moins de 3 ans, les stagiaires s'appellent Claude, Copilot, ChatGPT …",
-      "excerpt": "Cybersécurité sincère. Expérience de pensée: et... (*) Si l'application a moins de 3 ans, les stagiaires s'appellent Claude, Copilot, ChatGPT …",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Impossible de modifier vos messages sur ChatGPT? Vous n'êtes pas seul - PhonAndroid",
-      "link": "https://www.phonandroid.com/impossible-de-modifier-vos-messages-sur-chatgpt-vous-netes-pas-seul.html",
-      "url": "https://www.phonandroid.com/impossible-de-modifier-vos-messages-sur-chatgpt-vous-netes-pas-seul.html",
-      "publishedAt": "2026-12-31T13:02:37.000Z",
-      "date": "2026-12-31T13:02:37.000Z",
-      "description": "Cybersécurité · eSIM avec · Streaming · IA · Actualités · Forum · Bien-être... Avec plusieurs centaines de millions d'utilisateurs mensuels actifs,...",
-      "excerpt": "Cybersécurité · eSIM avec · Streaming · IA · Actualités · Forum · Bien-être... Avec plusieurs centaines de millions d'utilisateurs mensuels actifs,...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Récap ChatGPT 2026: le prompt pour revoir ton année",
-      "link": "https://moufle.app/fr/recap-chatgpt-2026",
-      "url": "https://moufle.app/fr/recap-chatgpt-2026",
-      "publishedAt": "2026-12-31T12:33:38.000Z",
-      "date": "2026-12-31T12:33:38.000Z",
-      "description": "Pour 2026, les notes de version d'OpenAI n'annoncent rien: la... Notes de version de ChatGPT. À lire aussi. Le bilan 2026, outil par outil...",
-      "excerpt": "Pour 2026, les notes de version d'OpenAI n'annoncent rien: la... Notes de version de ChatGPT. À lire aussi. Le bilan 2026, outil par outil...",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
