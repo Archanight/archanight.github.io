@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:00:08.770Z",
+  "generatedAt": "2027-01-02T04:05:54.652Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,26 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Je me ridiculise pour Chatgpt - YouTube",
+      "link": "https://www.youtube.com/watch?v=VsTcN1u_Kzw",
+      "url": "https://www.youtube.com/watch?v=VsTcN1u_Kzw",
+      "publishedAt": "2027-01-01T23:35:19.000Z",
+      "date": "2027-01-01T23:35:19.000Z",
+      "description": "Je me ridiculise pour Chatgpt. @bonbon-q1p6r No likes No views... How To Get More Views On YouTube (2026 Update ) #seo. AKUA VEE•2.5M views.",
+      "excerpt": "Je me ridiculise pour Chatgpt. @bonbon-q1p6r No likes No views... How To Get More Views On YouTube (2026 Update ) #seo. AKUA VEE•2.5M views.",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
+    {
+      "title": "Claude: l'IA a partagé des données de ses utilisateurs à leur insu pendant deux ans et demi",
+      "link": "https://frenchbreaches.com/blog/claude-anthropic-donnees-privees-conversations-sift",
+      "url": "https://frenchbreaches.com/blog/claude-anthropic-donnees-privees-conversations-sift",
+      "publishedAt": "2027-01-01T22:53:01.000Z",
+      "date": "2027-01-01T22:53:01.000Z",
+      "description": "Claude, le concurrent de ChatGPT, a transmis des données confidentielles à une entreprise externe... cybersécurité #Claude AI #Claude Desktop # ChatGPT...",
+      "excerpt": "Claude, le concurrent de ChatGPT, a transmis des données confidentielles à une entreprise externe... cybersécurité #Claude AI #Claude Desktop # ChatGPT...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
     {
       "title": "Je joue en 1v1 sur KLAW et je gagne de l'argent à chaque victoire. Rej... | TikTok - t.co / X",
       "link": "https://t.co/EThcxglpqG",
@@ -90,6 +110,16 @@
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
+      "title": "ChatGPT Desktop App Bypasses Privacy Toggle, Uploads Local C | Phemex News",
+      "link": "https://phemex.com/fr/news/article/chatgpt-desktop-app-reportedly-uploads-local-code-despite-privacy-settings-108242",
+      "url": "https://phemex.com/fr/news/article/chatgpt-desktop-app-reportedly-uploads-local-code-despite-privacy-settings-108242",
+      "publishedAt": "2027-01-01T08:01:10.000Z",
+      "date": "2027-01-01T08:01:10.000Z",
+      "description": "ChatGPT Desktop App Reportedly Uploads Local Code Despite Privacy Settings... The vulnerability affects Free, Plus, Pro, and Team accounts lacking...",
+      "excerpt": "ChatGPT Desktop App Reportedly Uploads Local Code Despite Privacy Settings... The vulnerability affects Free, Plus, Pro, and Team accounts lacking...",
+      "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
+    },
+    {
       "title": "ChatGPT 桌面版被曝存在隐私开关绕过问题，可能上传本地代码 - TradingView",
       "link": "https://fr.tradingview.com/news/panews:bcf79e735e3f9:0/",
       "url": "https://fr.tradingview.com/news/panews:bcf79e735e3f9:0/",
@@ -98,36 +128,6 @@
       "description": "通过逆向分析 ChatGPT 桌面版代码并拦截HTTPS流量发现，即使关闭账户模型训练权限及本地分析功能， ChatGPT... Conforme à SOC 2. Plus qu'un produit. Supercharts.",
       "excerpt": "通过逆向分析 ChatGPT 桌面版代码并拦截HTTPS流量发现，即使关闭账户模型训练权限及本地分析功能， ChatGPT... Conforme à SOC 2. Plus qu'un produit. Supercharts.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "face aux cyberattaques, Lecornu prévient que d'autres services de l'État pourront être coupés",
-      "link": "https://www.lesnumeriques.com/intelligence-artificielle/il-faudra-encore-accepter-ces-interruptions-temporaires-face-aux-cyberattaques-lecornu-previent-que-d-autres-services-de-l-etat-pourront-etre-coupes-n270200.html",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-faudra-encore-accepter-ces-interruptions-temporaires-face-aux-cyberattaques-lecornu-previent-que-d-autres-services-de-l-etat-pourront-etre-coupes-n270200.html",
-      "publishedAt": "2026-12-31T23:46:37.000Z",
-      "date": "2026-12-31T23:46:37.000Z",
-      "description": "La loi sur la résilience et la cybersécurité a été promulguée le 23... ChatGPT: le bouton pour éditer un prompt a des problèmes, OpenAI est...",
-      "excerpt": "La loi sur la résilience et la cybersécurité a été promulguée le 23... ChatGPT: le bouton pour éditer un prompt a des problèmes, OpenAI est...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "OpenAI désactive la fonctionnalité d'analyse de Codex après l'envoi de différences Git",
-      "link": "https://www.unite.ai/fr/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
-      "url": "https://www.unite.ai/fr/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
-      "publishedAt": "2026-12-31T19:54:54.000Z",
-      "date": "2026-12-31T19:54:54.000Z",
-      "description": "Les événements pouvaient contenir du code non validé et des fichiers non suivis, y compris des éléments créés en dehors de ChatGPT; OpenAI a...",
-      "excerpt": "Les événements pouvaient contenir du code non validé et des fichiers non suivis, y compris des éléments créés en dehors de ChatGPT; OpenAI a...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "Appli IA sur PC: ChatGPT, Claude, Gemini dès 0 - Shattered.io",
-      "link": "https://shattered.io/fr/chatgpt-windows-claude-gemini-application-bureau-ou-navigateur-comparatif/",
-      "url": "https://shattered.io/fr/chatgpt-windows-claude-gemini-application-bureau-ou-navigateur-comparatif/",
-      "publishedAt": "2026-12-31T19:53:18.000Z",
-      "date": "2026-12-31T19:53:18.000Z",
-      "description": "D'après les notes de version, ChatGPT a retiré les anciennes voix Advanced et Standard le 11 décembre. Et OpenAI a retiré GPT-5.6 Sol dans Chat, ainsi...",
-      "excerpt": "D'après les notes de version, ChatGPT a retiré les anciennes voix Advanced et Standard le 11 décembre. Et OpenAI a retiré GPT-5.6 Sol dans Chat, ainsi...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
     }
   ]
 }
