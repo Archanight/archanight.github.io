@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:05:54.652Z",
+  "generatedAt": "2027-01-02T12:48:32.409Z",
   "sources": [
     "https://www.google.fr/alerts/feeds/08396268160163584311/3684539829631735690",
     "https://www.google.fr/alerts/feeds/08396268160163584311/14055474122595071547",
@@ -9,6 +9,26 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Ces vidéos générées par IA sont bluffantes!: Actualités - Orange Actu",
+      "link": "https://actu.orange.fr/videos/high-tech/ces-videos-generees-par-ia-sont-bluffantes-CNT000002ukhf5.html",
+      "url": "https://actu.orange.fr/videos/high-tech/ces-videos-generees-par-ia-sont-bluffantes-CNT000002ukhf5.html",
+      "publishedAt": "2027-01-02T12:01:22.000Z",
+      "date": "2027-01-02T12:01:22.000Z",
+      "description": "Cybersécurité et Télésurveillance; Tech et Accessoires. Pass Voyage: Go... Le ChatGPT de la langue des signes. Tous publics. Avec ce setup, ton...",
+      "excerpt": "Cybersécurité et Télésurveillance; Tech et Accessoires. Pass Voyage: Go... Le ChatGPT de la langue des signes. Tous publics. Avec ce setup, ton...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "La revue 2026 des LLM de Simon Willison: agents, code et une introduction en bourse d'un...",
+      "link": "https://news.lavx.hu/fr/article/la-revue-2026-des-llm-de-simon-willison-agents-code-et-une-introduction-en-bourse-d-un-billion-de-dollars",
+      "url": "https://news.lavx.hu/fr/article/la-revue-2026-des-llm-de-simon-willison-agents-code-et-une-introduction-en-bourse-d-un-billion-de-dollars",
+      "publishedAt": "2027-01-02T02:22:22.000Z",
+      "date": "2027-01-02T02:22:22.000Z",
+      "description": "OpenAI a d'abord dit qu'il ne pouvait pas exclure que des données dé-identifiées de leur utilisation de ChatGPT... ChatGPT announcement featuring a...",
+      "excerpt": "OpenAI a d'abord dit qu'il ne pouvait pas exclure que des données dé-identifiées de leur utilisation de ChatGPT... ChatGPT announcement featuring a...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-4\" OR \"GPT-4o\" OR \"GPT-5\" OR \"GPT-5.2\") (update OR release OR announcement OR \"release notes\" OR \"notes de version\")"
+    },
     {
       "title": "Je me ridiculise pour Chatgpt - YouTube",
       "link": "https://www.youtube.com/watch?v=VsTcN1u_Kzw",
@@ -27,6 +47,16 @@
       "date": "2027-01-01T22:53:01.000Z",
       "description": "Claude, le concurrent de ChatGPT, a transmis des données confidentielles à une entreprise externe... cybersécurité #Claude AI #Claude Desktop # ChatGPT...",
       "excerpt": "Claude, le concurrent de ChatGPT, a transmis des données confidentielles à une entreprise externe... cybersécurité #Claude AI #Claude Desktop # ChatGPT...",
+      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
+    },
+    {
+      "title": "OpenAI IPO in Late 2027? Top Analyst Sees $900 Billion Valuation for ChatGPT -Maker...",
+      "link": "https://fr.tradingview.com/news/benzinga:5d5167ab8094b:0-exclusive-openai-ipo-in-late-2027-top-analyst-sees-900-billion-valuation-for-chatgpt-maker-says-oracle-amd-could-be-big-winners/",
+      "url": "https://fr.tradingview.com/news/benzinga:5d5167ab8094b:0-exclusive-openai-ipo-in-late-2027-top-analyst-sees-900-billion-valuation-for-chatgpt-maker-says-oracle-amd-could-be-big-winners/",
+      "publishedAt": "2027-01-01T21:34:43.000Z",
+      "date": "2027-01-01T21:34:43.000Z",
+      "description": "Top Analyst Sees $900 Billion Valuation for ChatGPT -Maker, Says Oracle, AMD Could Be Big Winners... Conforme à SOC 2. Plus qu'un produit. Supercharts.",
+      "excerpt": "Top Analyst Sees $900 Billion Valuation for ChatGPT -Maker, Says Oracle, AMD Could Be Big Winners... Conforme à SOC 2. Plus qu'un produit. Supercharts.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     },
     {
@@ -97,36 +127,6 @@
       "date": "2027-01-01T10:23:34.000Z",
       "description": "... chatgpt.com/backend-api/wham/analytics-events/events, chacune... Cybersécurité · 02. Codex Desktop a envoyé des diffs Git bruts contenant des...",
       "excerpt": "... chatgpt.com/backend-api/wham/analytics-events/events, chacune... Cybersécurité · 02. Codex Desktop a envoyé des diffs Git bruts contenant des...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "En 2026, des agents IA capables d'agir de leur propre initiative sont arrivés pour le grand public",
-      "link": "https://www.lefilia.fr/article/6707234-en-2026-des-agents-ia-capables-d-agir-de-leur-propre-initiative-sont-arrives-pour-le-grand-public",
-      "url": "https://www.lefilia.fr/article/6707234-en-2026-des-agents-ia-capables-d-agir-de-leur-propre-initiative-sont-arrives-pour-le-grand-public",
-      "publishedAt": "2027-01-01T09:10:52.000Z",
-      "date": "2027-01-01T09:10:52.000Z",
-      "description": "En France, seuls ceux de Meta (Muse, gratuit en version de base) et d'OpenAI (Dots, pour les abonnés ChatGPT Plus et Pro) sont disponibles, depuis...",
-      "excerpt": "En France, seuls ceux de Meta (Muse, gratuit en version de base) et d'OpenAI (Dots, pour les abonnés ChatGPT Plus et Pro) sont disponibles, depuis...",
-      "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
-    },
-    {
-      "title": "ChatGPT Desktop App Bypasses Privacy Toggle, Uploads Local C | Phemex News",
-      "link": "https://phemex.com/fr/news/article/chatgpt-desktop-app-reportedly-uploads-local-code-despite-privacy-settings-108242",
-      "url": "https://phemex.com/fr/news/article/chatgpt-desktop-app-reportedly-uploads-local-code-despite-privacy-settings-108242",
-      "publishedAt": "2027-01-01T08:01:10.000Z",
-      "date": "2027-01-01T08:01:10.000Z",
-      "description": "ChatGPT Desktop App Reportedly Uploads Local Code Despite Privacy Settings... The vulnerability affects Free, Plus, Pro, and Team accounts lacking...",
-      "excerpt": "ChatGPT Desktop App Reportedly Uploads Local Code Despite Privacy Settings... The vulnerability affects Free, Plus, Pro, and Team accounts lacking...",
-      "source": "Alerte Google: (LLM OR \"AI assistant\" OR ChatGPT) (phishing OR \"social engineering\" OR vuln OR vulnerability OR CVE) (enterprise OR company OR admin)"
-    },
-    {
-      "title": "ChatGPT 桌面版被曝存在隐私开关绕过问题，可能上传本地代码 - TradingView",
-      "link": "https://fr.tradingview.com/news/panews:bcf79e735e3f9:0/",
-      "url": "https://fr.tradingview.com/news/panews:bcf79e735e3f9:0/",
-      "publishedAt": "2027-01-01T06:41:37.000Z",
-      "date": "2027-01-01T06:41:37.000Z",
-      "description": "通过逆向分析 ChatGPT 桌面版代码并拦截HTTPS流量发现，即使关闭账户模型训练权限及本地分析功能， ChatGPT... Conforme à SOC 2. Plus qu'un produit. Supercharts.",
-      "excerpt": "通过逆向分析 ChatGPT 桌面版代码并拦截HTTPS流量发现，即使关闭账户模型训练权限及本地分析功能， ChatGPT... Conforme à SOC 2. Plus qu'un produit. Supercharts.",
       "source": "Alerte Google: (\"ChatGPT\" OR \"GPT-5\" OR \"GPT-5.2\") (sysadmin OR \"administration système\" OR SISR OR DevOps OR SRE OR \"cybersécurité\" OR SOC OR \"incident response\")"
     }
   ]
